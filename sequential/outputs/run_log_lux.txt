@@ -1,0 +1,22 @@
+lux check1 {'n': 26290, 'mass_mismatch': 0, 'max_abs_mass_diff': 0.0, 'reg_pick_mismatch': 0, 'newcomer_mismatch': 0} 1 s
+lux check2 {"30": {"n": 26290, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 1946, "seqs_known_in_paper_but_not_with_evaluated_only": 1995, "coverage_site_mean": {"paper": 86.75682023699956, "full_side": 77.51229459164266, "full_strict": 77.06562419062452}, "coverage_site_mean_ge20": {"paper": 88.32949695619459, "full_side": 79.44186896202163, "full_strict": 79.21073752956357}}, "14": {"n": 26290, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 1050, "seqs_known_in_paper_but_not_with_evaluated_only": 1083, "coverage_site_mean": {"paper": 86.75682023699956, "full_side": 81.59785104250803, "full_strict": 81.35926679230458}, "coverage_site_mean_ge20": {"paper": 88.32949695619459, "full_side": 83.41403383632735, "full_strict": 83.28220994211534}}, "60": {"n": 26290, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 3899, "seqs_known_in_paper_but_not_with_evaluated_only": 3931, "coverage_site_mean": {"paper": 86.75682023699956, "full_side": 69.37245759479232, "full_strict": 69.07086056855337}, "coverage_site_mean_ge20": {"paper": 88.32949695619459, "full_side": 71.23647481672083, "full_strict": 71.16001720296116}}} 1 s
+lux open loop done 6 s
+lux min1 30 0.05 done 12 s
+lux min1 30 0.1 done 18 s
+lux min1 30 0.2 done 24 s
+lux min1 14 0.05 done 30 s
+lux min1 14 0.1 done 36 s
+lux min1 14 0.2 done 42 s
+lux min1 60 0.05 done 47 s
+lux min1 60 0.1 done 53 s
+lux min1 60 0.2 done 58 s
+lux carry 30 0.05 done 63 s
+lux carry 30 0.1 done 69 s
+lux carry 30 0.2 done 74 s
+lux carry 14 0.05 done 79 s
+lux carry 14 0.1 done 85 s
+lux carry 14 0.2 done 91 s
+lux carry 60 0.05 done 95 s
+lux carry 60 0.1 done 101 s
+lux carry 60 0.2 done 106 s
+lux written 107 s

@@ -1,0 +1,2292 @@
+{
+ "name": "mica",
+ "n_units": 30958,
+ "n_labels": 2498,
+ "info": {
+  "units_all_labels": 43215,
+  "seqs_in_T": 100326,
+  "seqs_in_T_human": 74712,
+  "nk_burn_decision_differs": 0
+ },
+ "kinds": {
+  "Accipiter gentilis": "species",
+  "Acrocephalus schoenobaenus": "species",
+  "Acrocephalus scirpaceus": "species",
+  "Aix galericulata": "species",
+  "Alcedo atthis": "none",
+  "Alopochen aegyptiaca": "species",
+  "Anas": "genus",
+  "Anas clypeata": "species",
+  "Anas crecca": "species",
+  "Anas penelope": "species",
+  "Anas platyrhynchos": "species",
+  "Anas strepera": "species",
+  "Anser": "genus",
+  "Anser anser": "species",
+  "Apodemus sylvaticus": "species",
+  "Ardea": "genus",
+  "Ardea alba": "species",
+  "Ardea cinerea": "species",
+  "Arvicola amphibius": "none",
+  "Aves": "class",
+  "Aythya fuligula": "species",
+  "Bos taurus": "species",
+  "Botaurus": "genus",
+  "Botaurus stellaris": "species",
+  "Branta canadensis": "species",
+  "Cairina moschata": "species",
+  "Canis lupus familiaris": "genus",
+  "Capreolus capreolus": "species",
+  "Castor fiber": "species",
+  "Cervus elaphus": "species",
+  "Chroicocephalus ridibundus": "none",
+  "Coloeus monedula": "none",
+  "Columba oenas": "species",
+  "Columba palumbus": "species",
+  "Corvus corax": "species",
+  "Corvus corone": "species",
+  "Cyanistes caeruleus": "species",
+  "Cygnus olor": "species",
+  "Cyprinus carpio": "none",
+  "Dendrocopos major": "species",
+  "Equus caballus": "species",
+  "Erinaceus europaeus": "species",
+  "Erithacus rubecula": "species",
+  "Felis catus": "species",
+  "Fringilla coelebs": "species",
+  "Fringilla montifringilla": "species",
+  "Fulica atra": "species",
+  "Gallinago gallinago": "species",
+  "Gallinula chloropus": "species",
+  "Garrulus glandarius": "species",
+  "Lepus europaeus": "species",
+  "Luscinia svecica": "none",
+  "Lutra lutra": "species",
+  "Martes": "genus",
+  "Martes foina": "species",
+  "Martes martes": "species",
+  "Meles meles": "species",
+  "Mustela erminea": "species",
+  "Mustela nivalis": "species",
+  "Mustela putorius": "species",
+  "Myocastor coypus": "species",
+  "Myodes glareolus": "species",
+  "Ondatra zibethicus": "species",
+  "Oryctolagus cuniculus": "species",
+  "Ovis aries": "species",
+  "Parus major": "species",
+  "Phalacrocorax carbo": "species",
+  "Phasianus colchicus": "species",
+  "Phoenicurus phoenicurus": "species",
+  "Pica pica": "species",
+  "Picus viridis": "species",
+  "Podiceps cristatus": "none",
+  "Procyon lotor": "species",
+  "Prunella modularis": "species",
+  "Rallus aquaticus": "species",
+  "Rattus norvegicus": "species",
+  "Sciurus vulgaris": "species",
+  "Scolopax rusticola": "species",
+  "Soricidae": "family",
+  "Strix aluco": "species",
+  "Sturnus vulgaris": "species",
+  "Sus scrofa": "species",
+  "Sylvia atricapilla": "species",
+  "Tachybaptus ruficollis": "species",
+  "Tadorna ferruginea": "species",
+  "Tringa ochropus": "species",
+  "Troglodytes troglodytes": "species",
+  "Turdus": "genus",
+  "Turdus iliacus": "species",
+  "Turdus merula": "species",
+  "Turdus philomelos": "species",
+  "Tyto alba": "species",
+  "Vulpes vulpes": "species"
+ },
+ "T": {
+  "Accipiter gentilis": {
+   "kind": "species",
+   "genera": [
+    "accipiter"
+   ],
+   "species": [
+    "('accipiter', 'gentilis')"
+   ],
+   "family": [
+    "accipitridae"
+   ],
+   "order": [
+    "accipitriformes"
+   ],
+   "cls": "aves"
+  },
+  "Acrocephalus schoenobaenus": {
+   "kind": "species",
+   "genera": [
+    "acrocephalus"
+   ],
+   "species": [
+    "('acrocephalus', 'schoenobaenus')"
+   ],
+   "family": [
+    "acrocephalidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Acrocephalus scirpaceus": {
+   "kind": "species",
+   "genera": [
+    "acrocephalus"
+   ],
+   "species": [
+    "('acrocephalus', 'scirpaceus')"
+   ],
+   "family": [
+    "acrocephalidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Aix galericulata": {
+   "kind": "species",
+   "genera": [
+    "aix"
+   ],
+   "species": [
+    "('aix', 'galericulata')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Alcedo atthis": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Alcedo atthis"
+  },
+  "Alopochen aegyptiaca": {
+   "kind": "species",
+   "genera": [
+    "alopochen"
+   ],
+   "species": [
+    "('alopochen', 'aegyptiaca')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Anas": {
+   "kind": "genus",
+   "genera": [
+    "anas"
+   ],
+   "species": [],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Anas clypeata": {
+   "kind": "species",
+   "genera": [
+    "anas"
+   ],
+   "species": [
+    "('anas', 'clypeata')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Anas crecca": {
+   "kind": "species",
+   "genera": [
+    "anas"
+   ],
+   "species": [
+    "('anas', 'crecca')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Anas penelope": {
+   "kind": "species",
+   "genera": [
+    "anas"
+   ],
+   "species": [
+    "('anas', 'penelope')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Anas platyrhynchos": {
+   "kind": "species",
+   "genera": [
+    "anas"
+   ],
+   "species": [
+    "('anas', 'platyrhynchos')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Anas strepera": {
+   "kind": "species",
+   "genera": [
+    "anas"
+   ],
+   "species": [
+    "('anas', 'strepera')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Anser": {
+   "kind": "genus",
+   "genera": [
+    "anser"
+   ],
+   "species": [],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Anser anser": {
+   "kind": "species",
+   "genera": [
+    "anser"
+   ],
+   "species": [
+    "('anser', 'anser')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Apodemus sylvaticus": {
+   "kind": "species",
+   "genera": [
+    "apodemus"
+   ],
+   "species": [
+    "('apodemus', 'sylvaticus')"
+   ],
+   "family": [
+    "muridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Ardea": {
+   "kind": "genus",
+   "genera": [
+    "ardea"
+   ],
+   "species": [],
+   "family": [
+    "ardeidae"
+   ],
+   "order": [
+    "pelecaniformes"
+   ],
+   "cls": "aves"
+  },
+  "Ardea alba": {
+   "kind": "species",
+   "genera": [
+    "ardea"
+   ],
+   "species": [
+    "('ardea', 'alba')"
+   ],
+   "family": [
+    "ardeidae"
+   ],
+   "order": [
+    "pelecaniformes"
+   ],
+   "cls": "aves"
+  },
+  "Ardea cinerea": {
+   "kind": "species",
+   "genera": [
+    "ardea"
+   ],
+   "species": [
+    "('ardea', 'cinerea')"
+   ],
+   "family": [
+    "ardeidae"
+   ],
+   "order": [
+    "pelecaniformes"
+   ],
+   "cls": "aves"
+  },
+  "Arvicola amphibius": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Arvicola amphibius"
+  },
+  "Aves": {
+   "kind": "class",
+   "cls": "aves",
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": []
+  },
+  "Aythya fuligula": {
+   "kind": "species",
+   "genera": [
+    "aythya"
+   ],
+   "species": [
+    "('aythya', 'fuligula')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Bos taurus": {
+   "kind": "species",
+   "genera": [
+    "bos"
+   ],
+   "species": [
+    "('bos', 'taurus')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Botaurus": {
+   "kind": "genus",
+   "genera": [
+    "botaurus"
+   ],
+   "species": [],
+   "family": [
+    "ardeidae"
+   ],
+   "order": [
+    "pelecaniformes"
+   ],
+   "cls": "aves"
+  },
+  "Botaurus stellaris": {
+   "kind": "species",
+   "genera": [
+    "botaurus"
+   ],
+   "species": [
+    "('botaurus', 'stellaris')"
+   ],
+   "family": [
+    "ardeidae"
+   ],
+   "order": [
+    "pelecaniformes"
+   ],
+   "cls": "aves"
+  },
+  "Branta canadensis": {
+   "kind": "species",
+   "genera": [
+    "branta"
+   ],
+   "species": [
+    "('branta', 'canadensis')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Cairina moschata": {
+   "kind": "species",
+   "genera": [
+    "cairina"
+   ],
+   "species": [
+    "('cairina', 'moschata')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Canis lupus familiaris": {
+   "kind": "genus",
+   "genera": [
+    "canis"
+   ],
+   "species": [],
+   "family": [
+    "canidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Capreolus capreolus": {
+   "kind": "species",
+   "genera": [
+    "capreolus"
+   ],
+   "species": [
+    "('capreolus', 'capreolus')"
+   ],
+   "family": [
+    "cervidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Castor fiber": {
+   "kind": "species",
+   "genera": [
+    "castor"
+   ],
+   "species": [
+    "('castor', 'fiber')"
+   ],
+   "family": [
+    "castoridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Cervus elaphus": {
+   "kind": "species",
+   "genera": [
+    "cervus"
+   ],
+   "species": [
+    "('cervus', 'elaphus')"
+   ],
+   "family": [
+    "cervidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Chroicocephalus ridibundus": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Chroicocephalus ridibundus"
+  },
+  "Coloeus monedula": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Coloeus monedula"
+  },
+  "Columba oenas": {
+   "kind": "species",
+   "genera": [
+    "columba"
+   ],
+   "species": [
+    "('columba', 'oenas')"
+   ],
+   "family": [
+    "columbidae"
+   ],
+   "order": [
+    "columbiformes"
+   ],
+   "cls": "aves"
+  },
+  "Columba palumbus": {
+   "kind": "species",
+   "genera": [
+    "columba"
+   ],
+   "species": [
+    "('columba', 'palumbus')"
+   ],
+   "family": [
+    "columbidae"
+   ],
+   "order": [
+    "columbiformes"
+   ],
+   "cls": "aves"
+  },
+  "Corvus corax": {
+   "kind": "species",
+   "genera": [
+    "corvus"
+   ],
+   "species": [
+    "('corvus', 'corax')"
+   ],
+   "family": [
+    "corvidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Corvus corone": {
+   "kind": "species",
+   "genera": [
+    "corvus"
+   ],
+   "species": [
+    "('corvus', 'corone')"
+   ],
+   "family": [
+    "corvidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Cyanistes caeruleus": {
+   "kind": "species",
+   "genera": [
+    "cyanistes"
+   ],
+   "species": [
+    "('cyanistes', 'caeruleus')"
+   ],
+   "family": [
+    "paridae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Cygnus olor": {
+   "kind": "species",
+   "genera": [
+    "cygnus"
+   ],
+   "species": [
+    "('cygnus', 'olor')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Cyprinus carpio": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Cyprinus carpio"
+  },
+  "Dendrocopos major": {
+   "kind": "species",
+   "genera": [
+    "dendrocopos"
+   ],
+   "species": [
+    "('dendrocopos', 'major')"
+   ],
+   "family": [
+    "picidae"
+   ],
+   "order": [
+    "piciformes"
+   ],
+   "cls": "aves"
+  },
+  "Equus caballus": {
+   "kind": "species",
+   "genera": [
+    "equus"
+   ],
+   "species": [
+    "('equus', 'caballus')"
+   ],
+   "family": [
+    "equidae"
+   ],
+   "order": [
+    "perissodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Erinaceus europaeus": {
+   "kind": "species",
+   "genera": [
+    "erinaceus"
+   ],
+   "species": [
+    "('erinaceus', 'europaeus')"
+   ],
+   "family": [
+    "erinaceidae"
+   ],
+   "order": [
+    "eulipotyphla"
+   ],
+   "cls": "mammalia"
+  },
+  "Erithacus rubecula": {
+   "kind": "species",
+   "genera": [
+    "erithacus"
+   ],
+   "species": [
+    "('erithacus', 'rubecula')"
+   ],
+   "family": [
+    "muscicapidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Felis catus": {
+   "kind": "species",
+   "genera": [
+    "felis"
+   ],
+   "species": [
+    "('felis', 'catus')"
+   ],
+   "family": [
+    "felidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Fringilla coelebs": {
+   "kind": "species",
+   "genera": [
+    "fringilla"
+   ],
+   "species": [
+    "('fringilla', 'coelebs')"
+   ],
+   "family": [
+    "fringillidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Fringilla montifringilla": {
+   "kind": "species",
+   "genera": [
+    "fringilla"
+   ],
+   "species": [
+    "('fringilla', 'montifringilla')"
+   ],
+   "family": [
+    "fringillidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Fulica atra": {
+   "kind": "species",
+   "genera": [
+    "fulica"
+   ],
+   "species": [
+    "('fulica', 'atra')"
+   ],
+   "family": [
+    "rallidae"
+   ],
+   "order": [
+    "gruiformes"
+   ],
+   "cls": "aves"
+  },
+  "Gallinago gallinago": {
+   "kind": "species",
+   "genera": [
+    "gallinago"
+   ],
+   "species": [
+    "('gallinago', 'gallinago')"
+   ],
+   "family": [
+    "scolopacidae"
+   ],
+   "order": [
+    "charadriiformes"
+   ],
+   "cls": "aves"
+  },
+  "Gallinula chloropus": {
+   "kind": "species",
+   "genera": [
+    "gallinula"
+   ],
+   "species": [
+    "('gallinula', 'chloropus')"
+   ],
+   "family": [
+    "rallidae"
+   ],
+   "order": [
+    "gruiformes"
+   ],
+   "cls": "aves"
+  },
+  "Garrulus glandarius": {
+   "kind": "species",
+   "genera": [
+    "garrulus"
+   ],
+   "species": [
+    "('garrulus', 'glandarius')"
+   ],
+   "family": [
+    "corvidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Lepus europaeus": {
+   "kind": "species",
+   "genera": [
+    "lepus"
+   ],
+   "species": [
+    "('lepus', 'europaeus')"
+   ],
+   "family": [
+    "leporidae"
+   ],
+   "order": [
+    "lagomorpha"
+   ],
+   "cls": "mammalia"
+  },
+  "Luscinia svecica": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Luscinia svecica"
+  },
+  "Lutra lutra": {
+   "kind": "species",
+   "genera": [
+    "lutra"
+   ],
+   "species": [
+    "('lutra', 'lutra')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Martes": {
+   "kind": "genus",
+   "genera": [
+    "martes"
+   ],
+   "species": [],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Martes foina": {
+   "kind": "species",
+   "genera": [
+    "martes"
+   ],
+   "species": [
+    "('martes', 'foina')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Martes martes": {
+   "kind": "species",
+   "genera": [
+    "martes"
+   ],
+   "species": [
+    "('martes', 'martes')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Meles meles": {
+   "kind": "species",
+   "genera": [
+    "meles"
+   ],
+   "species": [
+    "('meles', 'meles')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Mustela erminea": {
+   "kind": "species",
+   "genera": [
+    "mustela"
+   ],
+   "species": [
+    "('mustela', 'erminea')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Mustela nivalis": {
+   "kind": "species",
+   "genera": [
+    "mustela"
+   ],
+   "species": [
+    "('mustela', 'nivalis')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Mustela putorius": {
+   "kind": "species",
+   "genera": [
+    "mustela"
+   ],
+   "species": [
+    "('mustela', 'putorius')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Myocastor coypus": {
+   "kind": "species",
+   "genera": [
+    "myocastor"
+   ],
+   "species": [
+    "('myocastor', 'coypus')"
+   ],
+   "family": [
+    "myocastoridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Myodes glareolus": {
+   "kind": "species",
+   "genera": [
+    "myodes"
+   ],
+   "species": [
+    "('myodes', 'glareolus')"
+   ],
+   "family": [
+    "cricetidae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Ondatra zibethicus": {
+   "kind": "species",
+   "genera": [
+    "ondatra"
+   ],
+   "species": [
+    "('ondatra', 'zibethicus')"
+   ],
+   "family": [
+    "cricetidae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Oryctolagus cuniculus": {
+   "kind": "species",
+   "genera": [
+    "oryctolagus"
+   ],
+   "species": [
+    "('oryctolagus', 'cuniculus')"
+   ],
+   "family": [
+    "leporidae"
+   ],
+   "order": [
+    "lagomorpha"
+   ],
+   "cls": "mammalia"
+  },
+  "Ovis aries": {
+   "kind": "species",
+   "genera": [
+    "ovis"
+   ],
+   "species": [
+    "('ovis', 'aries')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Parus major": {
+   "kind": "species",
+   "genera": [
+    "parus"
+   ],
+   "species": [
+    "('parus', 'major')"
+   ],
+   "family": [
+    "paridae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Phalacrocorax carbo": {
+   "kind": "species",
+   "genera": [
+    "phalacrocorax"
+   ],
+   "species": [
+    "('phalacrocorax', 'carbo')"
+   ],
+   "family": [
+    "phalacrocoracidae"
+   ],
+   "order": [
+    "suliformes"
+   ],
+   "cls": "aves"
+  },
+  "Phasianus colchicus": {
+   "kind": "species",
+   "genera": [
+    "phasianus"
+   ],
+   "species": [
+    "('phasianus', 'colchicus')"
+   ],
+   "family": [
+    "phasianidae"
+   ],
+   "order": [
+    "galliformes"
+   ],
+   "cls": "aves"
+  },
+  "Phoenicurus phoenicurus": {
+   "kind": "species",
+   "genera": [
+    "phoenicurus"
+   ],
+   "species": [
+    "('phoenicurus', 'phoenicurus')"
+   ],
+   "family": [
+    "muscicapidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Pica pica": {
+   "kind": "species",
+   "genera": [
+    "pica"
+   ],
+   "species": [
+    "('pica', 'pica')"
+   ],
+   "family": [
+    "corvidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Picus viridis": {
+   "kind": "species",
+   "genera": [
+    "picus"
+   ],
+   "species": [
+    "('picus', 'viridis')"
+   ],
+   "family": [
+    "picidae"
+   ],
+   "order": [
+    "piciformes"
+   ],
+   "cls": "aves"
+  },
+  "Podiceps cristatus": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Podiceps cristatus"
+  },
+  "Procyon lotor": {
+   "kind": "species",
+   "genera": [
+    "procyon"
+   ],
+   "species": [
+    "('procyon', 'lotor')"
+   ],
+   "family": [
+    "procyonidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Prunella modularis": {
+   "kind": "species",
+   "genera": [
+    "prunella"
+   ],
+   "species": [
+    "('prunella', 'modularis')"
+   ],
+   "family": [
+    "prunellidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Rallus aquaticus": {
+   "kind": "species",
+   "genera": [
+    "rallus"
+   ],
+   "species": [
+    "('rallus', 'aquaticus')"
+   ],
+   "family": [
+    "rallidae"
+   ],
+   "order": [
+    "gruiformes"
+   ],
+   "cls": "aves"
+  },
+  "Rattus norvegicus": {
+   "kind": "species",
+   "genera": [
+    "rattus"
+   ],
+   "species": [
+    "('rattus', 'norvegicus')"
+   ],
+   "family": [
+    "muridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Sciurus vulgaris": {
+   "kind": "species",
+   "genera": [
+    "sciurus"
+   ],
+   "species": [
+    "('sciurus', 'vulgaris')"
+   ],
+   "family": [
+    "sciuridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Scolopax rusticola": {
+   "kind": "species",
+   "genera": [
+    "scolopax"
+   ],
+   "species": [
+    "('scolopax', 'rusticola')"
+   ],
+   "family": [
+    "scolopacidae"
+   ],
+   "order": [
+    "charadriiformes"
+   ],
+   "cls": "aves"
+  },
+  "Soricidae": {
+   "kind": "family",
+   "family": [
+    "soricidae"
+   ],
+   "order": [
+    "eulipotyphla"
+   ],
+   "cls": "mammalia",
+   "genera": [],
+   "species": []
+  },
+  "Strix aluco": {
+   "kind": "species",
+   "genera": [
+    "strix"
+   ],
+   "species": [
+    "('strix', 'aluco')"
+   ],
+   "family": [
+    "strigidae"
+   ],
+   "order": [
+    "strigiformes"
+   ],
+   "cls": "aves"
+  },
+  "Sturnus vulgaris": {
+   "kind": "species",
+   "genera": [
+    "sturnus"
+   ],
+   "species": [
+    "('sturnus', 'vulgaris')"
+   ],
+   "family": [
+    "sturnidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Sus scrofa": {
+   "kind": "species",
+   "genera": [
+    "sus"
+   ],
+   "species": [
+    "('sus', 'scrofa')"
+   ],
+   "family": [
+    "suidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Sylvia atricapilla": {
+   "kind": "species",
+   "genera": [
+    "sylvia"
+   ],
+   "species": [
+    "('sylvia', 'atricapilla')"
+   ],
+   "family": [
+    "sylviidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Tachybaptus ruficollis": {
+   "kind": "species",
+   "genera": [
+    "tachybaptus"
+   ],
+   "species": [
+    "('tachybaptus', 'ruficollis')"
+   ],
+   "family": [
+    "podicipedidae"
+   ],
+   "order": [
+    "podicipediformes"
+   ],
+   "cls": "aves"
+  },
+  "Tadorna ferruginea": {
+   "kind": "species",
+   "genera": [
+    "tadorna"
+   ],
+   "species": [
+    "('tadorna', 'ferruginea')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Tringa ochropus": {
+   "kind": "species",
+   "genera": [
+    "tringa"
+   ],
+   "species": [
+    "('tringa', 'ochropus')"
+   ],
+   "family": [
+    "scolopacidae"
+   ],
+   "order": [
+    "charadriiformes"
+   ],
+   "cls": "aves"
+  },
+  "Troglodytes troglodytes": {
+   "kind": "species",
+   "genera": [
+    "troglodytes"
+   ],
+   "species": [
+    "('troglodytes', 'troglodytes')"
+   ],
+   "family": [
+    "troglodytidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Turdus": {
+   "kind": "genus",
+   "genera": [
+    "turdus"
+   ],
+   "species": [],
+   "family": [
+    "turdidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Turdus iliacus": {
+   "kind": "species",
+   "genera": [
+    "turdus"
+   ],
+   "species": [
+    "('turdus', 'iliacus')"
+   ],
+   "family": [
+    "turdidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Turdus merula": {
+   "kind": "species",
+   "genera": [
+    "turdus"
+   ],
+   "species": [
+    "('turdus', 'merula')"
+   ],
+   "family": [
+    "turdidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Turdus philomelos": {
+   "kind": "species",
+   "genera": [
+    "turdus"
+   ],
+   "species": [
+    "('turdus', 'philomelos')"
+   ],
+   "family": [
+    "turdidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Tyto alba": {
+   "kind": "species",
+   "genera": [
+    "tyto"
+   ],
+   "species": [
+    "('tyto', 'alba')"
+   ],
+   "family": [
+    "tytonidae"
+   ],
+   "order": [
+    "strigiformes"
+   ],
+   "cls": "aves"
+  },
+  "Vulpes vulpes": {
+   "kind": "species",
+   "genera": [
+    "vulpes"
+   ],
+   "species": [
+    "('vulpes', 'vulpes')"
+   ],
+   "family": [
+    "canidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  }
+ },
+ "first_after": {
+  "c2be0076-37f8-4619-b52e-4cac99e50c5e": [
+   "Alcedo atthis",
+   "Canis lupus familiaris"
+  ],
+  "3232bcfd-5dfa-496e-b7ab-14593bb1b7f1": [
+   "Anas platyrhynchos",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Phalacrocorax carbo"
+  ],
+  "885bf8af-bd28-4c7c-a26e-e53e9447a4fe": [
+   "Arvicola amphibius"
+  ],
+  "1e0a2c01-1e58-4b27-a391-9522a93f4525": [
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo"
+  ],
+  "cb4d1377-3e1e-41b2-8c2b-3fdd112e31c5": [
+   "Erithacus rubecula",
+   "Troglodytes troglodytes"
+  ],
+  "b6b8336a-328a-46d4-80ba-18e37f45905a": [
+   "Anas platyrhynchos",
+   "Ardea cinerea",
+   "Fulica atra"
+  ],
+  "48a46744-2458-455c-9f02-bd8f1bf0d021": [
+   "Aix galericulata",
+   "Anas crecca",
+   "Anas platyrhynchos",
+   "Anas strepera",
+   "Anser",
+   "Anser anser",
+   "Ardea cinerea",
+   "Branta canadensis",
+   "Capreolus capreolus",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Myocastor coypus",
+   "Ondatra zibethicus",
+   "Rattus norvegicus",
+   "Sus scrofa",
+   "Tachybaptus ruficollis"
+  ],
+  "13935288-c1c6-4a9f-b647-06f9ee67439c": [
+   "Aix galericulata",
+   "Anas crecca",
+   "Anas platyrhynchos",
+   "Ardea cinerea",
+   "Arvicola amphibius",
+   "Branta canadensis",
+   "Cygnus olor",
+   "Fulica atra",
+   "Ondatra zibethicus",
+   "Rattus norvegicus",
+   "Sus scrofa",
+   "Vulpes vulpes"
+  ],
+  "2df5259b-b4b4-4f43-8cf7-effcced06d6f": [
+   "Acrocephalus schoenobaenus",
+   "Acrocephalus scirpaceus",
+   "Anas crecca",
+   "Anas platyrhynchos",
+   "Anas strepera",
+   "Aves",
+   "Branta canadensis",
+   "Cygnus olor",
+   "Gallinula chloropus",
+   "Myocastor coypus",
+   "Podiceps cristatus",
+   "Rattus norvegicus",
+   "Vulpes vulpes"
+  ],
+  "ff1535c0-6b5d-44be-b3ef-c4d4204dad74": [
+   "Aix galericulata",
+   "Anas strepera",
+   "Apodemus sylvaticus",
+   "Ardea cinerea",
+   "Capreolus capreolus",
+   "Castor fiber",
+   "Erithacus rubecula",
+   "Garrulus glandarius",
+   "Mustela putorius",
+   "Myocastor coypus",
+   "Parus major",
+   "Procyon lotor",
+   "Rallus aquaticus",
+   "Rattus norvegicus",
+   "Soricidae",
+   "Strix aluco",
+   "Sus scrofa",
+   "Troglodytes troglodytes",
+   "Turdus merula",
+   "Turdus philomelos",
+   "Tyto alba",
+   "Vulpes vulpes"
+  ],
+  "ff10c765-9ecf-422f-9168-e861dc7debe0": [
+   "Alcedo atthis",
+   "Anas platyrhynchos",
+   "Branta canadensis",
+   "Cyprinus carpio",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Myocastor coypus",
+   "Phalacrocorax carbo",
+   "Podiceps cristatus"
+  ],
+  "6e7f7ac3-5b6f-4e24-824c-f35342bdbaa9": [
+   "Anas crecca",
+   "Anas platyrhynchos",
+   "Anas strepera",
+   "Arvicola amphibius",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Ondatra zibethicus",
+   "Rattus norvegicus",
+   "Soricidae",
+   "Vulpes vulpes"
+  ],
+  "ac2e9a64-fdd5-4060-ae52-7d20a5d56435": [
+   "Anser anser",
+   "Fulica atra",
+   "Phalacrocorax carbo"
+  ],
+  "4c0e35fa-6c31-4b7e-a748-8989667b27e7": [
+   "Anas",
+   "Anas strepera",
+   "Ardea cinerea",
+   "Bos taurus",
+   "Columba palumbus",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Mustela putorius",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Rattus norvegicus"
+  ],
+  "10abbd34-ff9a-4b31-a9b1-e84d5d23b3bb": [
+   "Aix galericulata",
+   "Capreolus capreolus",
+   "Fulica atra",
+   "Martes foina",
+   "Ondatra zibethicus",
+   "Tachybaptus ruficollis",
+   "Vulpes vulpes"
+  ],
+  "ce943ced-1bcf-4140-9a2e-e8ee5e8c10e6": [
+   "Anas platyrhynchos",
+   "Anas strepera",
+   "Ardea",
+   "Ardea cinerea",
+   "Aves",
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Corvus corone",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Rattus norvegicus",
+   "Vulpes vulpes"
+  ],
+  "49a5ae46-99ae-4565-be2d-b4206aabb06c": [
+   "Anas",
+   "Apodemus sylvaticus",
+   "Capreolus capreolus",
+   "Fulica atra",
+   "Martes",
+   "Martes foina",
+   "Myodes glareolus",
+   "Ondatra zibethicus",
+   "Phasianus colchicus",
+   "Podiceps cristatus",
+   "Rattus norvegicus",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "9541cd66-93ee-42e6-b618-68ff242bb913": [
+   "Aix galericulata",
+   "Alopochen aegyptiaca",
+   "Anas",
+   "Anas crecca",
+   "Anas strepera",
+   "Ardea cinerea",
+   "Capreolus capreolus",
+   "Fulica atra",
+   "Gallinago gallinago",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Mustela putorius",
+   "Tachybaptus ruficollis",
+   "Tyto alba",
+   "Vulpes vulpes"
+  ],
+  "5c095f1d-21d2-4272-87f5-fb3f633a15f5": [
+   "Anas",
+   "Anas crecca",
+   "Anas strepera",
+   "Anser anser",
+   "Arvicola amphibius",
+   "Castor fiber",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Mustela putorius",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Rattus norvegicus",
+   "Tachybaptus ruficollis"
+  ],
+  "7e52ad94-4d8e-41d2-a3e7-701d10c2492f": [
+   "Anas",
+   "Anser anser",
+   "Apodemus sylvaticus",
+   "Ardea cinerea",
+   "Arvicola amphibius",
+   "Erinaceus europaeus",
+   "Fulica atra",
+   "Oryctolagus cuniculus",
+   "Rattus norvegicus",
+   "Vulpes vulpes"
+  ],
+  "56128022-6061-4b59-b15a-65da16115780": [
+   "Acrocephalus schoenobaenus",
+   "Alopochen aegyptiaca",
+   "Anas",
+   "Anas crecca",
+   "Anas strepera",
+   "Anser anser",
+   "Branta canadensis",
+   "Fringilla coelebs",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Rattus norvegicus",
+   "Tachybaptus ruficollis"
+  ],
+  "9a72bd3a-2243-4ced-af9f-34df32483e55": [
+   "Acrocephalus scirpaceus",
+   "Anas",
+   "Anas strepera",
+   "Felis catus",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Ondatra zibethicus",
+   "Rallus aquaticus"
+  ],
+  "81e247d0-edc9-4520-bd90-a0fba0e44678": [
+   "Anas",
+   "Anas clypeata",
+   "Anas strepera",
+   "Aythya fuligula",
+   "Castor fiber",
+   "Cyprinus carpio",
+   "Felis catus",
+   "Gallinula chloropus",
+   "Martes foina",
+   "Martes martes",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Rattus norvegicus",
+   "Tachybaptus ruficollis"
+  ],
+  "7c989f1e-4fcb-4584-ae47-cdcdc6e34d06": [
+   "Anas",
+   "Anas crecca",
+   "Apodemus sylvaticus",
+   "Arvicola amphibius",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Ondatra zibethicus"
+  ],
+  "8d2dae8d-ad00-443b-9439-2fa7da62263c": [
+   "Alcedo atthis",
+   "Anas",
+   "Ardea alba",
+   "Capreolus capreolus",
+   "Castor fiber",
+   "Columba palumbus",
+   "Corvus corone",
+   "Gallinula chloropus",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Mustela erminea",
+   "Phasianus colchicus",
+   "Rattus norvegicus",
+   "Turdus merula",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "6a3e4725-fe3a-479c-866a-4dc743cc36d8": [
+   "Anas",
+   "Anas platyrhynchos",
+   "Anas strepera",
+   "Apodemus sylvaticus",
+   "Ardea alba",
+   "Ardea cinerea",
+   "Arvicola amphibius",
+   "Castor fiber",
+   "Coloeus monedula",
+   "Columba palumbus",
+   "Corvus corax",
+   "Corvus corone",
+   "Cyanistes caeruleus",
+   "Dendrocopos major",
+   "Erithacus rubecula",
+   "Felis catus",
+   "Fringilla coelebs",
+   "Gallinula chloropus",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Mustela erminea",
+   "Mustela putorius",
+   "Parus major",
+   "Phasianus colchicus",
+   "Phoenicurus phoenicurus",
+   "Pica pica",
+   "Picus viridis",
+   "Sciurus vulgaris",
+   "Scolopax rusticola",
+   "Strix aluco",
+   "Sylvia atricapilla",
+   "Troglodytes troglodytes",
+   "Turdus",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "91aaf763-1356-4e73-a0b4-19d8bd5856ca": [
+   "Accipiter gentilis",
+   "Aix galericulata",
+   "Anas",
+   "Anas crecca",
+   "Anas strepera",
+   "Apodemus sylvaticus",
+   "Ardea alba",
+   "Ardea cinerea",
+   "Arvicola amphibius",
+   "Aythya fuligula",
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Castor fiber",
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Erinaceus europaeus",
+   "Erithacus rubecula",
+   "Felis catus",
+   "Fringilla coelebs",
+   "Fringilla montifringilla",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Lutra lutra",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Mustela erminea",
+   "Parus major",
+   "Phasianus colchicus",
+   "Prunella modularis",
+   "Rallus aquaticus",
+   "Rattus norvegicus",
+   "Sciurus vulgaris",
+   "Scolopax rusticola",
+   "Strix aluco",
+   "Tringa ochropus",
+   "Troglodytes troglodytes",
+   "Turdus",
+   "Turdus iliacus",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "d2f5034c-3699-4e62-af4d-d6127799eaa2": [
+   "Aix galericulata",
+   "Alopochen aegyptiaca",
+   "Anas",
+   "Ardea alba",
+   "Arvicola amphibius",
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Lutra lutra",
+   "Martes",
+   "Martes foina",
+   "Mustela erminea",
+   "Mustela putorius",
+   "Parus major",
+   "Phalacrocorax carbo",
+   "Rattus norvegicus",
+   "Sciurus vulgaris",
+   "Troglodytes troglodytes",
+   "Turdus merula",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "eb05cc7b-0ffe-466b-9b8d-f379428c5f60": [
+   "Alcedo atthis",
+   "Anas",
+   "Ardea alba",
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Corvus corone",
+   "Cygnus olor",
+   "Gallinula chloropus",
+   "Lutra lutra",
+   "Mustela erminea",
+   "Mustela putorius",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Rallus aquaticus",
+   "Tachybaptus ruficollis"
+  ],
+  "91d9abdd-da56-49a0-8c07-fa6305f39d6c": [
+   "Anas strepera",
+   "Anser anser",
+   "Apodemus sylvaticus",
+   "Felis catus",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Ondatra zibethicus",
+   "Rallus aquaticus",
+   "Tachybaptus ruficollis"
+  ],
+  "921dc90e-7b0d-4acb-83ba-17766aee7c2e": [
+   "Anas",
+   "Anser anser",
+   "Ardea alba",
+   "Ardea cinerea",
+   "Corvus corone",
+   "Erithacus rubecula",
+   "Lutra lutra",
+   "Ondatra zibethicus",
+   "Parus major",
+   "Rattus norvegicus",
+   "Vulpes vulpes"
+  ],
+  "9135751a-90f8-407e-9a07-139313a73924": [
+   "Anas",
+   "Anser anser",
+   "Castor fiber",
+   "Garrulus glandarius",
+   "Lutra lutra",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Rallus aquaticus"
+  ],
+  "a934bb70-90d5-4408-82b9-351c6c8c8ed8": [
+   "Aix galericulata",
+   "Anas",
+   "Anas crecca",
+   "Anas strepera",
+   "Ardea cinerea",
+   "Arvicola amphibius",
+   "Capreolus capreolus",
+   "Castor fiber",
+   "Columba palumbus",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Lepus europaeus",
+   "Martes foina",
+   "Ondatra zibethicus",
+   "Procyon lotor",
+   "Rattus norvegicus",
+   "Soricidae",
+   "Tachybaptus ruficollis"
+  ],
+  "a56642ab-cc0d-4884-ab65-f0edef38ea1a": [
+   "Anas crecca",
+   "Ardea cinerea",
+   "Capreolus capreolus",
+   "Felis catus",
+   "Lepus europaeus",
+   "Martes martes",
+   "Mustela putorius",
+   "Ondatra zibethicus",
+   "Oryctolagus cuniculus",
+   "Rattus norvegicus",
+   "Vulpes vulpes"
+  ],
+  "797916e0-ec10-43d5-955b-8d49d0567ea7": [
+   "Alopochen aegyptiaca",
+   "Anas",
+   "Anas crecca",
+   "Anser anser",
+   "Apodemus sylvaticus",
+   "Aythya fuligula",
+   "Capreolus capreolus",
+   "Castor fiber",
+   "Cygnus olor",
+   "Gallinula chloropus",
+   "Martes foina",
+   "Mustela erminea",
+   "Mustela nivalis",
+   "Mustela putorius",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Podiceps cristatus",
+   "Rattus norvegicus",
+   "Tachybaptus ruficollis"
+  ],
+  "d18b1561-1cc6-4ba7-890e-81006a981650": [
+   "Anas",
+   "Anas crecca",
+   "Anas strepera",
+   "Ardea cinerea",
+   "Capreolus capreolus",
+   "Felis catus",
+   "Gallinula chloropus",
+   "Lepus europaeus",
+   "Ondatra zibethicus",
+   "Vulpes vulpes"
+  ],
+  "e254a13c-26e8-483d-b664-4a0f1f4e9995": [
+   "Alopochen aegyptiaca",
+   "Anas",
+   "Anas strepera",
+   "Cairina moschata",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo"
+  ],
+  "86a1813f-8627-4f74-9a47-3a58182e94c9": [
+   "Anas",
+   "Anas strepera",
+   "Apodemus sylvaticus",
+   "Ardea cinerea",
+   "Arvicola amphibius",
+   "Fulica atra",
+   "Martes foina",
+   "Rattus norvegicus",
+   "Vulpes vulpes"
+  ],
+  "08230763-4bf9-4508-b67c-a4c009a413f7": [
+   "Aix galericulata",
+   "Anas",
+   "Anas crecca",
+   "Anas strepera",
+   "Apodemus sylvaticus",
+   "Ardea cinerea",
+   "Castor fiber",
+   "Fulica atra",
+   "Gallinago gallinago",
+   "Gallinula chloropus",
+   "Martes",
+   "Mustela erminea",
+   "Mustela putorius",
+   "Phalacrocorax carbo",
+   "Rattus norvegicus",
+   "Vulpes vulpes"
+  ],
+  "2b477cf0-513d-4bbf-8f7f-0da95da9ab01": [
+   "Anas",
+   "Anas platyrhynchos",
+   "Anas strepera",
+   "Apodemus sylvaticus",
+   "Ardea cinerea",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Martes",
+   "Martes foina",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Rattus norvegicus",
+   "Vulpes vulpes"
+  ],
+  "9f30c22e-ae61-48cf-a81e-02dd091eee6d": [
+   "Anas platyrhynchos",
+   "Anas strepera",
+   "Apodemus sylvaticus",
+   "Ardea cinerea",
+   "Castor fiber",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Myocastor coypus",
+   "Ondatra zibethicus",
+   "Rallus aquaticus",
+   "Rattus norvegicus",
+   "Vulpes vulpes"
+  ],
+  "c609b4e3-40d6-4b88-a4a2-c2424d481c90": [
+   "Anas",
+   "Anas strepera",
+   "Anser anser",
+   "Branta canadensis",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Martes",
+   "Martes martes",
+   "Mustela putorius",
+   "Rattus norvegicus"
+  ],
+  "c13a5620-2add-44e2-8886-412e5d18ca05": [
+   "Ardea alba",
+   "Castor fiber",
+   "Cygnus olor"
+  ],
+  "305b5b0c-3248-4d3d-86cf-dbdad4d6ed29": [
+   "Alcedo atthis",
+   "Anas",
+   "Anas strepera",
+   "Anser",
+   "Ardea cinerea",
+   "Aythya fuligula",
+   "Branta canadensis",
+   "Canis lupus familiaris",
+   "Chroicocephalus ridibundus",
+   "Fulica atra",
+   "Martes foina",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo"
+  ],
+  "a77106d8-da9a-490b-9e0d-f3c01bcd4090": [
+   "Anas",
+   "Anas platyrhynchos",
+   "Canis lupus familiaris",
+   "Coloeus monedula",
+   "Columba palumbus",
+   "Corvus corone",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Lutra lutra",
+   "Martes foina",
+   "Mustela putorius",
+   "Ondatra zibethicus",
+   "Ovis aries",
+   "Sturnus vulgaris",
+   "Vulpes vulpes"
+  ],
+  "0e3a998e-05f1-40a3-b2dd-d244e9beb47e": [
+   "Alcedo atthis",
+   "Anas",
+   "Anas platyrhynchos",
+   "Anas strepera",
+   "Ardea cinerea",
+   "Aythya fuligula",
+   "Botaurus stellaris",
+   "Canis lupus familiaris",
+   "Corvus corone",
+   "Fulica atra",
+   "Gallinago gallinago",
+   "Gallinula chloropus",
+   "Luscinia svecica",
+   "Lutra lutra",
+   "Martes foina",
+   "Mustela nivalis",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Podiceps cristatus",
+   "Sciurus vulgaris",
+   "Sturnus vulgaris",
+   "Tachybaptus ruficollis",
+   "Turdus merula"
+  ],
+  "1285c76c-da49-4802-9574-de948aee44c9": [
+   "Acrocephalus schoenobaenus",
+   "Anas platyrhynchos",
+   "Anser anser",
+   "Ardea alba",
+   "Ardea cinerea",
+   "Aythya fuligula",
+   "Branta canadensis",
+   "Columba oenas",
+   "Corvus corone",
+   "Cygnus olor",
+   "Gallinula chloropus",
+   "Lepus europaeus",
+   "Lutra lutra",
+   "Martes foina",
+   "Mustela putorius",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Vulpes vulpes"
+  ],
+  "6e1a3602-a083-422c-849b-532cedbbdc9d": [
+   "Anas",
+   "Fulica atra",
+   "Lutra lutra",
+   "Phalacrocorax carbo",
+   "Podiceps cristatus",
+   "Rattus norvegicus"
+  ],
+  "5a53bcab-70ad-483f-9995-d9875cd8528d": [
+   "Anas",
+   "Anas strepera",
+   "Ardea cinerea",
+   "Fulica atra",
+   "Lepus europaeus",
+   "Lutra lutra",
+   "Mustela erminea",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo"
+  ],
+  "475cb7ce-c2fc-4b97-bf51-6d1a4172b9c6": [
+   "Lutra lutra",
+   "Podiceps cristatus",
+   "Rattus norvegicus"
+  ],
+  "f9b851d4-4827-450e-a965-63c11006c72a": [
+   "Anas",
+   "Anas penelope",
+   "Anas strepera",
+   "Ardea alba",
+   "Aythya fuligula",
+   "Chroicocephalus ridibundus",
+   "Corvus corone",
+   "Cygnus olor",
+   "Equus caballus",
+   "Lutra lutra",
+   "Martes foina",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Tachybaptus ruficollis",
+   "Vulpes vulpes"
+  ],
+  "373e7830-b1c4-4584-a476-260635d7be3d": [
+   "Anas platyrhynchos",
+   "Ardea alba",
+   "Ardea cinerea",
+   "Arvicola amphibius",
+   "Felis catus",
+   "Gallinago gallinago",
+   "Gallinula chloropus",
+   "Lutra lutra",
+   "Ondatra zibethicus",
+   "Parus major",
+   "Phalacrocorax carbo",
+   "Rallus aquaticus",
+   "Rattus norvegicus",
+   "Sturnus vulgaris"
+  ],
+  "0d78f8dd-c129-4632-ae9e-8cb0c2645569": [
+   "Anas",
+   "Anas platyrhynchos",
+   "Anas strepera",
+   "Anser anser",
+   "Ardea alba",
+   "Ardea cinerea",
+   "Arvicola amphibius",
+   "Branta canadensis",
+   "Canis lupus familiaris",
+   "Cygnus olor",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Lutra lutra",
+   "Meles meles",
+   "Ondatra zibethicus",
+   "Phalacrocorax carbo",
+   "Rattus norvegicus",
+   "Vulpes vulpes"
+  ],
+  "5b4fef9c-7458-4e6c-ba62-16776530296e": [
+   "Alcedo atthis",
+   "Anas",
+   "Anser anser",
+   "Cygnus olor",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Lutra lutra",
+   "Ondatra zibethicus",
+   "Podiceps cristatus",
+   "Tachybaptus ruficollis"
+  ]
+ }
+}

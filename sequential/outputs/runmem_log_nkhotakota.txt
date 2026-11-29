@@ -1,0 +1,19 @@
+nkhotakota 0.05 0.0 done 1 s
+nkhotakota 0.05 0.25 done 3 s
+nkhotakota 0.05 0.5 done 4 s
+nkhotakota 0.05 0.75 done 5 s
+nkhotakota 0.05 1.0 done 6 s
+nkhotakota 0.05 check {'alert_new': 81.84076086470527, 'alert_old': 81.84076086470527, 'stratified_new': 75.4648948578301, 'stratified_old': 71.32005907109162}
+nkhotakota 0.1 0.0 done 6 s
+nkhotakota 0.1 0.25 done 8 s
+nkhotakota 0.1 0.5 done 9 s
+nkhotakota 0.1 0.75 done 9 s
+nkhotakota 0.1 1.0 done 10 s
+nkhotakota 0.1 check {'alert_new': 82.4255561863427, 'alert_old': 82.4255561863427, 'stratified_new': 76.41238732540029, 'stratified_old': 71.44580732798735}
+nkhotakota 0.2 0.0 done 11 s
+nkhotakota 0.2 0.25 done 12 s
+nkhotakota 0.2 0.5 done 13 s
+nkhotakota 0.2 0.75 done 13 s
+nkhotakota 0.2 1.0 done 14 s
+nkhotakota 0.2 check {'alert_new': 84.44046351002414, 'alert_old': 84.44046351002414, 'stratified_new': 78.98476534608707, 'stratified_old': 73.9462216800831}
+nkhotakota written 14 s

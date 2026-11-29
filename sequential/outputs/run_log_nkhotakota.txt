@@ -1,0 +1,22 @@
+nkhotakota check1 {'n': 4284, 'mass_mismatch': 0, 'max_abs_mass_diff': 0.0, 'reg_pick_mismatch': 0, 'newcomer_mismatch': 0} 1 s
+nkhotakota check2 {"30": {"n": 4284, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 201, "seqs_known_in_paper_but_not_with_evaluated_only": 520, "coverage_site_mean": {"paper": 85.93647621195738, "full_side": 78.84283134021643, "full_strict": 67.30079842293415}, "coverage_site_mean_ge20": {"paper": 90.90052300747699, "full_side": 85.53483758362002, "full_strict": 76.45497119331776}}, "14": {"n": 4284, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 136, "seqs_known_in_paper_but_not_with_evaluated_only": 443, "coverage_site_mean": {"paper": 85.93647621195738, "full_side": 80.64527941635549, "full_strict": 68.9821475447214}, "coverage_site_mean_ge20": {"paper": 90.90052300747699, "full_side": 87.73560892379908, "full_strict": 78.76935810238112}}, "60": {"n": 4284, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 317, "seqs_known_in_paper_but_not_with_evaluated_only": 603, "coverage_site_mean": {"paper": 85.93647621195738, "full_side": 73.29917661100514, "full_strict": 64.61263332161994}, "coverage_site_mean_ge20": {"paper": 90.90052300747699, "full_side": 82.5366816946589, "full_strict": 73.75469727952651}}} 1 s
+nkhotakota open loop done 3 s
+nkhotakota min1 30 0.05 done 5 s
+nkhotakota min1 30 0.1 done 6 s
+nkhotakota min1 30 0.2 done 8 s
+nkhotakota min1 14 0.05 done 9 s
+nkhotakota min1 14 0.1 done 11 s
+nkhotakota min1 14 0.2 done 13 s
+nkhotakota min1 60 0.05 done 14 s
+nkhotakota min1 60 0.1 done 15 s
+nkhotakota min1 60 0.2 done 17 s
+nkhotakota carry 30 0.05 done 18 s
+nkhotakota carry 30 0.1 done 19 s
+nkhotakota carry 30 0.2 done 20 s
+nkhotakota carry 14 0.05 done 21 s
+nkhotakota carry 14 0.1 done 23 s
+nkhotakota carry 14 0.2 done 24 s
+nkhotakota carry 60 0.05 done 25 s
+nkhotakota carry 60 0.1 done 26 s
+nkhotakota carry 60 0.2 done 27 s
+nkhotakota written 27 s

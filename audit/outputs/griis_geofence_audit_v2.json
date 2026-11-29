@@ -1,0 +1,6700 @@
+{
+ "definition": "Audit of the GRIIS Country Compendium against the SpeciesNet geofence. Names are matched through the GBIF backbone\n(accepted taxon key; cache written by bpc_gbif_match.py), and the audit is repeated for the geofence versions in the\nhistory of the cameratrapai repository. No images, no inference.\n  python bpc_griis_geofence_v2.py [output_dir]      (default output_dir: ../rerun)\nMain definition: mammals and birds, taxonRank SPECIES, occurrenceStatus PRESENT, establishmentMeans ALIEN.\nRecorded: isInvasive = INVASIVE only; without domestic / pet-origin species. Main geofence: release 20260609\n(= repository commit 21488b54ee, the version shipped with model v4.0.3a).\nBlocked = the species is not allowed in that country (its name cannot be output; rolled up to a higher taxon).\nOutput (refuses to overwrite): griis_geofence_audit_v2.json and gbif_match_table.csv\n",
+ "counts": {
+  "alien_present_pairs": 3664,
+  "not_in_sn_labels": 1514,
+  "matched_via_synonym_or_spelling": 78,
+  "griis_name_unmatched": 2
+ },
+ "n_pairs": 2128,
+ "n_species": 314,
+ "n_countries": 174,
+ "sn_labels_unmatched": [
+  "Dendroica aestiva",
+  "Sus scrofa scrofa",
+  "Canis lupus dingo",
+  "Capra aegagrus hircus",
+  "Felis silvestris lybica",
+  "Gallus gallus domesticus",
+  "Equus mulus",
+  "Neotamias siskiyou",
+  "Anser anser domesticus",
+  "Guerlinguetus brasiliensis",
+  "Ursus arctos horribilis"
+ ],
+ "main": {
+  "all": {
+   "n": 2128,
+   "blocked": 1244,
+   "share_blocked": 0.5846
+  },
+  "mammals": {
+   "n": 1215,
+   "blocked": 678,
+   "share_blocked": 0.558
+  },
+  "birds": {
+   "n": 913,
+   "blocked": 566,
+   "share_blocked": 0.6199
+  },
+  "invasive_only": {
+   "n": 668,
+   "blocked": 371,
+   "share_blocked": 0.5554
+  },
+  "non_domestic": {
+   "n": 1704,
+   "blocked": 1123,
+   "share_blocked": 0.659
+  },
+  "non_domestic_mammals": {
+   "n": 900,
+   "blocked": 592,
+   "share_blocked": 0.6578
+  }
+ },
+ "by_version": {
+  "2025-08-30": {
+   "all": {
+    "n": 2128,
+    "blocked": 1286,
+    "share_blocked": 0.6043
+   },
+   "non_domestic": {
+    "n": 1704,
+    "blocked": 1164,
+    "share_blocked": 0.6831
+   }
+  },
+  "2025-12-08": {
+   "all": {
+    "n": 2128,
+    "blocked": 1285,
+    "share_blocked": 0.6039
+   },
+   "non_domestic": {
+    "n": 1704,
+    "blocked": 1163,
+    "share_blocked": 0.6825
+   }
+  },
+  "2026-06-02": {
+   "all": {
+    "n": 2128,
+    "blocked": 1285,
+    "share_blocked": 0.6039
+   },
+   "non_domestic": {
+    "n": 1704,
+    "blocked": 1163,
+    "share_blocked": 0.6825
+   }
+  },
+  "2026-06-05": {
+   "all": {
+    "n": 2128,
+    "blocked": 1219,
+    "share_blocked": 0.5728
+   },
+   "non_domestic": {
+    "n": 1704,
+    "blocked": 1098,
+    "share_blocked": 0.6444
+   }
+  },
+  "2026-06-06 (release 20260609, main)": {
+   "all": {
+    "n": 2128,
+    "blocked": 1244,
+    "share_blocked": 0.5846
+   },
+   "non_domestic": {
+    "n": 1704,
+    "blocked": 1123,
+    "share_blocked": 0.659
+   }
+  },
+  "2026-11-05": {
+   "all": {
+    "n": 2128,
+    "blocked": 1244,
+    "share_blocked": 0.5846
+   },
+   "non_domestic": {
+    "n": 1704,
+    "blocked": 1123,
+    "share_blocked": 0.659
+   }
+  }
+ },
+ "n_species_always_blocked": 167,
+ "n_species_mixed": 91,
+ "by_species": {
+  "acridotheres tristis": {
+   "allowed_in": 26,
+   "blocked_in": 20
+  },
+  "acryllium vulturinum": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "aegypius monachus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "aepyceros melampus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "agelaius phoeniceus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "aimophila ruficeps": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "aix sponsa": {
+   "allowed_in": 0,
+   "blocked_in": 16
+  },
+  "alces alces": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "alectoris chukar": {
+   "allowed_in": 5,
+   "blocked_in": 7
+  },
+  "alectoris graeca": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "alectoris rufa": {
+   "allowed_in": 3,
+   "blocked_in": 9
+  },
+  "alectura lathami": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "alisterus scapularis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "alopochen aegyptiaca": {
+   "allowed_in": 6,
+   "blocked_in": 19
+  },
+  "amazona oratrix": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "anas castanea": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "anas platyrhynchos": {
+   "allowed_in": 3,
+   "blocked_in": 9
+  },
+  "anas superciliosa": {
+   "allowed_in": 1,
+   "blocked_in": 3
+  },
+  "anthropoides paradiseus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "apodemus agrarius": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "aquila nipalensis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "aquila rapax": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "ardea alba": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "atelerix albiventris": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "athene noctua": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "axis axis": {
+   "allowed_in": 1,
+   "blocked_in": 11
+  },
+  "aythya collaris": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "balearica regulorum": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "bambusicola thoracicus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "barnardius zonarius": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "bison bison": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "bison bonasus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "bos javanicus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "bos taurus": {
+   "allowed_in": 40,
+   "blocked_in": 0
+  },
+  "boselaphus tragocamelus": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "bostrychia hagedash": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "branta canadensis": {
+   "allowed_in": 2,
+   "blocked_in": 29
+  },
+  "bubalus bubalis": {
+   "allowed_in": 6,
+   "blocked_in": 2
+  },
+  "bubo bubo": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "bubo virginianus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "bubulcus ibis": {
+   "allowed_in": 15,
+   "blocked_in": 3
+  },
+  "bucephala albeola": {
+   "allowed_in": 0,
+   "blocked_in": 5
+  },
+  "bucorvus leadbeateri": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "buteo jamaicensis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "buteo lineatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "buteo regalis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "bycanistes brevis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cacatua alba": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "cacatua galerita": {
+   "allowed_in": 2,
+   "blocked_in": 5
+  },
+  "cacatua sulphurea": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "cairina moschata": {
+   "allowed_in": 1,
+   "blocked_in": 15
+  },
+  "callipepla californica": {
+   "allowed_in": 5,
+   "blocked_in": 8
+  },
+  "callithrix jacchus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "callosciurus erythraeus": {
+   "allowed_in": 1,
+   "blocked_in": 7
+  },
+  "callosciurus finlaysonii": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "callosciurus prevostii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "camelus dromedarius": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "canis aureus": {
+   "allowed_in": 3,
+   "blocked_in": 2
+  },
+  "canis lupus": {
+   "allowed_in": 3,
+   "blocked_in": 17
+  },
+  "capra ibex": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "capra nubiana": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "capreolus capreolus": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "caracara cheriway": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "caracara plancus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "cardinalis cardinalis": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "carduelis carduelis": {
+   "allowed_in": 4,
+   "blocked_in": 4
+  },
+  "castor canadensis": {
+   "allowed_in": 1,
+   "blocked_in": 10
+  },
+  "castor fiber": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "cathartes aura": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "cercopithecus mona": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "cervus elaphus": {
+   "allowed_in": 5,
+   "blocked_in": 8
+  },
+  "cervus nippon": {
+   "allowed_in": 5,
+   "blocked_in": 20
+  },
+  "chenonetta jubata": {
+   "allowed_in": 0,
+   "blocked_in": 5
+  },
+  "chrysolophus amherstiae": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "chrysolophus pictus": {
+   "allowed_in": 1,
+   "blocked_in": 9
+  },
+  "cinnyris osea": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "civettictis civetta": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "coereba flaveola": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "colinus virginianus": {
+   "allowed_in": 1,
+   "blocked_in": 8
+  },
+  "columba livia": {
+   "allowed_in": 67,
+   "blocked_in": 21
+  },
+  "columbina passerina": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "copsychus saularis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "coracias caudatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "coragyps atratus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "corvus albicollis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "corvus frugilegus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "corvus macrorhynchos": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cricetomys gambianus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "crossoptilon auritum": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cuniculus paca": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cyanocitta cristata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cyanocorax chrysops": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cyanopica cooki": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "cyanopica cyanus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cygnus atratus": {
+   "allowed_in": 1,
+   "blocked_in": 22
+  },
+  "cygnus olor": {
+   "allowed_in": 12,
+   "blocked_in": 7
+  },
+  "cynomys ludovicianus": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "dacelo novaeguineae": {
+   "allowed_in": 2,
+   "blocked_in": 3
+  },
+  "dama dama": {
+   "allowed_in": 24,
+   "blocked_in": 8
+  },
+  "dasyprocta leporina": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "dasyprocta punctata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "dasypus novemcinctus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "dendrocygna autumnalis": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "diceros bicornis": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "didelphis marsupialis": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "dromaius novaehollandiae": {
+   "allowed_in": 1,
+   "blocked_in": 5
+  },
+  "dryocopus martius": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "egretta novaehollandiae": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "eliomys quercinus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "entomyzon cyanotis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "eolophus roseicapilla": {
+   "allowed_in": 3,
+   "blocked_in": 1
+  },
+  "equus africanus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "equus asinus": {
+   "allowed_in": 24,
+   "blocked_in": 0
+  },
+  "equus caballus": {
+   "allowed_in": 22,
+   "blocked_in": 0
+  },
+  "erinaceus europaeus": {
+   "allowed_in": 2,
+   "blocked_in": 2
+  },
+  "erythrocebus patas": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "eudocimus albus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "euphagus carolinus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "eutamias sibiricus": {
+   "allowed_in": 1,
+   "blocked_in": 10
+  },
+  "falco mexicanus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "falco sparverius": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "felis catus": {
+   "allowed_in": 55,
+   "blocked_in": 0
+  },
+  "felis chaus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "felis silvestris": {
+   "allowed_in": 4,
+   "blocked_in": 5
+  },
+  "fringilla coelebs": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "gallus gallus": {
+   "allowed_in": 7,
+   "blocked_in": 14
+  },
+  "gallus sonneratii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "garrulax leucolophus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "garrulax pectoralis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "geokichla citrina": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "geopelia cuneata": {
+   "allowed_in": 1,
+   "blocked_in": 6
+  },
+  "geopelia humeralis": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "geopelia placida": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "geophaps plumifera": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "giraffa camelopardalis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "glis glis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "grallina cyanoleuca": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "grus grus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "gymnorhina tibicen": {
+   "allowed_in": 2,
+   "blocked_in": 2
+  },
+  "gyps fulvus": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "haemorhous mexicanus": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "haliaeetus leucocephalus": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "hemiechinus auritus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "herpestes edwardsii": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "himantopus mexicanus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "hippopotamus amphibius": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "hippotragus equinus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "hydrochoerus hydrochaeris": {
+   "allowed_in": 0,
+   "blocked_in": 6
+  },
+  "hydropotes inermis": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "hystrix indica": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "junco hyemalis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "kobus ellipsiprymnus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "kobus vardonii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "lagopus lagopus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "lama glama": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "lamprotornis chalybaeus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "lamprotornis superbus": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "leiothrix argentauris": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "lepus capensis": {
+   "allowed_in": 1,
+   "blocked_in": 3
+  },
+  "lepus corsicanus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "lepus europaeus": {
+   "allowed_in": 4,
+   "blocked_in": 12
+  },
+  "lepus granatensis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "lepus nigricollis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "lepus timidus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "leucosarcia melanoleuca": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "lophodytes cucullatus": {
+   "allowed_in": 0,
+   "blocked_in": 6
+  },
+  "lophura nycthemera": {
+   "allowed_in": 0,
+   "blocked_in": 9
+  },
+  "lynx lynx": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "macaca arctoides": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "macaca fascicularis": {
+   "allowed_in": 1,
+   "blocked_in": 7
+  },
+  "macaca mulatta": {
+   "allowed_in": 2,
+   "blocked_in": 3
+  },
+  "macaca nemestrina": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "macropus dorsalis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "macropus eugenii": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "macropus parma": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "macropus rufogriseus": {
+   "allowed_in": 0,
+   "blocked_in": 6
+  },
+  "madoqua kirkii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "mareca americana": {
+   "allowed_in": 3,
+   "blocked_in": 0
+  },
+  "marmota marmota": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "martes foina": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "megascops asio": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "melanerpes carolinus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "meleagris gallopavo": {
+   "allowed_in": 11,
+   "blocked_in": 0
+  },
+  "melopsittacus undulatus": {
+   "allowed_in": 1,
+   "blocked_in": 16
+  },
+  "melospiza melodia": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "mephitis mephitis": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "merops apiaster": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "microtus arvalis": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "molothrus ater": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "molothrus bonariensis": {
+   "allowed_in": 7,
+   "blocked_in": 1
+  },
+  "muntiacus reevesi": {
+   "allowed_in": 0,
+   "blocked_in": 8
+  },
+  "mus musculus": {
+   "allowed_in": 40,
+   "blocked_in": 39
+  },
+  "mustela erminea": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "mustela nivalis": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "mustela putorius": {
+   "allowed_in": 2,
+   "blocked_in": 2
+  },
+  "mustela sibirica": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "myocastor coypus": {
+   "allowed_in": 2,
+   "blocked_in": 50
+  },
+  "nasua nasua": {
+   "allowed_in": 2,
+   "blocked_in": 4
+  },
+  "neochen jubata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "neophema pulchella": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "neovison vison": {
+   "allowed_in": 0,
+   "blocked_in": 35
+  },
+  "nesoenas picturatus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "nesotragus moschatus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "numida meleagris": {
+   "allowed_in": 3,
+   "blocked_in": 12
+  },
+  "nyctereutes procyonoides": {
+   "allowed_in": 7,
+   "blocked_in": 23
+  },
+  "nymphicus hollandicus": {
+   "allowed_in": 0,
+   "blocked_in": 10
+  },
+  "ocyphaps lophotes": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "odocoileus hemionus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "odocoileus virginianus": {
+   "allowed_in": 0,
+   "blocked_in": 6
+  },
+  "ondatra zibethicus": {
+   "allowed_in": 0,
+   "blocked_in": 44
+  },
+  "oreortyx pictus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "oryctolagus cuniculus": {
+   "allowed_in": 24,
+   "blocked_in": 33
+  },
+  "oryx gazella": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "ovis ammon": {
+   "allowed_in": 0,
+   "blocked_in": 5
+  },
+  "ovis aries": {
+   "allowed_in": 45,
+   "blocked_in": 0
+  },
+  "paguma larvata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "panthera leo": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "panthera tigris": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "parabuteo unicinctus": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "passer domesticus": {
+   "allowed_in": 38,
+   "blocked_in": 17
+  },
+  "passerella iliaca": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "passerina caerulea": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "pavo cristatus": {
+   "allowed_in": 2,
+   "blocked_in": 15
+  },
+  "pavo muticus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "perdix perdix": {
+   "allowed_in": 2,
+   "blocked_in": 1
+  },
+  "petrogale penicillata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "phacochoerus africanus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "phalacrocorax auritus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "phascolarctos cinereus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "phasianus colchicus": {
+   "allowed_in": 31,
+   "blocked_in": 7
+  },
+  "pheucticus melanocephalus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "pica pica": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "pipilo maculatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "platycercus adscitus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "platycercus elegans": {
+   "allowed_in": 2,
+   "blocked_in": 3
+  },
+  "platycercus eximius": {
+   "allowed_in": 1,
+   "blocked_in": 5
+  },
+  "platycercus icterotis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "poephila acuticauda": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "porphyrio porphyrio": {
+   "allowed_in": 2,
+   "blocked_in": 5
+  },
+  "prionailurus bengalensis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "procavia capensis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "procyon cancrivorus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "procyon lotor": {
+   "allowed_in": 5,
+   "blocked_in": 22
+  },
+  "pyrrhocorax graculus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "quiscalus major": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "quiscalus quiscula": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "ramphastos toco": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "ramphastos vitellinus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "rangifer tarandus": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "rattus exulans": {
+   "allowed_in": 3,
+   "blocked_in": 15
+  },
+  "rattus norvegicus": {
+   "allowed_in": 90,
+   "blocked_in": 0
+  },
+  "rattus rattus": {
+   "allowed_in": 46,
+   "blocked_in": 48
+  },
+  "rattus tanezumi": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "rhea americana": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "rhynchotus rufescens": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "rupicapra rupicapra": {
+   "allowed_in": 1,
+   "blocked_in": 3
+  },
+  "rusa timorensis": {
+   "allowed_in": 2,
+   "blocked_in": 2
+  },
+  "rusa unicolor": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "saimiri sciureus": {
+   "allowed_in": 2,
+   "blocked_in": 1
+  },
+  "sapajus macrocephalus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "sciurus anomalus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "sciurus aureogaster": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "sciurus carolinensis": {
+   "allowed_in": 2,
+   "blocked_in": 9
+  },
+  "sciurus granatensis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "sciurus niger": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "sciurus stramineus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "sciurus vulgaris": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "sialia sialis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "spatula cyanoptera": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "spatula discors": {
+   "allowed_in": 3,
+   "blocked_in": 0
+  },
+  "spatula rhynchotis": {
+   "allowed_in": 3,
+   "blocked_in": 0
+  },
+  "spilopelia chinensis": {
+   "allowed_in": 4,
+   "blocked_in": 2
+  },
+  "spilopelia senegalensis": {
+   "allowed_in": 9,
+   "blocked_in": 1
+  },
+  "spizaetus melanoleucus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "streptopelia decaocto": {
+   "allowed_in": 9,
+   "blocked_in": 20
+  },
+  "streptopelia lugens": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "struthio camelus": {
+   "allowed_in": 0,
+   "blocked_in": 7
+  },
+  "sturnus vulgaris": {
+   "allowed_in": 10,
+   "blocked_in": 5
+  },
+  "suncus murinus": {
+   "allowed_in": 1,
+   "blocked_in": 10
+  },
+  "suricata suricatta": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "sus scrofa": {
+   "allowed_in": 16,
+   "blocked_in": 36
+  },
+  "sylvilagus floridanus": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "syrmaticus reevesii": {
+   "allowed_in": 1,
+   "blocked_in": 6
+  },
+  "tadorna tadornoides": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "tamias striatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tamiasciurus hudsonicus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tamiops swinhoei": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tenrec ecaudatus": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "terathopius ecaudatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tetrao urogallus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "theristicus caudatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "threskiornis moluccus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tragelaphus eurycerus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tragelaphus imberbis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tragelaphus oryx": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "tragelaphus spekii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tragelaphus strepsiceros": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tragopan temminckii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "trichosurus vulpecula": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "trochalopteron milnei": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "turdus dissimilis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "turdus merula": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "turdus philomelos": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "tyto alba": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "urocissa erythroryncha": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "urva auropunctata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "urva javanica": {
+   "allowed_in": 0,
+   "blocked_in": 23
+  },
+  "vanellus miles": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "viverricula indica": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "vulpes corsac": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "vulpes vulpes": {
+   "allowed_in": 3,
+   "blocked_in": 2
+  },
+  "wallabia bicolor": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "zonotrichia capensis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "zosterops lateralis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  }
+ },
+ "by_country": {
+  "AFG": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "AGO": {
+   "allowed": 4,
+   "blocked": 0
+  },
+  "ALB": {
+   "allowed": 4,
+   "blocked": 2
+  },
+  "ARE": {
+   "allowed": 8,
+   "blocked": 29
+  },
+  "ARG": {
+   "allowed": 14,
+   "blocked": 22
+  },
+  "ARM": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "ATG": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "AUS": {
+   "allowed": 46,
+   "blocked": 7
+  },
+  "AUT": {
+   "allowed": 9,
+   "blocked": 18
+  },
+  "AZE": {
+   "allowed": 0,
+   "blocked": 4
+  },
+  "BDI": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "BEL": {
+   "allowed": 17,
+   "blocked": 88
+  },
+  "BEN": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "BGR": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "BHR": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "BHS": {
+   "allowed": 12,
+   "blocked": 7
+  },
+  "BIH": {
+   "allowed": 6,
+   "blocked": 4
+  },
+  "BLR": {
+   "allowed": 4,
+   "blocked": 8
+  },
+  "BLZ": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "BOL": {
+   "allowed": 6,
+   "blocked": 10
+  },
+  "BRA": {
+   "allowed": 15,
+   "blocked": 7
+  },
+  "BRB": {
+   "allowed": 3,
+   "blocked": 9
+  },
+  "BRN": {
+   "allowed": 1,
+   "blocked": 2
+  },
+  "BTN": {
+   "allowed": 4,
+   "blocked": 2
+  },
+  "BWA": {
+   "allowed": 3,
+   "blocked": 2
+  },
+  "CAN": {
+   "allowed": 16,
+   "blocked": 2
+  },
+  "CHE": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "CHL": {
+   "allowed": 13,
+   "blocked": 11
+  },
+  "CHN": {
+   "allowed": 5,
+   "blocked": 8
+  },
+  "CIV": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "CMR": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "COD": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "COK": {
+   "allowed": 4,
+   "blocked": 5
+  },
+  "COL": {
+   "allowed": 14,
+   "blocked": 39
+  },
+  "COM": {
+   "allowed": 1,
+   "blocked": 6
+  },
+  "CPV": {
+   "allowed": 4,
+   "blocked": 5
+  },
+  "CRI": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "CUB": {
+   "allowed": 7,
+   "blocked": 20
+  },
+  "CYP": {
+   "allowed": 5,
+   "blocked": 9
+  },
+  "CZE": {
+   "allowed": 6,
+   "blocked": 17
+  },
+  "DEU": {
+   "allowed": 9,
+   "blocked": 26
+  },
+  "DJI": {
+   "allowed": 1,
+   "blocked": 2
+  },
+  "DMA": {
+   "allowed": 4,
+   "blocked": 7
+  },
+  "DNK": {
+   "allowed": 11,
+   "blocked": 26
+  },
+  "DOM": {
+   "allowed": 7,
+   "blocked": 8
+  },
+  "DZA": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "ECU": {
+   "allowed": 11,
+   "blocked": 37
+  },
+  "EGY": {
+   "allowed": 9,
+   "blocked": 3
+  },
+  "ESP": {
+   "allowed": 9,
+   "blocked": 12
+  },
+  "EST": {
+   "allowed": 8,
+   "blocked": 7
+  },
+  "ETH": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "FIN": {
+   "allowed": 1,
+   "blocked": 7
+  },
+  "FJI": {
+   "allowed": 4,
+   "blocked": 6
+  },
+  "FRA": {
+   "allowed": 14,
+   "blocked": 25
+  },
+  "FSM": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "GAB": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "GBR": {
+   "allowed": 20,
+   "blocked": 110
+  },
+  "GEO": {
+   "allowed": 0,
+   "blocked": 6
+  },
+  "GMB": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "GNB": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "GNQ": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "GRC": {
+   "allowed": 6,
+   "blocked": 4
+  },
+  "GRD": {
+   "allowed": 8,
+   "blocked": 8
+  },
+  "GTM": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "GUY": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "HRV": {
+   "allowed": 6,
+   "blocked": 8
+  },
+  "HTI": {
+   "allowed": 7,
+   "blocked": 6
+  },
+  "HUN": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "IDN": {
+   "allowed": 10,
+   "blocked": 6
+  },
+  "IND": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "IRL": {
+   "allowed": 10,
+   "blocked": 14
+  },
+  "IRN": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "IRQ": {
+   "allowed": 5,
+   "blocked": 2
+  },
+  "ISL": {
+   "allowed": 1,
+   "blocked": 8
+  },
+  "ISR": {
+   "allowed": 8,
+   "blocked": 5
+  },
+  "ITA": {
+   "allowed": 13,
+   "blocked": 20
+  },
+  "JAM": {
+   "allowed": 6,
+   "blocked": 9
+  },
+  "JOR": {
+   "allowed": 4,
+   "blocked": 2
+  },
+  "JPN": {
+   "allowed": 10,
+   "blocked": 29
+  },
+  "KAZ": {
+   "allowed": 0,
+   "blocked": 3
+  },
+  "KEN": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "KHM": {
+   "allowed": 3,
+   "blocked": 0
+  },
+  "KIR": {
+   "allowed": 1,
+   "blocked": 9
+  },
+  "KNA": {
+   "allowed": 6,
+   "blocked": 6
+  },
+  "KOR": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "KWT": {
+   "allowed": 5,
+   "blocked": 0
+  },
+  "LAO": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "LBR": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "LBY": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "LCA": {
+   "allowed": 6,
+   "blocked": 8
+  },
+  "LIE": {
+   "allowed": 1,
+   "blocked": 4
+  },
+  "LKA": {
+   "allowed": 8,
+   "blocked": 1
+  },
+  "LSO": {
+   "allowed": 3,
+   "blocked": 2
+  },
+  "LTU": {
+   "allowed": 8,
+   "blocked": 6
+  },
+  "LUX": {
+   "allowed": 3,
+   "blocked": 5
+  },
+  "LVA": {
+   "allowed": 7,
+   "blocked": 9
+  },
+  "MAR": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "MCO": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "MDA": {
+   "allowed": 4,
+   "blocked": 3
+  },
+  "MDG": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "MDV": {
+   "allowed": 0,
+   "blocked": 6
+  },
+  "MEX": {
+   "allowed": 11,
+   "blocked": 13
+  },
+  "MHL": {
+   "allowed": 3,
+   "blocked": 9
+  },
+  "MKD": {
+   "allowed": 5,
+   "blocked": 3
+  },
+  "MMR": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "MNE": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "MNG": {
+   "allowed": 2,
+   "blocked": 2
+  },
+  "MOZ": {
+   "allowed": 4,
+   "blocked": 0
+  },
+  "MUS": {
+   "allowed": 3,
+   "blocked": 11
+  },
+  "MWI": {
+   "allowed": 2,
+   "blocked": 0
+  },
+  "MYS": {
+   "allowed": 4,
+   "blocked": 1
+  },
+  "NAM": {
+   "allowed": 9,
+   "blocked": 1
+  },
+  "NER": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "NIC": {
+   "allowed": 2,
+   "blocked": 0
+  },
+  "NIU": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "NLD": {
+   "allowed": 9,
+   "blocked": 22
+  },
+  "NOR": {
+   "allowed": 5,
+   "blocked": 3
+  },
+  "NPL": {
+   "allowed": 5,
+   "blocked": 5
+  },
+  "NRU": {
+   "allowed": 0,
+   "blocked": 5
+  },
+  "NZL": {
+   "allowed": 34,
+   "blocked": 17
+  },
+  "OMN": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "PAN": {
+   "allowed": 2,
+   "blocked": 0
+  },
+  "PER": {
+   "allowed": 13,
+   "blocked": 10
+  },
+  "PHL": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "PLW": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "PNG": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "POL": {
+   "allowed": 12,
+   "blocked": 33
+  },
+  "PRK": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "PRT": {
+   "allowed": 9,
+   "blocked": 9
+  },
+  "PRY": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "PSE": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "QAT": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "ROU": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "RUS": {
+   "allowed": 32,
+   "blocked": 8
+  },
+  "RWA": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "SAU": {
+   "allowed": 8,
+   "blocked": 2
+  },
+  "SDN": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "SEN": {
+   "allowed": 3,
+   "blocked": 0
+  },
+  "SGP": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "SLB": {
+   "allowed": 3,
+   "blocked": 3
+  },
+  "SLE": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "SLV": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "SMR": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "SOM": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "SRB": {
+   "allowed": 3,
+   "blocked": 5
+  },
+  "SSD": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "STP": {
+   "allowed": 7,
+   "blocked": 6
+  },
+  "SVN": {
+   "allowed": 9,
+   "blocked": 22
+  },
+  "SWE": {
+   "allowed": 7,
+   "blocked": 35
+  },
+  "SWZ": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "SYC": {
+   "allowed": 5,
+   "blocked": 9
+  },
+  "TGO": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "THA": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "TJK": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "TKM": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "TON": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "TTO": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "TUN": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "TUR": {
+   "allowed": 1,
+   "blocked": 2
+  },
+  "TUV": {
+   "allowed": 1,
+   "blocked": 5
+  },
+  "TZA": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "UGA": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "UKR": {
+   "allowed": 6,
+   "blocked": 6
+  },
+  "URY": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "USA": {
+   "allowed": 30,
+   "blocked": 9
+  },
+  "VCT": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "VEN": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "VNM": {
+   "allowed": 4,
+   "blocked": 3
+  },
+  "VUT": {
+   "allowed": 9,
+   "blocked": 7
+  },
+  "WSM": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "YEM": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "ZAF": {
+   "allowed": 20,
+   "blocked": 23
+  },
+  "ZMB": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "ZWE": {
+   "allowed": 2,
+   "blocked": 1
+  }
+ },
+ "version_changes": [
+  {
+   "frm": "2025-08-30",
+   "to": "2025-12-08",
+   "newly_allowed": [
+    "COL|hippopotamus amphibius",
+    "NZL|macropus dorsalis",
+    "NZL|petrogale penicillata",
+    "NZL|wallabia bicolor"
+   ],
+   "newly_blocked": [
+    "FRA|macropus rufogriseus",
+    "GBR|macropus rufogriseus",
+    "IRL|macropus rufogriseus"
+   ]
+  },
+  {
+   "frm": "2025-12-08",
+   "to": "2026-06-02",
+   "newly_allowed": [],
+   "newly_blocked": []
+  },
+  {
+   "frm": "2026-06-02",
+   "to": "2026-06-05",
+   "newly_allowed": [
+    "AGO|rattus norvegicus",
+    "ARE|herpestes edwardsii",
+    "ARE|rattus norvegicus",
+    "ARG|rattus norvegicus",
+    "ATG|rattus norvegicus",
+    "AUS|rattus norvegicus",
+    "BHS|rattus norvegicus",
+    "BIH|urva javanica",
+    "BOL|rattus norvegicus",
+    "BRA|rattus norvegicus",
+    "BRB|rattus norvegicus",
+    "CAN|mus musculus",
+    "CAN|oryctolagus cuniculus",
+    "CAN|perdix perdix",
+    "CAN|rattus norvegicus",
+    "CAN|rattus rattus",
+    "CAN|streptopelia decaocto",
+    "CHL|rattus norvegicus",
+    "CHN|erinaceus europaeus",
+    "COK|rattus norvegicus",
+    "COL|rattus norvegicus",
+    "COM|urva javanica",
+    "CPV|rattus norvegicus",
+    "CRI|rattus norvegicus",
+    "CUB|rattus norvegicus",
+    "DMA|rattus norvegicus",
+    "DOM|rattus norvegicus",
+    "ECU|rattus norvegicus",
+    "ESP|atelerix albiventris",
+    "ESP|hemiechinus auritus",
+    "ESP|urva javanica",
+    "FJI|rattus norvegicus",
+    "FJI|urva javanica",
+    "FSM|rattus norvegicus",
+    "FSM|urva javanica",
+    "GBR|leiothrix argentauris",
+    "GBR|trochalopteron milnei",
+    "GRD|rattus norvegicus",
+    "GUY|rattus norvegicus",
+    "HRV|urva javanica",
+    "IRQ|rattus norvegicus",
+    "ITA|cyanocorax chrysops",
+    "JAM|rattus norvegicus",
+    "JPN|callosciurus erythraeus",
+    "JPN|erinaceus europaeus",
+    "JPN|muntiacus reevesi",
+    "JPN|saimiri sciureus",
+    "JPN|urva javanica",
+    "KNA|rattus norvegicus",
+    "KWT|rattus norvegicus",
+    "LCA|rattus norvegicus",
+    "LKA|rattus norvegicus",
+    "LSO|rattus norvegicus",
+    "MEX|molothrus bonariensis",
+    "MEX|rattus norvegicus",
+    "MHL|rattus norvegicus",
+    "MUS|rattus norvegicus",
+    "MUS|urva javanica",
+    "NAM|rattus norvegicus",
+    "PER|rattus norvegicus",
+    "PHL|rattus norvegicus",
+    "PLW|rattus norvegicus",
+    "SAU|rattus norvegicus",
+    "SEN|rattus norvegicus",
+    "SGP|garrulax leucolophus",
+    "SGP|rattus norvegicus",
+    "STP|rattus norvegicus",
+    "SWE|urva javanica",
+    "SYC|rattus norvegicus",
+    "TON|rattus norvegicus",
+    "TTO|rattus norvegicus",
+    "TUV|rattus norvegicus",
+    "URY|rattus norvegicus",
+    "USA|alectoris chukar",
+    "USA|saimiri sciureus",
+    "VCT|rattus norvegicus",
+    "VEN|rattus norvegicus",
+    "VUT|rattus norvegicus",
+    "WSM|rattus norvegicus",
+    "ZAF|rattus norvegicus"
+   ],
+   "newly_blocked": [
+    "ARE|numida meleagris",
+    "AUS|numida meleagris",
+    "BEL|numida meleagris",
+    "COL|numida meleagris",
+    "CZE|numida meleagris",
+    "DEU|numida meleagris",
+    "ECU|numida meleagris",
+    "GBR|muntiacus reevesi",
+    "GBR|numida meleagris",
+    "GBR|threskiornis moluccus",
+    "HTI|numida meleagris",
+    "JAM|numida meleagris",
+    "NZL|numida meleagris",
+    "SVN|numida meleagris"
+   ]
+  },
+  {
+   "frm": "2026-06-05",
+   "to": "2026-06-06 (release 20260609, main)",
+   "newly_allowed": [],
+   "newly_blocked": [
+    "ARE|herpestes edwardsii",
+    "BIH|urva javanica",
+    "CHN|erinaceus europaeus",
+    "COM|urva javanica",
+    "ESP|atelerix albiventris",
+    "ESP|hemiechinus auritus",
+    "ESP|urva javanica",
+    "FJI|urva javanica",
+    "FSM|urva javanica",
+    "GBR|leiothrix argentauris",
+    "GBR|trochalopteron milnei",
+    "HRV|urva javanica",
+    "ITA|cyanocorax chrysops",
+    "JPN|callosciurus erythraeus",
+    "JPN|erinaceus europaeus",
+    "JPN|muntiacus reevesi",
+    "JPN|saimiri sciureus",
+    "JPN|urva javanica",
+    "MEX|molothrus bonariensis",
+    "MUS|urva javanica",
+    "NZL|macropus dorsalis",
+    "NZL|petrogale penicillata",
+    "NZL|wallabia bicolor",
+    "SGP|garrulax leucolophus",
+    "SWE|urva javanica"
+   ]
+  },
+  {
+   "frm": "2026-06-06 (release 20260609, main)",
+   "to": "2026-11-05",
+   "newly_allowed": [],
+   "newly_blocked": []
+  }
+ ],
+ "focus": {
+  "Procyon lotor": {
+   "AUT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "AZE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BHS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BRB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BLR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BEL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BLZ": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "DNK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DOM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GEO": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DEU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "HUN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ITA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "JPN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LIE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LUX": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "POL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "PRT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "RUS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ESP": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GBR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Ondatra zibethicus": {
+   "ARG": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "AUT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BLR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BEL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BOL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BIH": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BGR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HRV": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CZE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DNK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "EST": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FIN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GEO": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DEU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GRC": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HUN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JPN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "KAZ": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "PRK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LVA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LIE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LTU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LUX": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MDA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MNG": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MKD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NOR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "POL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "PRT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ROU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "RUS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SRB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SVN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ESP": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TJK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TKM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "UKR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Myocastor coypus": {
+   "ALB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ARM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "AUT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "AZE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BEL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BWA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BGR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HRV": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CZE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DNK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GEO": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DEU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "GRC": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HUN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IDN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ISR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ITA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JPN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JOR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "KAZ": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "KEN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "PRK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LVA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MEX": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MKD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "PSE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "POL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "PRT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "KOR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ROU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "RUS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SMR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SRB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SVN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ZAF": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ESP": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TJK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TZA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "THA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TUR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TKM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "UKR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "USA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "VNM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ZMB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Neogale vison": "not in SpeciesNet labels (via GBIF accepted key)",
+  "Nyctereutes procyonoides": {
+   "AUT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "AZE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BLR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BEL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BIH": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BGR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HRV": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CZE": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "DNK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "EST": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "FIN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GEO": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DEU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "HUN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LVA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LTU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "MDA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MKD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "POL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "PRT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ROU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "RUS": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SRB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ESP": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "UKR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GBR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Paguma larvata": {
+   "JPN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Callosciurus erythraeus": {
+   "ARG": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BEL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHN": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "FRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ITA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JPN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Sciurus carolinensis": {
+   "BEL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IDN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ITA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "MEX": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "PRT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ZAF": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GBR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   }
+  },
+  "Herpestes javanicus": {
+   "ATG": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BHS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BRB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BIH": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "COL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "COM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CRI": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HRV": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CUB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DOM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FSM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FJI": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GUY": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HTI": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JAM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JPN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MUS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LCA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "VCT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ESP": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "KNA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TTO": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Urva auropunctata": {
+   "BHS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Trichosurus vulpecula": {
+   "CZE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NZL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Oryctolagus cuniculus": {
+   "ALB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ARG": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "AUS": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "AUT": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "BEL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "BOL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BIH": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "BRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BGR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CAN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CPV": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CHN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "COL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HRV": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CUB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CYP": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DNK": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "DOM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ECU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "EGY": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FIN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GRC": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ISL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IND": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRQ": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ITA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "JPN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "KIR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LVA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LTU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MYS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MUS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MEX": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MDA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "NPL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "NZL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NOR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "PER": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "POL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "PRT": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ROU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "RUS": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SRB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SYC": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SVN": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ZAF": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ESP": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SWE": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CHE": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "UKR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "GBR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "USA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "VUT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "VNM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Rattus rattus": {
+   "ALB": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "AGO": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ATG": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ARG": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "AUS": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "AUT": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "BHS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BRB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BLR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "BOL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BIH": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "BRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BRN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BGR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CAN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CPV": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CHN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "COL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "COM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "COK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CRI": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HRV": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CUB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CYP": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "DMA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DOM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ECU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "EGY": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "EST": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SWZ": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "FSM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FJI": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GRC": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "GRD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GUY": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HTI": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ISL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IDN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRN": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "IRL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ITA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "JAM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JPN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JOR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "KIR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "KWT": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LVA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LSO": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LTU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "MDG": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "MHL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MUS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MEX": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MOZ": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "NAM": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "NRU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "NZL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "NIU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MKD": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "PLW": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "PNG": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "PER": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "POL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "PRT": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "RUS": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LCA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "VCT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "WSM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SMR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "STP": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SAU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SEN": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SRB": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SYC": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SVN": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SLB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ZAF": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ESP": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LKA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "KNA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TON": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TTO": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TUV": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "UGA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "UKR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ARE": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "GBR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "USA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "URY": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "VUT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "VEN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "YEM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Mus musculus": {
+   "ALB": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "AGO": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ARG": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "AUT": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "BHS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BOL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BIH": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "BRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BGR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CAN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CPV": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHN": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "COL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "COK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CUB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CYP": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "DNK": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "DMA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DOM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ECU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "EGY": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "EST": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "FSM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FJI": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GRC": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "GRD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GUY": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HTI": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IDN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ISR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ITA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "JAM": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JPN": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "JOR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "KIR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "KWT": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LVA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LTU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "MHL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MUS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MEX": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MNG": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "NAM": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "NRU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NZL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NIU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MKD": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "PLW": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "PER": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "POL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "PRT": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "RUS": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LCA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "VCT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SMR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "STP": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SAU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SRB": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SYC": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SVN": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SLB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ZAF": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ESP": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LKA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "KNA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TON": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TTO": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "TUV": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "UKR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ARE": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "GBR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "USA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "URY": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "VUT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "VEN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "YEM": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ZMB": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   }
+  },
+  "Branta canadensis": {
+   "AUT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BLR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BEL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BGR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "COL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DNK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "EST": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FIN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DEU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ISL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ITA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JAM": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "JPN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "KIR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LVA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LTU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LUX": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MHL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NZL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NOR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "POL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ROU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "RUS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SVN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ESP": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ARE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "VEN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Alopochen aegyptiaca": {
+   "AUT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BEL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CHN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "COL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CYP": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DNK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ECU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FRA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "DEU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ISR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ITA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JPN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LIE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LUX": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "MUS": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "POL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "QAT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ROU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SVN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ESP": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ARE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GBR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "USA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Psittacula krameri": "not in SpeciesNet labels (via GBIF accepted key)",
+  "Dama dama": {
+   "ATG": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "ARG": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "AUS": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "AUT": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "BEL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "BGR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CAN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "COL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HRV": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "CUB": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CYP": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CZE": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "DNK": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "EST": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "FRA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "IRL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ITA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LVA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LTU": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LUX": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "MDA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "NLD": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "MKD": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "NOR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "POL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "SVN": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ZAF": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ESP": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "UKR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "GBR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "USA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  },
+  "Cervus nippon": {
+   "AUT": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "AZE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "BEL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CZE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DNK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "EST": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DEU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "HUN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRL": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "JPN": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "LTU": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "LUX": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "MDA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NZL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "POL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "RUS": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "ZAF": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "CHE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "UKR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GBR": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "USA": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   },
+   "VNM": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": true,
+    "2026-11-05": true
+   }
+  },
+  "Muntiacus reevesi": {
+   "BEL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "DNK": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "FRA": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "IRL": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "JPN": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": true,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "NLD": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "SWE": {
+    "2025-08-30": false,
+    "2025-12-08": false,
+    "2026-06-02": false,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   },
+   "GBR": {
+    "2025-08-30": true,
+    "2025-12-08": true,
+    "2026-06-02": true,
+    "2026-06-05": false,
+    "2026-06-06 (release 20260609, main)": false,
+    "2026-11-05": false
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+lux 0.05 0.0 done 2 s
+lux 0.05 0.25 done 5 s
+lux 0.05 0.5 done 8 s
+lux 0.05 0.75 done 10 s
+lux 0.05 1.0 done 12 s
+lux 0.05 check {'alert_new': 57.40847806197071, 'alert_old': 57.40580426517927, 'stratified_new': 34.1769557546212, 'stratified_old': 31.243193499719236}
+lux 0.1 0.0 done 14 s
+lux 0.1 0.25 done 17 s
+lux 0.1 0.5 done 20 s
+lux 0.1 0.75 done 22 s
+lux 0.1 1.0 done 24 s
+lux 0.1 check {'alert_new': 68.35444875794143, 'alert_old': 68.35912790232643, 'stratified_new': 47.65499384194237, 'stratified_old': 42.48113773481421}
+lux 0.2 0.0 done 26 s
+lux 0.2 0.25 done 29 s
+lux 0.2 0.5 done 32 s
+lux 0.2 0.75 done 34 s
+lux 0.2 1.0 done 36 s
+lux 0.2 check {'alert_new': 80.6211342783034, 'alert_old': 80.62180272750126, 'stratified_new': 66.4602956683839, 'stratified_old': 60.18620618556282}
+lux written 36 s

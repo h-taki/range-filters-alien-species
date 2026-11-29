@@ -1,0 +1,19 @@
+mica 0.05 0.0 done 2 s
+mica 0.05 0.25 done 4 s
+mica 0.05 0.5 done 6 s
+mica 0.05 0.75 done 8 s
+mica 0.05 1.0 done 10 s
+mica 0.05 check {'alert_new': 73.80251805628504, 'alert_old': 73.79835138961838, 'stratified_new': 60.15248851102524, 'stratified_old': 56.09934324993217}
+mica 0.1 0.0 done 11 s
+mica 0.1 0.25 done 13 s
+mica 0.1 0.5 done 15 s
+mica 0.1 0.75 done 17 s
+mica 0.1 1.0 done 18 s
+mica 0.1 check {'alert_new': 79.15300127975213, 'alert_old': 79.15300127975213, 'stratified_new': 66.51165451990475, 'stratified_old': 62.36350193049578}
+mica 0.2 0.0 done 20 s
+mica 0.2 0.25 done 22 s
+mica 0.2 0.5 done 25 s
+mica 0.2 0.75 done 27 s
+mica 0.2 1.0 done 28 s
+mica 0.2 check {'alert_new': 84.24397433549598, 'alert_old': 84.24397433549598, 'stratified_new': 75.62366185228028, 'stratified_old': 72.84773929479469}
+mica written 28 s

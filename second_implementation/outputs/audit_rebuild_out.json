@@ -1,0 +1,1958 @@
+{
+ "by_country": {
+  "AFG": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "AGO": {
+   "allowed": 4,
+   "blocked": 0
+  },
+  "ALB": {
+   "allowed": 4,
+   "blocked": 2
+  },
+  "ARE": {
+   "allowed": 8,
+   "blocked": 29
+  },
+  "ARG": {
+   "allowed": 14,
+   "blocked": 22
+  },
+  "ARM": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "ATG": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "AUS": {
+   "allowed": 46,
+   "blocked": 7
+  },
+  "AUT": {
+   "allowed": 9,
+   "blocked": 18
+  },
+  "AZE": {
+   "allowed": 0,
+   "blocked": 4
+  },
+  "BDI": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "BEL": {
+   "allowed": 17,
+   "blocked": 88
+  },
+  "BEN": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "BGR": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "BHR": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "BHS": {
+   "allowed": 12,
+   "blocked": 7
+  },
+  "BIH": {
+   "allowed": 6,
+   "blocked": 4
+  },
+  "BLR": {
+   "allowed": 4,
+   "blocked": 8
+  },
+  "BLZ": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "BOL": {
+   "allowed": 6,
+   "blocked": 10
+  },
+  "BRA": {
+   "allowed": 15,
+   "blocked": 7
+  },
+  "BRB": {
+   "allowed": 3,
+   "blocked": 9
+  },
+  "BRN": {
+   "allowed": 1,
+   "blocked": 2
+  },
+  "BTN": {
+   "allowed": 4,
+   "blocked": 2
+  },
+  "BWA": {
+   "allowed": 3,
+   "blocked": 2
+  },
+  "CAN": {
+   "allowed": 16,
+   "blocked": 2
+  },
+  "CHE": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "CHL": {
+   "allowed": 13,
+   "blocked": 11
+  },
+  "CHN": {
+   "allowed": 5,
+   "blocked": 8
+  },
+  "CIV": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "CMR": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "COD": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "COK": {
+   "allowed": 4,
+   "blocked": 5
+  },
+  "COL": {
+   "allowed": 14,
+   "blocked": 39
+  },
+  "COM": {
+   "allowed": 1,
+   "blocked": 6
+  },
+  "CPV": {
+   "allowed": 4,
+   "blocked": 5
+  },
+  "CRI": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "CUB": {
+   "allowed": 7,
+   "blocked": 20
+  },
+  "CYP": {
+   "allowed": 5,
+   "blocked": 9
+  },
+  "CZE": {
+   "allowed": 6,
+   "blocked": 17
+  },
+  "DEU": {
+   "allowed": 9,
+   "blocked": 26
+  },
+  "DJI": {
+   "allowed": 1,
+   "blocked": 2
+  },
+  "DMA": {
+   "allowed": 4,
+   "blocked": 7
+  },
+  "DNK": {
+   "allowed": 11,
+   "blocked": 26
+  },
+  "DOM": {
+   "allowed": 7,
+   "blocked": 8
+  },
+  "DZA": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "ECU": {
+   "allowed": 11,
+   "blocked": 37
+  },
+  "EGY": {
+   "allowed": 9,
+   "blocked": 3
+  },
+  "ESP": {
+   "allowed": 9,
+   "blocked": 12
+  },
+  "EST": {
+   "allowed": 8,
+   "blocked": 7
+  },
+  "ETH": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "FIN": {
+   "allowed": 1,
+   "blocked": 7
+  },
+  "FJI": {
+   "allowed": 4,
+   "blocked": 6
+  },
+  "FRA": {
+   "allowed": 14,
+   "blocked": 25
+  },
+  "FSM": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "GAB": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "GBR": {
+   "allowed": 20,
+   "blocked": 110
+  },
+  "GEO": {
+   "allowed": 0,
+   "blocked": 6
+  },
+  "GMB": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "GNB": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "GNQ": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "GRC": {
+   "allowed": 6,
+   "blocked": 4
+  },
+  "GRD": {
+   "allowed": 8,
+   "blocked": 8
+  },
+  "GTM": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "GUY": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "HRV": {
+   "allowed": 6,
+   "blocked": 8
+  },
+  "HTI": {
+   "allowed": 7,
+   "blocked": 6
+  },
+  "HUN": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "IDN": {
+   "allowed": 10,
+   "blocked": 6
+  },
+  "IND": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "IRL": {
+   "allowed": 10,
+   "blocked": 14
+  },
+  "IRN": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "IRQ": {
+   "allowed": 5,
+   "blocked": 2
+  },
+  "ISL": {
+   "allowed": 1,
+   "blocked": 8
+  },
+  "ISR": {
+   "allowed": 8,
+   "blocked": 5
+  },
+  "ITA": {
+   "allowed": 13,
+   "blocked": 20
+  },
+  "JAM": {
+   "allowed": 6,
+   "blocked": 9
+  },
+  "JOR": {
+   "allowed": 4,
+   "blocked": 2
+  },
+  "JPN": {
+   "allowed": 10,
+   "blocked": 29
+  },
+  "KAZ": {
+   "allowed": 0,
+   "blocked": 3
+  },
+  "KEN": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "KHM": {
+   "allowed": 3,
+   "blocked": 0
+  },
+  "KIR": {
+   "allowed": 1,
+   "blocked": 9
+  },
+  "KNA": {
+   "allowed": 6,
+   "blocked": 6
+  },
+  "KOR": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "KWT": {
+   "allowed": 5,
+   "blocked": 0
+  },
+  "LAO": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "LBR": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "LBY": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "LCA": {
+   "allowed": 6,
+   "blocked": 8
+  },
+  "LIE": {
+   "allowed": 1,
+   "blocked": 4
+  },
+  "LKA": {
+   "allowed": 8,
+   "blocked": 1
+  },
+  "LSO": {
+   "allowed": 3,
+   "blocked": 2
+  },
+  "LTU": {
+   "allowed": 8,
+   "blocked": 6
+  },
+  "LUX": {
+   "allowed": 3,
+   "blocked": 5
+  },
+  "LVA": {
+   "allowed": 7,
+   "blocked": 9
+  },
+  "MAR": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "MCO": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "MDA": {
+   "allowed": 4,
+   "blocked": 3
+  },
+  "MDG": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "MDV": {
+   "allowed": 0,
+   "blocked": 6
+  },
+  "MEX": {
+   "allowed": 11,
+   "blocked": 13
+  },
+  "MHL": {
+   "allowed": 3,
+   "blocked": 9
+  },
+  "MKD": {
+   "allowed": 5,
+   "blocked": 3
+  },
+  "MMR": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "MNE": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "MNG": {
+   "allowed": 2,
+   "blocked": 2
+  },
+  "MOZ": {
+   "allowed": 4,
+   "blocked": 0
+  },
+  "MUS": {
+   "allowed": 3,
+   "blocked": 11
+  },
+  "MWI": {
+   "allowed": 2,
+   "blocked": 0
+  },
+  "MYS": {
+   "allowed": 4,
+   "blocked": 1
+  },
+  "NAM": {
+   "allowed": 9,
+   "blocked": 1
+  },
+  "NER": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "NIC": {
+   "allowed": 2,
+   "blocked": 0
+  },
+  "NIU": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "NLD": {
+   "allowed": 9,
+   "blocked": 22
+  },
+  "NOR": {
+   "allowed": 5,
+   "blocked": 3
+  },
+  "NPL": {
+   "allowed": 5,
+   "blocked": 5
+  },
+  "NRU": {
+   "allowed": 0,
+   "blocked": 5
+  },
+  "NZL": {
+   "allowed": 34,
+   "blocked": 17
+  },
+  "OMN": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "PAN": {
+   "allowed": 2,
+   "blocked": 0
+  },
+  "PER": {
+   "allowed": 13,
+   "blocked": 10
+  },
+  "PHL": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "PLW": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "PNG": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "POL": {
+   "allowed": 12,
+   "blocked": 33
+  },
+  "PRK": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "PRT": {
+   "allowed": 9,
+   "blocked": 9
+  },
+  "PRY": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "PSE": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "QAT": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "ROU": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "RUS": {
+   "allowed": 32,
+   "blocked": 8
+  },
+  "RWA": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "SAU": {
+   "allowed": 8,
+   "blocked": 2
+  },
+  "SDN": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "SEN": {
+   "allowed": 3,
+   "blocked": 0
+  },
+  "SGP": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "SLB": {
+   "allowed": 3,
+   "blocked": 3
+  },
+  "SLE": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "SLV": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "SMR": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "SOM": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "SRB": {
+   "allowed": 3,
+   "blocked": 5
+  },
+  "SSD": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "STP": {
+   "allowed": 7,
+   "blocked": 6
+  },
+  "SVN": {
+   "allowed": 9,
+   "blocked": 22
+  },
+  "SWE": {
+   "allowed": 7,
+   "blocked": 35
+  },
+  "SWZ": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "SYC": {
+   "allowed": 5,
+   "blocked": 9
+  },
+  "TGO": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "THA": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "TJK": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "TKM": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "TON": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "TTO": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "TUN": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "TUR": {
+   "allowed": 1,
+   "blocked": 2
+  },
+  "TUV": {
+   "allowed": 1,
+   "blocked": 5
+  },
+  "TZA": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "UGA": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "UKR": {
+   "allowed": 6,
+   "blocked": 6
+  },
+  "URY": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "USA": {
+   "allowed": 30,
+   "blocked": 9
+  },
+  "VCT": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "VEN": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "VNM": {
+   "allowed": 4,
+   "blocked": 3
+  },
+  "VUT": {
+   "allowed": 9,
+   "blocked": 7
+  },
+  "WSM": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "YEM": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "ZAF": {
+   "allowed": 20,
+   "blocked": 23
+  },
+  "ZMB": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "ZWE": {
+   "allowed": 2,
+   "blocked": 1
+  }
+ },
+ "by_species": {
+  "acridotheres tristis": {
+   "allowed_in": 26,
+   "blocked_in": 20
+  },
+  "acryllium vulturinum": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "aegypius monachus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "aepyceros melampus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "agelaius phoeniceus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "aimophila ruficeps": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "aix sponsa": {
+   "allowed_in": 0,
+   "blocked_in": 16
+  },
+  "alces alces": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "alectoris chukar": {
+   "allowed_in": 5,
+   "blocked_in": 7
+  },
+  "alectoris graeca": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "alectoris rufa": {
+   "allowed_in": 3,
+   "blocked_in": 9
+  },
+  "alectura lathami": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "alisterus scapularis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "alopochen aegyptiaca": {
+   "allowed_in": 6,
+   "blocked_in": 19
+  },
+  "amazona oratrix": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "anas castanea": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "anas platyrhynchos": {
+   "allowed_in": 3,
+   "blocked_in": 9
+  },
+  "anas superciliosa": {
+   "allowed_in": 1,
+   "blocked_in": 3
+  },
+  "anthropoides paradiseus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "apodemus agrarius": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "aquila nipalensis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "aquila rapax": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "ardea alba": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "atelerix albiventris": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "athene noctua": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "axis axis": {
+   "allowed_in": 1,
+   "blocked_in": 11
+  },
+  "aythya collaris": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "balearica regulorum": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "bambusicola thoracicus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "barnardius zonarius": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "bison bison": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "bison bonasus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "bos javanicus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "bos taurus": {
+   "allowed_in": 40,
+   "blocked_in": 0
+  },
+  "boselaphus tragocamelus": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "bostrychia hagedash": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "branta canadensis": {
+   "allowed_in": 2,
+   "blocked_in": 29
+  },
+  "bubalus bubalis": {
+   "allowed_in": 6,
+   "blocked_in": 2
+  },
+  "bubo bubo": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "bubo virginianus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "bubulcus ibis": {
+   "allowed_in": 15,
+   "blocked_in": 3
+  },
+  "bucephala albeola": {
+   "allowed_in": 0,
+   "blocked_in": 5
+  },
+  "bucorvus leadbeateri": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "buteo jamaicensis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "buteo lineatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "buteo regalis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "bycanistes brevis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cacatua alba": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "cacatua galerita": {
+   "allowed_in": 2,
+   "blocked_in": 5
+  },
+  "cacatua sulphurea": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "cairina moschata": {
+   "allowed_in": 1,
+   "blocked_in": 15
+  },
+  "callipepla californica": {
+   "allowed_in": 5,
+   "blocked_in": 8
+  },
+  "callithrix jacchus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "callosciurus erythraeus": {
+   "allowed_in": 1,
+   "blocked_in": 7
+  },
+  "callosciurus finlaysonii": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "callosciurus prevostii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "camelus dromedarius": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "canis aureus": {
+   "allowed_in": 3,
+   "blocked_in": 2
+  },
+  "canis lupus": {
+   "allowed_in": 3,
+   "blocked_in": 17
+  },
+  "capra ibex": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "capra nubiana": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "capreolus capreolus": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "caracara cheriway": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "caracara plancus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "cardinalis cardinalis": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "carduelis carduelis": {
+   "allowed_in": 4,
+   "blocked_in": 4
+  },
+  "castor canadensis": {
+   "allowed_in": 1,
+   "blocked_in": 10
+  },
+  "castor fiber": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "cathartes aura": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "cercopithecus mona": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "cervus elaphus": {
+   "allowed_in": 5,
+   "blocked_in": 8
+  },
+  "cervus nippon": {
+   "allowed_in": 5,
+   "blocked_in": 20
+  },
+  "chenonetta jubata": {
+   "allowed_in": 0,
+   "blocked_in": 5
+  },
+  "chrysolophus amherstiae": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "chrysolophus pictus": {
+   "allowed_in": 1,
+   "blocked_in": 9
+  },
+  "cinnyris osea": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "civettictis civetta": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "coereba flaveola": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "colinus virginianus": {
+   "allowed_in": 1,
+   "blocked_in": 8
+  },
+  "columba livia": {
+   "allowed_in": 67,
+   "blocked_in": 21
+  },
+  "columbina passerina": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "copsychus saularis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "coracias caudatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "coragyps atratus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "corvus albicollis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "corvus frugilegus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "corvus macrorhynchos": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cricetomys gambianus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "crossoptilon auritum": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cuniculus paca": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cyanocitta cristata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cyanocorax chrysops": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cyanopica cooki": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "cyanopica cyanus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "cygnus atratus": {
+   "allowed_in": 1,
+   "blocked_in": 22
+  },
+  "cygnus olor": {
+   "allowed_in": 12,
+   "blocked_in": 7
+  },
+  "cynomys ludovicianus": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "dacelo novaeguineae": {
+   "allowed_in": 2,
+   "blocked_in": 3
+  },
+  "dama dama": {
+   "allowed_in": 24,
+   "blocked_in": 8
+  },
+  "dasyprocta leporina": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "dasyprocta punctata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "dasypus novemcinctus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "dendrocygna autumnalis": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "diceros bicornis": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "didelphis marsupialis": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "dromaius novaehollandiae": {
+   "allowed_in": 1,
+   "blocked_in": 5
+  },
+  "dryocopus martius": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "egretta novaehollandiae": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "eliomys quercinus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "entomyzon cyanotis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "eolophus roseicapilla": {
+   "allowed_in": 3,
+   "blocked_in": 1
+  },
+  "equus africanus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "equus asinus": {
+   "allowed_in": 24,
+   "blocked_in": 0
+  },
+  "equus caballus": {
+   "allowed_in": 22,
+   "blocked_in": 0
+  },
+  "erinaceus europaeus": {
+   "allowed_in": 2,
+   "blocked_in": 2
+  },
+  "erythrocebus patas": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "eudocimus albus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "euphagus carolinus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "eutamias sibiricus": {
+   "allowed_in": 1,
+   "blocked_in": 10
+  },
+  "falco mexicanus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "falco sparverius": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "felis catus": {
+   "allowed_in": 55,
+   "blocked_in": 0
+  },
+  "felis chaus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "felis silvestris": {
+   "allowed_in": 4,
+   "blocked_in": 5
+  },
+  "fringilla coelebs": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "gallus gallus": {
+   "allowed_in": 7,
+   "blocked_in": 14
+  },
+  "gallus sonneratii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "garrulax leucolophus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "garrulax pectoralis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "geokichla citrina": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "geopelia cuneata": {
+   "allowed_in": 1,
+   "blocked_in": 6
+  },
+  "geopelia humeralis": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "geopelia placida": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "geophaps plumifera": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "giraffa camelopardalis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "glis glis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "grallina cyanoleuca": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "grus grus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "gymnorhina tibicen": {
+   "allowed_in": 2,
+   "blocked_in": 2
+  },
+  "gyps fulvus": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "haemorhous mexicanus": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "haliaeetus leucocephalus": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "hemiechinus auritus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "herpestes edwardsii": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "himantopus mexicanus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "hippopotamus amphibius": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "hippotragus equinus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "hydrochoerus hydrochaeris": {
+   "allowed_in": 0,
+   "blocked_in": 6
+  },
+  "hydropotes inermis": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "hystrix indica": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "junco hyemalis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "kobus ellipsiprymnus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "kobus vardonii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "lagopus lagopus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "lama glama": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "lamprotornis chalybaeus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "lamprotornis superbus": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "leiothrix argentauris": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "lepus capensis": {
+   "allowed_in": 1,
+   "blocked_in": 3
+  },
+  "lepus corsicanus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "lepus europaeus": {
+   "allowed_in": 4,
+   "blocked_in": 12
+  },
+  "lepus granatensis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "lepus nigricollis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "lepus timidus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "leucosarcia melanoleuca": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "lophodytes cucullatus": {
+   "allowed_in": 0,
+   "blocked_in": 6
+  },
+  "lophura nycthemera": {
+   "allowed_in": 0,
+   "blocked_in": 9
+  },
+  "lynx lynx": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "macaca arctoides": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "macaca fascicularis": {
+   "allowed_in": 1,
+   "blocked_in": 7
+  },
+  "macaca mulatta": {
+   "allowed_in": 2,
+   "blocked_in": 3
+  },
+  "macaca nemestrina": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "macropus dorsalis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "macropus eugenii": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "macropus parma": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "macropus rufogriseus": {
+   "allowed_in": 0,
+   "blocked_in": 6
+  },
+  "madoqua kirkii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "mareca americana": {
+   "allowed_in": 3,
+   "blocked_in": 0
+  },
+  "marmota marmota": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "martes foina": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "megascops asio": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "melanerpes carolinus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "meleagris gallopavo": {
+   "allowed_in": 11,
+   "blocked_in": 0
+  },
+  "melopsittacus undulatus": {
+   "allowed_in": 1,
+   "blocked_in": 16
+  },
+  "melospiza melodia": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "mephitis mephitis": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "merops apiaster": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "microtus arvalis": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "molothrus ater": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "molothrus bonariensis": {
+   "allowed_in": 7,
+   "blocked_in": 1
+  },
+  "muntiacus reevesi": {
+   "allowed_in": 0,
+   "blocked_in": 8
+  },
+  "mus musculus": {
+   "allowed_in": 40,
+   "blocked_in": 39
+  },
+  "mustela erminea": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "mustela nivalis": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "mustela putorius": {
+   "allowed_in": 2,
+   "blocked_in": 2
+  },
+  "mustela sibirica": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "myocastor coypus": {
+   "allowed_in": 2,
+   "blocked_in": 50
+  },
+  "nasua nasua": {
+   "allowed_in": 2,
+   "blocked_in": 4
+  },
+  "neochen jubata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "neophema pulchella": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "neovison vison": {
+   "allowed_in": 0,
+   "blocked_in": 35
+  },
+  "nesoenas picturatus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "nesotragus moschatus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "numida meleagris": {
+   "allowed_in": 3,
+   "blocked_in": 12
+  },
+  "nyctereutes procyonoides": {
+   "allowed_in": 7,
+   "blocked_in": 23
+  },
+  "nymphicus hollandicus": {
+   "allowed_in": 0,
+   "blocked_in": 10
+  },
+  "ocyphaps lophotes": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "odocoileus hemionus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "odocoileus virginianus": {
+   "allowed_in": 0,
+   "blocked_in": 6
+  },
+  "ondatra zibethicus": {
+   "allowed_in": 0,
+   "blocked_in": 44
+  },
+  "oreortyx pictus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "oryctolagus cuniculus": {
+   "allowed_in": 24,
+   "blocked_in": 33
+  },
+  "oryx gazella": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "ovis ammon": {
+   "allowed_in": 0,
+   "blocked_in": 5
+  },
+  "ovis aries": {
+   "allowed_in": 45,
+   "blocked_in": 0
+  },
+  "paguma larvata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "panthera leo": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "panthera tigris": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "parabuteo unicinctus": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "passer domesticus": {
+   "allowed_in": 38,
+   "blocked_in": 17
+  },
+  "passerella iliaca": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "passerina caerulea": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "pavo cristatus": {
+   "allowed_in": 2,
+   "blocked_in": 15
+  },
+  "pavo muticus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "perdix perdix": {
+   "allowed_in": 2,
+   "blocked_in": 1
+  },
+  "petrogale penicillata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "phacochoerus africanus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "phalacrocorax auritus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "phascolarctos cinereus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "phasianus colchicus": {
+   "allowed_in": 31,
+   "blocked_in": 7
+  },
+  "pheucticus melanocephalus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "pica pica": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "pipilo maculatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "platycercus adscitus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "platycercus elegans": {
+   "allowed_in": 2,
+   "blocked_in": 3
+  },
+  "platycercus eximius": {
+   "allowed_in": 1,
+   "blocked_in": 5
+  },
+  "platycercus icterotis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "poephila acuticauda": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "porphyrio porphyrio": {
+   "allowed_in": 2,
+   "blocked_in": 5
+  },
+  "prionailurus bengalensis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "procavia capensis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "procyon cancrivorus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "procyon lotor": {
+   "allowed_in": 5,
+   "blocked_in": 22
+  },
+  "pyrrhocorax graculus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "quiscalus major": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "quiscalus quiscula": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "ramphastos toco": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "ramphastos vitellinus": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "rangifer tarandus": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "rattus exulans": {
+   "allowed_in": 3,
+   "blocked_in": 15
+  },
+  "rattus norvegicus": {
+   "allowed_in": 90,
+   "blocked_in": 0
+  },
+  "rattus rattus": {
+   "allowed_in": 46,
+   "blocked_in": 48
+  },
+  "rattus tanezumi": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "rhea americana": {
+   "allowed_in": 1,
+   "blocked_in": 2
+  },
+  "rhynchotus rufescens": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "rupicapra rupicapra": {
+   "allowed_in": 1,
+   "blocked_in": 3
+  },
+  "rusa timorensis": {
+   "allowed_in": 2,
+   "blocked_in": 2
+  },
+  "rusa unicolor": {
+   "allowed_in": 1,
+   "blocked_in": 4
+  },
+  "saimiri sciureus": {
+   "allowed_in": 2,
+   "blocked_in": 1
+  },
+  "sapajus macrocephalus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "sciurus anomalus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "sciurus aureogaster": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "sciurus carolinensis": {
+   "allowed_in": 2,
+   "blocked_in": 9
+  },
+  "sciurus granatensis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "sciurus niger": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "sciurus stramineus": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "sciurus vulgaris": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "sialia sialis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "spatula cyanoptera": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "spatula discors": {
+   "allowed_in": 3,
+   "blocked_in": 0
+  },
+  "spatula rhynchotis": {
+   "allowed_in": 3,
+   "blocked_in": 0
+  },
+  "spilopelia chinensis": {
+   "allowed_in": 4,
+   "blocked_in": 2
+  },
+  "spilopelia senegalensis": {
+   "allowed_in": 9,
+   "blocked_in": 1
+  },
+  "spizaetus melanoleucus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "streptopelia decaocto": {
+   "allowed_in": 9,
+   "blocked_in": 20
+  },
+  "streptopelia lugens": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "struthio camelus": {
+   "allowed_in": 0,
+   "blocked_in": 7
+  },
+  "sturnus vulgaris": {
+   "allowed_in": 10,
+   "blocked_in": 5
+  },
+  "suncus murinus": {
+   "allowed_in": 1,
+   "blocked_in": 10
+  },
+  "suricata suricatta": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "sus scrofa": {
+   "allowed_in": 16,
+   "blocked_in": 36
+  },
+  "sylvilagus floridanus": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "syrmaticus reevesii": {
+   "allowed_in": 1,
+   "blocked_in": 6
+  },
+  "tadorna tadornoides": {
+   "allowed_in": 0,
+   "blocked_in": 4
+  },
+  "tamias striatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tamiasciurus hudsonicus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tamiops swinhoei": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tenrec ecaudatus": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "terathopius ecaudatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tetrao urogallus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "theristicus caudatus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "threskiornis moluccus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tragelaphus eurycerus": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tragelaphus imberbis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tragelaphus oryx": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "tragelaphus spekii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tragelaphus strepsiceros": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "tragopan temminckii": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "trichosurus vulpecula": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "trochalopteron milnei": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "turdus dissimilis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "turdus merula": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "turdus philomelos": {
+   "allowed_in": 2,
+   "blocked_in": 0
+  },
+  "tyto alba": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "urocissa erythroryncha": {
+   "allowed_in": 1,
+   "blocked_in": 1
+  },
+  "urva auropunctata": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "urva javanica": {
+   "allowed_in": 0,
+   "blocked_in": 23
+  },
+  "vanellus miles": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "viverricula indica": {
+   "allowed_in": 0,
+   "blocked_in": 3
+  },
+  "vulpes corsac": {
+   "allowed_in": 1,
+   "blocked_in": 0
+  },
+  "vulpes vulpes": {
+   "allowed_in": 3,
+   "blocked_in": 2
+  },
+  "wallabia bicolor": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  },
+  "zonotrichia capensis": {
+   "allowed_in": 0,
+   "blocked_in": 2
+  },
+  "zosterops lateralis": {
+   "allowed_in": 0,
+   "blocked_in": 1
+  }
+ }
+}

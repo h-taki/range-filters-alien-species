@@ -1,0 +1,3972 @@
+{
+ "classes": {
+  "human": "Homo sapiens",
+  "african_savanna_elephant": "Loxodonta africana",
+  "sable": "Hippotragus niger",
+  "yellow_baboon": "Papio cynocephalus",
+  "bushpig": "Potamochoerus larvatus",
+  "greater_kudu": "Tragelaphus strepsiceros",
+  "southern_reedbuck": "Redunca arundinum",
+  "bird": "Aves",
+  "cape_bushbuck": "Tragelaphus scriptus|Tragelaphus sylvaticus",
+  "cape_porcupine": "Hystrix africaeaustralis",
+  "common_duiker": "Sylvicapra grimmia",
+  "common_warthog": "Phacochoerus africanus",
+  "aardvark": "Orycteropus afer",
+  "common_waterbuck": "Kobus ellipsiprymnus",
+  "southern_ground_hornbill": "Bucorvus leadbeateri",
+  "cape_buffalo": "Syncerus caffer",
+  "african_civet": "Civettictis civetta",
+  "leopard": "Panthera pardus",
+  "galago": "Galago",
+  "honey_badger": "Mellivora capensis",
+  "mongoose": "Herpestidae",
+  "genet": "Genetta",
+  "red_duiker": "Cephalophorus natalensis",
+  "common_eland": "Tragelaphus oryx",
+  "plains_zebra": "Equus quagga",
+  "impala": "Aepyceros melampus",
+  "roan": "Hippotragus equinus",
+  "klipspringer": "Oreotragus oreotragus",
+  "spotted_hyena": "Crocuta crocuta",
+  "serval": "Leptailurus serval",
+  "vervet_monkey": "Chlorocebus pygerythrus",
+  "domestic_dog": "Canis familiaris",
+  "sharpes_grysbok": "Raphicerus sharpei",
+  "helmeted_guineafowl": "Numida meleagris",
+  "scrub_hare": "Lepus saxatilis",
+  "side-striped_jackal": "Lupulella adusta",
+  "palm_civet": "Nandinia binotata",
+  "squirrel": "Sciuridae",
+  "blue_monkey": "Cercopithecus mitis",
+  "domestic_cattle": "Bos taurus",
+  "domestic_goat": "Capra hircus"
+ },
+ "aggregate": {
+  "day": {
+   "n": 2205,
+   "species_none": 43.85,
+   "species_geo": 39.64,
+   "wrong_species_none": 20.41,
+   "wrong_species_geo": 4.44,
+   "wrong_higher_none": 3.4,
+   "wrong_higher_geo": 9.71,
+   "lineage_none": 13.29,
+   "lineage_geo": 27.03,
+   "error_total_none": 23.81,
+   "error_total_geo": 14.15,
+   "lost_species_names": 93
+  },
+  "night": {
+   "n": 2205,
+   "species_none": 15.74,
+   "species_geo": 13.83,
+   "wrong_species_none": 26.44,
+   "wrong_species_geo": 2.45,
+   "wrong_higher_none": 12.24,
+   "wrong_higher_geo": 26.3,
+   "lineage_none": 12.93,
+   "lineage_geo": 24.31,
+   "error_total_none": 38.68,
+   "error_total_geo": 28.75,
+   "lost_species_names": 42
+  }
+ },
+ "per_class": {
+  "red_duiker|not_in_speciesnet_taxonomy": {
+   "sci": "Cephalophorus natalensis"
+  },
+  "side-striped_jackal|not_in_speciesnet_taxonomy": {
+   "sci": "Lupulella adusta"
+  },
+  "aardvark|day": {
+   "n": 1,
+   "n_detected": 1,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 100.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 100.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "pampas deer",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cervidae family",
+     1
+    ]
+   ],
+   "transitions": {
+    "wrong_species->wrong_higher": 1
+   }
+  },
+  "aardvark|night": {
+   "n": 136,
+   "n_detected": 136,
+   "species_correct_none": 12.5,
+   "species_correct_geo": 12.5,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 16.18,
+   "wrong_species_geo": 0.74,
+   "geofence_acted": 15.44,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "animal",
+     40
+    ],
+    [
+     "mammal",
+     39
+    ],
+    [
+     "aardvark",
+     17
+    ],
+    [
+     "wild boar",
+     11
+    ],
+    [
+     "artiodactyla order",
+     5
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "animal",
+     40
+    ],
+    [
+     "mammal",
+     40
+    ],
+    [
+     "aardvark",
+     17
+    ],
+    [
+     "suidae family",
+     11
+    ],
+    [
+     "cervidae family",
+     6
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 79,
+    "wrong_species->wrong_higher": 20,
+    "wrong_higher->wrong_higher": 18,
+    "species->species": 17,
+    "wrong_species->higher_rollup": 1,
+    "wrong_species->wrong_species": 1
+   }
+  },
+  "african_civet|day": {
+   "n": 17,
+   "n_detected": 17,
+   "species_correct_none": 58.82,
+   "species_correct_geo": 58.82,
+   "lineage_none": 11.76,
+   "lineage_geo": 11.76,
+   "wrong_species_none": 5.88,
+   "wrong_species_geo": 5.88,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "african civet",
+     10
+    ],
+    [
+     "carnivorous mammal",
+     4
+    ],
+    [
+     "civet genet family",
+     2
+    ],
+    [
+     "domestic cat",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "african civet",
+     10
+    ],
+    [
+     "carnivorous mammal",
+     4
+    ],
+    [
+     "civet genet family",
+     2
+    ],
+    [
+     "domestic cat",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 10,
+    "higher_rollup->higher_rollup": 4,
+    "lineage_rollup->lineage_rollup": 2,
+    "wrong_species->wrong_species": 1
+   }
+  },
+  "african_civet|night": {
+   "n": 136,
+   "n_detected": 136,
+   "species_correct_none": 44.85,
+   "species_correct_geo": 44.85,
+   "lineage_none": 19.12,
+   "lineage_geo": 23.53,
+   "wrong_species_none": 9.56,
+   "wrong_species_geo": 2.94,
+   "geofence_acted": 6.62,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "african civet",
+     61
+    ],
+    [
+     "civet genet family",
+     26
+    ],
+    [
+     "animal",
+     14
+    ],
+    [
+     "carnivorous mammal",
+     11
+    ],
+    [
+     "mammal",
+     6
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "african civet",
+     61
+    ],
+    [
+     "civet genet family",
+     32
+    ],
+    [
+     "animal",
+     14
+    ],
+    [
+     "carnivorous mammal",
+     11
+    ],
+    [
+     "mammal",
+     6
+    ]
+   ],
+   "transitions": {
+    "species->species": 61,
+    "higher_rollup->higher_rollup": 31,
+    "lineage_rollup->lineage_rollup": 26,
+    "wrong_species->lineage_rollup": 5,
+    "wrong_species->wrong_species": 4,
+    "wrong_species->wrong_higher": 4,
+    "wrong_higher->wrong_higher": 3,
+    "blank_unknown->blank_unknown": 1,
+    "wrong_higher->lineage_rollup": 1
+   }
+  },
+  "african_savanna_elephant|day": {
+   "n": 125,
+   "n_detected": 124,
+   "species_correct_none": 86.29,
+   "species_correct_geo": 86.29,
+   "lineage_none": 2.42,
+   "lineage_geo": 4.03,
+   "wrong_species_none": 3.23,
+   "wrong_species_geo": 0.81,
+   "geofence_acted": 2.42,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "african elephant",
+     107
+    ],
+    [
+     "mammal",
+     6
+    ],
+    [
+     "elephantidae family",
+     3
+    ],
+    [
+     "artiodactyla order",
+     2
+    ],
+    [
+     "asian elephant",
+     2
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "african elephant",
+     107
+    ],
+    [
+     "mammal",
+     6
+    ],
+    [
+     "elephantidae family",
+     5
+    ],
+    [
+     "artiodactyla order",
+     2
+    ],
+    [
+     "bovidae family",
+     2
+    ]
+   ],
+   "transitions": {
+    "species->species": 107,
+    "higher_rollup->higher_rollup": 6,
+    "wrong_higher->wrong_higher": 4,
+    "lineage_rollup->lineage_rollup": 3,
+    "wrong_species->lineage_rollup": 2,
+    "wrong_species->wrong_species": 1,
+    "wrong_species->wrong_higher": 1
+   }
+  },
+  "african_savanna_elephant|night": {
+   "n": 135,
+   "n_detected": 134,
+   "species_correct_none": 29.1,
+   "species_correct_geo": 29.1,
+   "lineage_none": 20.9,
+   "lineage_geo": 41.04,
+   "wrong_species_none": 23.88,
+   "wrong_species_geo": 0.75,
+   "geofence_acted": 23.13,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "african elephant",
+     39
+    ],
+    [
+     "elephantidae family",
+     28
+    ],
+    [
+     "asian elephant",
+     27
+    ],
+    [
+     "mammal",
+     20
+    ],
+    [
+     "animal",
+     10
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "elephantidae family",
+     55
+    ],
+    [
+     "african elephant",
+     39
+    ],
+    [
+     "mammal",
+     20
+    ],
+    [
+     "animal",
+     10
+    ],
+    [
+     "bovidae family",
+     3
+    ]
+   ],
+   "transitions": {
+    "species->species": 39,
+    "higher_rollup->higher_rollup": 30,
+    "lineage_rollup->lineage_rollup": 28,
+    "wrong_species->lineage_rollup": 27,
+    "wrong_species->wrong_higher": 4,
+    "blank_unknown->blank_unknown": 3,
+    "wrong_higher->wrong_higher": 2,
+    "wrong_species->wrong_species": 1
+   }
+  },
+  "bird|day": {
+   "n": 52,
+   "n_detected": 52,
+   "species_correct_none": 53.85,
+   "species_correct_geo": 53.85,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "bird",
+     27
+    ],
+    [
+     "animal",
+     24
+    ],
+    [
+     "passeriformes order",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "bird",
+     27
+    ],
+    [
+     "animal",
+     24
+    ],
+    [
+     "passeriformes order",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 28,
+    "higher_rollup->higher_rollup": 24
+   }
+  },
+  "bird|night": {
+   "n": 7,
+   "n_detected": 7,
+   "species_correct_none": 42.86,
+   "species_correct_geo": 42.86,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 28.57,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 28.57,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "owl",
+     2
+    ],
+    [
+     "white-tailed deer",
+     2
+    ],
+    [
+     "bird",
+     1
+    ],
+    [
+     "odocoileus species",
+     1
+    ],
+    [
+     "animal",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cervidae family",
+     3
+    ],
+    [
+     "owl",
+     2
+    ],
+    [
+     "bird",
+     1
+    ],
+    [
+     "animal",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 3,
+    "wrong_species->wrong_higher": 2,
+    "wrong_higher->wrong_higher": 1,
+    "higher_rollup->higher_rollup": 1
+   }
+  },
+  "blue_monkey|day": {
+   "n": 4,
+   "n_detected": 4,
+   "species_correct_none": 50.0,
+   "species_correct_geo": 50.0,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 50.0,
+   "wrong_species_geo": 50.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "blue monkey",
+     2
+    ],
+    [
+     "common duiker",
+     2
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "blue monkey",
+     2
+    ],
+    [
+     "common duiker",
+     2
+    ]
+   ],
+   "transitions": {
+    "species->species": 2,
+    "wrong_species->wrong_species": 2
+   }
+  },
+  "blue_monkey|night": {
+   "n": 1,
+   "n_detected": 1,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "artiodactyla order",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "artiodactyla order",
+     1
+    ]
+   ],
+   "transitions": {
+    "wrong_higher->wrong_higher": 1
+   }
+  },
+  "bushpig|day": {
+   "n": 123,
+   "n_detected": 123,
+   "species_correct_none": 37.4,
+   "species_correct_geo": 37.4,
+   "lineage_none": 9.76,
+   "lineage_geo": 46.34,
+   "wrong_species_none": 41.46,
+   "wrong_species_geo": 2.44,
+   "geofence_acted": 39.02,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "bushpig",
+     46
+    ],
+    [
+     "wild boar",
+     45
+    ],
+    [
+     "suidae family",
+     12
+    ],
+    [
+     "mammal",
+     4
+    ],
+    [
+     "animal",
+     3
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "suidae family",
+     57
+    ],
+    [
+     "bushpig",
+     46
+    ],
+    [
+     "mammal",
+     4
+    ],
+    [
+     "animal",
+     3
+    ],
+    [
+     "common warthog",
+     3
+    ]
+   ],
+   "transitions": {
+    "species->species": 46,
+    "wrong_species->lineage_rollup": 45,
+    "lineage_rollup->lineage_rollup": 12,
+    "higher_rollup->higher_rollup": 9,
+    "wrong_species->wrong_higher": 3,
+    "wrong_species->wrong_species": 3,
+    "blank_unknown->blank_unknown": 2,
+    "wrong_higher->wrong_higher": 2,
+    "wrong_higher->higher_rollup": 1
+   }
+  },
+  "bushpig|night": {
+   "n": 135,
+   "n_detected": 135,
+   "species_correct_none": 17.78,
+   "species_correct_geo": 17.78,
+   "lineage_none": 8.15,
+   "lineage_geo": 60.0,
+   "wrong_species_none": 52.59,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 52.59,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "wild boar",
+     70
+    ],
+    [
+     "bushpig",
+     24
+    ],
+    [
+     "mammal",
+     14
+    ],
+    [
+     "suidae family",
+     10
+    ],
+    [
+     "animal",
+     6
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "suidae family",
+     80
+    ],
+    [
+     "bushpig",
+     24
+    ],
+    [
+     "mammal",
+     14
+    ],
+    [
+     "animal",
+     6
+    ],
+    [
+     "artiodactyla order",
+     5
+    ]
+   ],
+   "transitions": {
+    "wrong_species->lineage_rollup": 70,
+    "higher_rollup->higher_rollup": 24,
+    "species->species": 24,
+    "lineage_rollup->lineage_rollup": 11,
+    "wrong_higher->wrong_higher": 4,
+    "blank_unknown->blank_unknown": 1,
+    "wrong_species->higher_rollup": 1
+   }
+  },
+  "cape_buffalo|day": {
+   "n": 97,
+   "n_detected": 97,
+   "species_correct_none": 38.14,
+   "species_correct_geo": 38.14,
+   "lineage_none": 24.74,
+   "lineage_geo": 25.77,
+   "wrong_species_none": 28.87,
+   "wrong_species_geo": 25.77,
+   "geofence_acted": 3.09,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "african buffalo",
+     37
+    ],
+    [
+     "domestic cattle",
+     25
+    ],
+    [
+     "bovidae family",
+     24
+    ],
+    [
+     "artiodactyla order",
+     4
+    ],
+    [
+     "animal",
+     2
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "african buffalo",
+     37
+    ],
+    [
+     "bovidae family",
+     25
+    ],
+    [
+     "domestic cattle",
+     25
+    ],
+    [
+     "artiodactyla order",
+     4
+    ],
+    [
+     "animal",
+     2
+    ]
+   ],
+   "transitions": {
+    "species->species": 37,
+    "wrong_species->wrong_species": 25,
+    "lineage_rollup->lineage_rollup": 24,
+    "higher_rollup->higher_rollup": 8,
+    "wrong_species->wrong_higher": 2,
+    "wrong_species->lineage_rollup": 1
+   }
+  },
+  "cape_buffalo|night": {
+   "n": 95,
+   "n_detected": 95,
+   "species_correct_none": 13.68,
+   "species_correct_geo": 13.68,
+   "lineage_none": 16.84,
+   "lineage_geo": 17.89,
+   "wrong_species_none": 32.63,
+   "wrong_species_geo": 18.95,
+   "geofence_acted": 13.68,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "artiodactyla order",
+     22
+    ],
+    [
+     "domestic cattle",
+     16
+    ],
+    [
+     "bovidae family",
+     16
+    ],
+    [
+     "african buffalo",
+     13
+    ],
+    [
+     "wild boar",
+     8
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "artiodactyla order",
+     22
+    ],
+    [
+     "bovidae family",
+     17
+    ],
+    [
+     "domestic cattle",
+     16
+    ],
+    [
+     "african buffalo",
+     13
+    ],
+    [
+     "suidae family",
+     8
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 32,
+    "wrong_species->wrong_species": 18,
+    "lineage_rollup->lineage_rollup": 16,
+    "species->species": 13,
+    "wrong_species->wrong_higher": 12,
+    "wrong_higher->wrong_higher": 3,
+    "wrong_species->lineage_rollup": 1
+   }
+  },
+  "cape_bushbuck|day": {
+   "n": 127,
+   "n_detected": 127,
+   "species_correct_none": 73.23,
+   "species_correct_geo": 0.0,
+   "lineage_none": 7.09,
+   "lineage_geo": 80.31,
+   "wrong_species_none": 8.66,
+   "wrong_species_geo": 0.79,
+   "geofence_acted": 81.1,
+   "lost_species_name": 93,
+   "lost_to": {
+    "lineage_rollup": 93
+   },
+   "lost_outputs": [
+    [
+     "bovidae family",
+     93
+    ]
+   ],
+   "none_outputs": [
+    [
+     "bushbuck",
+     93
+    ],
+    [
+     "white-tailed deer",
+     8
+    ],
+    [
+     "artiodactyla order",
+     6
+    ],
+    [
+     "bovidae family",
+     6
+    ],
+    [
+     "cervidae family",
+     4
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "bovidae family",
+     99
+    ],
+    [
+     "cervidae family",
+     16
+    ],
+    [
+     "artiodactyla order",
+     6
+    ],
+    [
+     "tragelaphus species",
+     3
+    ],
+    [
+     "animal",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->lineage_rollup": 93,
+    "wrong_species->wrong_higher": 10,
+    "lineage_rollup->lineage_rollup": 9,
+    "higher_rollup->higher_rollup": 7,
+    "wrong_higher->wrong_higher": 7,
+    "wrong_species->wrong_species": 1
+   }
+  },
+  "cape_bushbuck|night": {
+   "n": 136,
+   "n_detected": 136,
+   "species_correct_none": 30.88,
+   "species_correct_geo": 0.0,
+   "lineage_none": 3.68,
+   "lineage_geo": 34.56,
+   "wrong_species_none": 18.38,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 49.26,
+   "lost_species_name": 42,
+   "lost_to": {
+    "lineage_rollup": 42
+   },
+   "lost_outputs": [
+    [
+     "bovidae family",
+     42
+    ]
+   ],
+   "none_outputs": [
+    [
+     "bushbuck",
+     42
+    ],
+    [
+     "artiodactyla order",
+     29
+    ],
+    [
+     "cervidae family",
+     21
+    ],
+    [
+     "mule deer",
+     7
+    ],
+    [
+     "white-tailed deer",
+     7
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cervidae family",
+     54
+    ],
+    [
+     "bovidae family",
+     46
+    ],
+    [
+     "artiodactyla order",
+     29
+    ],
+    [
+     "animal",
+     6
+    ],
+    [
+     "tragelaphus species",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->lineage_rollup": 42,
+    "higher_rollup->higher_rollup": 35,
+    "wrong_higher->wrong_higher": 29,
+    "wrong_species->wrong_higher": 25,
+    "lineage_rollup->lineage_rollup": 5
+   }
+  },
+  "cape_porcupine|day": {
+   "n": 12,
+   "n_detected": 12,
+   "species_correct_none": 8.33,
+   "species_correct_geo": 8.33,
+   "lineage_none": 33.33,
+   "lineage_geo": 33.33,
+   "wrong_species_none": 16.67,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 16.67,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "hystrix species",
+     4
+    ],
+    [
+     "animal",
+     3
+    ],
+    [
+     "rodent",
+     2
+    ],
+    [
+     "north american porcupine",
+     2
+    ],
+    [
+     "cape porcupine",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "rodent",
+     4
+    ],
+    [
+     "hystrix species",
+     4
+    ],
+    [
+     "animal",
+     3
+    ],
+    [
+     "cape porcupine",
+     1
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 5,
+    "lineage_rollup->lineage_rollup": 4,
+    "wrong_species->higher_rollup": 2,
+    "species->species": 1
+   }
+  },
+  "cape_porcupine|night": {
+   "n": 135,
+   "n_detected": 134,
+   "species_correct_none": 0.75,
+   "species_correct_geo": 0.75,
+   "lineage_none": 47.01,
+   "lineage_geo": 70.15,
+   "wrong_species_none": 25.37,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 25.37,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "hystrix species",
+     63
+    ],
+    [
+     "malayan porcupine",
+     17
+    ],
+    [
+     "rodent",
+     15
+    ],
+    [
+     "crested porcupine",
+     14
+    ],
+    [
+     "animal",
+     8
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "hystrix species",
+     63
+    ],
+    [
+     "old world porcupine family",
+     31
+    ],
+    [
+     "rodent",
+     18
+    ],
+    [
+     "animal",
+     8
+    ],
+    [
+     "mammal",
+     6
+    ]
+   ],
+   "transitions": {
+    "lineage_rollup->lineage_rollup": 63,
+    "wrong_species->lineage_rollup": 31,
+    "higher_rollup->higher_rollup": 29,
+    "blank_unknown->blank_unknown": 7,
+    "wrong_species->higher_rollup": 3,
+    "species->species": 1
+   }
+  },
+  "common_duiker|day": {
+   "n": 123,
+   "n_detected": 123,
+   "species_correct_none": 47.15,
+   "species_correct_geo": 47.15,
+   "lineage_none": 1.63,
+   "lineage_geo": 1.63,
+   "wrong_species_none": 27.64,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 27.64,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "common duiker",
+     58
+    ],
+    [
+     "white-tailed deer",
+     30
+    ],
+    [
+     "artiodactyla order",
+     22
+    ],
+    [
+     "cervidae family",
+     5
+    ],
+    [
+     "bovidae family",
+     2
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "common duiker",
+     58
+    ],
+    [
+     "cervidae family",
+     41
+    ],
+    [
+     "artiodactyla order",
+     22
+    ],
+    [
+     "bovidae family",
+     2
+    ]
+   ],
+   "transitions": {
+    "species->species": 58,
+    "wrong_species->wrong_higher": 34,
+    "higher_rollup->higher_rollup": 22,
+    "wrong_higher->wrong_higher": 7,
+    "lineage_rollup->lineage_rollup": 2
+   }
+  },
+  "common_duiker|night": {
+   "n": 133,
+   "n_detected": 133,
+   "species_correct_none": 8.27,
+   "species_correct_geo": 8.27,
+   "lineage_none": 3.76,
+   "lineage_geo": 3.76,
+   "wrong_species_none": 30.83,
+   "wrong_species_geo": 0.75,
+   "geofence_acted": 30.08,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "cervidae family",
+     29
+    ],
+    [
+     "white-tailed deer",
+     26
+    ],
+    [
+     "artiodactyla order",
+     23
+    ],
+    [
+     "mammal",
+     12
+    ],
+    [
+     "common duiker",
+     11
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cervidae family",
+     77
+    ],
+    [
+     "artiodactyla order",
+     23
+    ],
+    [
+     "mammal",
+     12
+    ],
+    [
+     "common duiker",
+     11
+    ],
+    [
+     "bovidae family",
+     5
+    ]
+   ],
+   "transitions": {
+    "wrong_species->wrong_higher": 40,
+    "higher_rollup->higher_rollup": 38,
+    "wrong_higher->wrong_higher": 37,
+    "species->species": 11,
+    "lineage_rollup->lineage_rollup": 5,
+    "wrong_species->wrong_species": 1,
+    "blank_unknown->blank_unknown": 1
+   }
+  },
+  "common_eland|day": {
+   "n": 84,
+   "n_detected": 84,
+   "species_correct_none": 47.62,
+   "species_correct_geo": 47.62,
+   "lineage_none": 11.9,
+   "lineage_geo": 13.1,
+   "wrong_species_none": 16.67,
+   "wrong_species_geo": 9.52,
+   "geofence_acted": 7.14,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "common eland",
+     40
+    ],
+    [
+     "bovidae family",
+     10
+    ],
+    [
+     "animal",
+     9
+    ],
+    [
+     "domestic cattle",
+     8
+    ],
+    [
+     "white-tailed deer",
+     5
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "common eland",
+     40
+    ],
+    [
+     "bovidae family",
+     11
+    ],
+    [
+     "animal",
+     9
+    ],
+    [
+     "domestic cattle",
+     8
+    ],
+    [
+     "cervidae family",
+     6
+    ]
+   ],
+   "transitions": {
+    "species->species": 40,
+    "higher_rollup->higher_rollup": 16,
+    "lineage_rollup->lineage_rollup": 10,
+    "wrong_species->wrong_species": 8,
+    "wrong_species->wrong_higher": 5,
+    "wrong_higher->wrong_higher": 4,
+    "wrong_species->lineage_rollup": 1
+   }
+  },
+  "common_eland|night": {
+   "n": 50,
+   "n_detected": 50,
+   "species_correct_none": 14.0,
+   "species_correct_geo": 14.0,
+   "lineage_none": 24.0,
+   "lineage_geo": 26.0,
+   "wrong_species_none": 24.0,
+   "wrong_species_geo": 18.0,
+   "geofence_acted": 6.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "bovidae family",
+     11
+    ],
+    [
+     "domestic cattle",
+     7
+    ],
+    [
+     "artiodactyla order",
+     7
+    ],
+    [
+     "common eland",
+     7
+    ],
+    [
+     "cervidae family",
+     6
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "bovidae family",
+     12
+    ],
+    [
+     "cervidae family",
+     9
+    ],
+    [
+     "domestic cattle",
+     7
+    ],
+    [
+     "artiodactyla order",
+     7
+    ],
+    [
+     "common eland",
+     7
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 12,
+    "lineage_rollup->lineage_rollup": 12,
+    "wrong_species->wrong_species": 9,
+    "wrong_higher->wrong_higher": 7,
+    "species->species": 7,
+    "wrong_species->wrong_higher": 2,
+    "wrong_species->lineage_rollup": 1
+   }
+  },
+  "common_warthog|day": {
+   "n": 128,
+   "n_detected": 128,
+   "species_correct_none": 65.62,
+   "species_correct_geo": 65.62,
+   "lineage_none": 5.47,
+   "lineage_geo": 28.12,
+   "wrong_species_none": 22.66,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 22.66,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "common warthog",
+     84
+    ],
+    [
+     "wild boar",
+     29
+    ],
+    [
+     "suidae family",
+     7
+    ],
+    [
+     "artiodactyla order",
+     5
+    ],
+    [
+     "no cv result",
+     2
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "common warthog",
+     84
+    ],
+    [
+     "suidae family",
+     36
+    ],
+    [
+     "artiodactyla order",
+     5
+    ],
+    [
+     "no cv result",
+     2
+    ],
+    [
+     "mammal",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 84,
+    "wrong_species->lineage_rollup": 29,
+    "lineage_rollup->lineage_rollup": 7,
+    "higher_rollup->higher_rollup": 6,
+    "blank_unknown->blank_unknown": 2
+   }
+  },
+  "common_warthog|night": {
+   "n": 47,
+   "n_detected": 47,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 6.38,
+   "lineage_geo": 65.96,
+   "wrong_species_none": 70.21,
+   "wrong_species_geo": 2.13,
+   "geofence_acted": 68.09,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "wild boar",
+     28
+    ],
+    [
+     "artiodactyla order",
+     5
+    ],
+    [
+     "suidae family",
+     3
+    ],
+    [
+     "moose",
+     2
+    ],
+    [
+     "no cv result",
+     2
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "suidae family",
+     31
+    ],
+    [
+     "artiodactyla order",
+     5
+    ],
+    [
+     "cervidae family",
+     4
+    ],
+    [
+     "no cv result",
+     2
+    ],
+    [
+     "cat family",
+     1
+    ]
+   ],
+   "transitions": {
+    "wrong_species->lineage_rollup": 28,
+    "higher_rollup->higher_rollup": 6,
+    "wrong_species->wrong_higher": 4,
+    "wrong_higher->wrong_higher": 3,
+    "lineage_rollup->lineage_rollup": 3,
+    "blank_unknown->blank_unknown": 2,
+    "wrong_species->wrong_species": 1
+   }
+  },
+  "common_waterbuck|day": {
+   "n": 131,
+   "n_detected": 131,
+   "species_correct_none": 45.04,
+   "species_correct_geo": 45.04,
+   "lineage_none": 21.37,
+   "lineage_geo": 22.9,
+   "wrong_species_none": 10.69,
+   "wrong_species_geo": 2.29,
+   "geofence_acted": 8.4,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "waterbuck",
+     59
+    ],
+    [
+     "bovidae family",
+     26
+    ],
+    [
+     "artiodactyla order",
+     14
+    ],
+    [
+     "cervidae family",
+     7
+    ],
+    [
+     "animal",
+     5
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "waterbuck",
+     59
+    ],
+    [
+     "bovidae family",
+     28
+    ],
+    [
+     "cervidae family",
+     15
+    ],
+    [
+     "artiodactyla order",
+     14
+    ],
+    [
+     "animal",
+     5
+    ]
+   ],
+   "transitions": {
+    "species->species": 59,
+    "lineage_rollup->lineage_rollup": 28,
+    "higher_rollup->higher_rollup": 21,
+    "wrong_higher->wrong_higher": 9,
+    "wrong_species->wrong_higher": 9,
+    "wrong_species->wrong_species": 3,
+    "wrong_species->lineage_rollup": 2
+   }
+  },
+  "common_waterbuck|night": {
+   "n": 135,
+   "n_detected": 135,
+   "species_correct_none": 1.48,
+   "species_correct_geo": 1.48,
+   "lineage_none": 14.81,
+   "lineage_geo": 17.78,
+   "wrong_species_none": 32.59,
+   "wrong_species_geo": 1.48,
+   "geofence_acted": 31.11,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "red deer",
+     27
+    ],
+    [
+     "artiodactyla order",
+     26
+    ],
+    [
+     "cervidae family",
+     20
+    ],
+    [
+     "bovidae family",
+     13
+    ],
+    [
+     "cervus species",
+     9
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cervidae family",
+     69
+    ],
+    [
+     "artiodactyla order",
+     26
+    ],
+    [
+     "bovidae family",
+     17
+    ],
+    [
+     "animal",
+     7
+    ],
+    [
+     "kobus species",
+     7
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 38,
+    "wrong_species->wrong_higher": 38,
+    "wrong_higher->wrong_higher": 31,
+    "lineage_rollup->lineage_rollup": 20,
+    "wrong_species->lineage_rollup": 4,
+    "wrong_species->wrong_species": 2,
+    "species->species": 2
+   }
+  },
+  "domestic_cattle|day": {
+   "n": 2,
+   "n_detected": 2,
+   "species_correct_none": 100.0,
+   "species_correct_geo": 100.0,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "domestic cattle",
+     2
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "domestic cattle",
+     2
+    ]
+   ],
+   "transitions": {
+    "species->species": 2
+   }
+  },
+  "domestic_dog|day": {
+   "n": 13,
+   "n_detected": 13,
+   "species_correct_none": 76.92,
+   "species_correct_geo": 76.92,
+   "lineage_none": 23.08,
+   "lineage_geo": 23.08,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "domestic dog",
+     10
+    ],
+    [
+     "canis species",
+     3
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "domestic dog",
+     10
+    ],
+    [
+     "canis species",
+     3
+    ]
+   ],
+   "transitions": {
+    "species->species": 10,
+    "lineage_rollup->lineage_rollup": 3
+   }
+  },
+  "galago|night": {
+   "n": 109,
+   "n_detected": 109,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 0.92,
+   "lineage_geo": 0.92,
+   "wrong_species_none": 6.42,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 6.42,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "animal",
+     44
+    ],
+    [
+     "mammal",
+     24
+    ],
+    [
+     "no cv result",
+     10
+    ],
+    [
+     "glaucomys species",
+     9
+    ],
+    [
+     "carolina flying squirrel",
+     6
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "animal",
+     44
+    ],
+    [
+     "mammal",
+     24
+    ],
+    [
+     "sciuridae family",
+     19
+    ],
+    [
+     "no cv result",
+     10
+    ],
+    [
+     "rodent",
+     6
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 68,
+    "wrong_higher->wrong_higher": 21,
+    "blank_unknown->blank_unknown": 12,
+    "wrong_species->wrong_higher": 7,
+    "lineage_rollup->lineage_rollup": 1
+   }
+  },
+  "genet|night": {
+   "n": 135,
+   "n_detected": 135,
+   "species_correct_none": 28.15,
+   "species_correct_geo": 28.15,
+   "lineage_none": 4.44,
+   "lineage_geo": 7.41,
+   "wrong_species_none": 13.33,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 13.33,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "carnivorous mammal",
+     50
+    ],
+    [
+     "genetta species",
+     26
+    ],
+    [
+     "animal",
+     14
+    ],
+    [
+     "ringtail",
+     13
+    ],
+    [
+     "large-spotted genet",
+     12
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "carnivorous mammal",
+     52
+    ],
+    [
+     "genetta species",
+     26
+    ],
+    [
+     "animal",
+     14
+    ],
+    [
+     "procyonidae family",
+     13
+    ],
+    [
+     "large-spotted genet",
+     12
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 65,
+    "species->species": 38,
+    "wrong_species->wrong_higher": 13,
+    "lineage_rollup->lineage_rollup": 6,
+    "blank_unknown->blank_unknown": 5,
+    "wrong_species->lineage_rollup": 4,
+    "wrong_higher->wrong_higher": 2,
+    "wrong_species->higher_rollup": 1,
+    "wrong_higher->higher_rollup": 1
+   }
+  },
+  "greater_kudu|day": {
+   "n": 130,
+   "n_detected": 130,
+   "species_correct_none": 58.46,
+   "species_correct_geo": 58.46,
+   "lineage_none": 5.38,
+   "lineage_geo": 6.15,
+   "wrong_species_none": 22.31,
+   "wrong_species_geo": 1.54,
+   "geofence_acted": 20.77,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "greater kudu",
+     76
+    ],
+    [
+     "white-tailed deer",
+     21
+    ],
+    [
+     "artiodactyla order",
+     12
+    ],
+    [
+     "bovidae family",
+     7
+    ],
+    [
+     "mule deer",
+     4
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "greater kudu",
+     76
+    ],
+    [
+     "cervidae family",
+     28
+    ],
+    [
+     "artiodactyla order",
+     12
+    ],
+    [
+     "bovidae family",
+     8
+    ],
+    [
+     "animal",
+     3
+    ]
+   ],
+   "transitions": {
+    "species->species": 76,
+    "wrong_species->wrong_higher": 26,
+    "higher_rollup->higher_rollup": 15,
+    "lineage_rollup->lineage_rollup": 7,
+    "wrong_higher->wrong_higher": 3,
+    "wrong_species->wrong_species": 2,
+    "wrong_species->lineage_rollup": 1
+   }
+  },
+  "greater_kudu|night": {
+   "n": 135,
+   "n_detected": 135,
+   "species_correct_none": 0.74,
+   "species_correct_geo": 0.74,
+   "lineage_none": 2.96,
+   "lineage_geo": 2.96,
+   "wrong_species_none": 45.19,
+   "wrong_species_geo": 3.7,
+   "geofence_acted": 41.48,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "white-tailed deer",
+     24
+    ],
+    [
+     "artiodactyla order",
+     22
+    ],
+    [
+     "cervidae family",
+     21
+    ],
+    [
+     "red deer",
+     19
+    ],
+    [
+     "animal",
+     9
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cervidae family",
+     88
+    ],
+    [
+     "artiodactyla order",
+     22
+    ],
+    [
+     "animal",
+     9
+    ],
+    [
+     "mammal",
+     5
+    ],
+    [
+     "domestic cattle",
+     4
+    ]
+   ],
+   "transitions": {
+    "wrong_species->wrong_higher": 56,
+    "higher_rollup->higher_rollup": 36,
+    "wrong_higher->wrong_higher": 33,
+    "wrong_species->wrong_species": 5,
+    "lineage_rollup->lineage_rollup": 4,
+    "species->species": 1
+   }
+  },
+  "helmeted_guineafowl|day": {
+   "n": 96,
+   "n_detected": 96,
+   "species_correct_none": 29.17,
+   "species_correct_geo": 29.17,
+   "lineage_none": 44.79,
+   "lineage_geo": 44.79,
+   "wrong_species_none": 4.17,
+   "wrong_species_geo": 3.12,
+   "geofence_acted": 1.04,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "guineafowl family",
+     43
+    ],
+    [
+     "helmeted guineafowl",
+     28
+    ],
+    [
+     "bird",
+     11
+    ],
+    [
+     "galliformes order",
+     7
+    ],
+    [
+     "wild turkey",
+     3
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "guineafowl family",
+     43
+    ],
+    [
+     "helmeted guineafowl",
+     28
+    ],
+    [
+     "bird",
+     11
+    ],
+    [
+     "galliformes order",
+     7
+    ],
+    [
+     "wild turkey",
+     3
+    ]
+   ],
+   "transitions": {
+    "lineage_rollup->lineage_rollup": 43,
+    "species->species": 28,
+    "higher_rollup->higher_rollup": 21,
+    "wrong_species->wrong_species": 3,
+    "wrong_species->wrong_higher": 1
+   }
+  },
+  "honey_badger|day": {
+   "n": 14,
+   "n_detected": 14,
+   "species_correct_none": 35.71,
+   "species_correct_geo": 35.71,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "animal",
+     5
+    ],
+    [
+     "honey badger",
+     5
+    ],
+    [
+     "carnivorous mammal",
+     2
+    ],
+    [
+     "mammal",
+     1
+    ],
+    [
+     "",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "animal",
+     5
+    ],
+    [
+     "honey badger",
+     5
+    ],
+    [
+     "carnivorous mammal",
+     2
+    ],
+    [
+     "mammal",
+     1
+    ],
+    [
+     "",
+     1
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 8,
+    "species->species": 5,
+    "blank_unknown->blank_unknown": 1
+   }
+  },
+  "honey_badger|night": {
+   "n": 18,
+   "n_detected": 18,
+   "species_correct_none": 27.78,
+   "species_correct_geo": 27.78,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 11.11,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 11.11,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "animal",
+     5
+    ],
+    [
+     "honey badger",
+     5
+    ],
+    [
+     "no cv result",
+     2
+    ],
+    [
+     "striped skunk",
+     2
+    ],
+    [
+     "carnivorous mammal",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "animal",
+     5
+    ],
+    [
+     "honey badger",
+     5
+    ],
+    [
+     "carnivorous mammal",
+     4
+    ],
+    [
+     "no cv result",
+     2
+    ],
+    [
+     "mammal",
+     1
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 7,
+    "species->species": 5,
+    "blank_unknown->blank_unknown": 3,
+    "wrong_species->higher_rollup": 2,
+    "wrong_higher->higher_rollup": 1
+   }
+  },
+  "impala|day": {
+   "n": 21,
+   "n_detected": 21,
+   "species_correct_none": 61.9,
+   "species_correct_geo": 61.9,
+   "lineage_none": 9.52,
+   "lineage_geo": 9.52,
+   "wrong_species_none": 14.29,
+   "wrong_species_geo": 4.76,
+   "geofence_acted": 9.52,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "impala",
+     13
+    ],
+    [
+     "white-tailed deer",
+     2
+    ],
+    [
+     "bovidae family",
+     2
+    ],
+    [
+     "mammal",
+     1
+    ],
+    [
+     "puku",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "impala",
+     13
+    ],
+    [
+     "cervidae family",
+     2
+    ],
+    [
+     "bovidae family",
+     2
+    ],
+    [
+     "mammal",
+     1
+    ],
+    [
+     "puku",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 13,
+    "higher_rollup->higher_rollup": 3,
+    "wrong_species->wrong_higher": 2,
+    "lineage_rollup->lineage_rollup": 2,
+    "wrong_species->wrong_species": 1
+   }
+  },
+  "impala|night": {
+   "n": 1,
+   "n_detected": 1,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 100.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 100.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "white-tailed deer",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cervidae family",
+     1
+    ]
+   ],
+   "transitions": {
+    "wrong_species->wrong_higher": 1
+   }
+  },
+  "klipspringer|day": {
+   "n": 28,
+   "n_detected": 28,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 17.86,
+   "lineage_geo": 50.0,
+   "wrong_species_none": 53.57,
+   "wrong_species_geo": 10.71,
+   "geofence_acted": 42.86,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "guenther's dik-dik",
+     9
+    ],
+    [
+     "animal",
+     7
+    ],
+    [
+     "bovidae family",
+     5
+    ],
+    [
+     "common duiker",
+     3
+    ],
+    [
+     "mule deer",
+     2
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "bovidae family",
+     14
+    ],
+    [
+     "animal",
+     7
+    ],
+    [
+     "common duiker",
+     3
+    ],
+    [
+     "cervidae family",
+     3
+    ],
+    [
+     "artiodactyla order",
+     1
+    ]
+   ],
+   "transitions": {
+    "wrong_species->lineage_rollup": 9,
+    "higher_rollup->higher_rollup": 8,
+    "lineage_rollup->lineage_rollup": 5,
+    "wrong_species->wrong_species": 3,
+    "wrong_species->wrong_higher": 3
+   }
+  },
+  "klipspringer|night": {
+   "n": 21,
+   "n_detected": 21,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 4.76,
+   "lineage_geo": 9.52,
+   "wrong_species_none": 19.05,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 19.05,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "cervidae family",
+     5
+    ],
+    [
+     "mammal",
+     5
+    ],
+    [
+     "artiodactyla order",
+     3
+    ],
+    [
+     "animal",
+     3
+    ],
+    [
+     "european roe deer",
+     2
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cervidae family",
+     8
+    ],
+    [
+     "mammal",
+     5
+    ],
+    [
+     "artiodactyla order",
+     3
+    ],
+    [
+     "animal",
+     3
+    ],
+    [
+     "bovidae family",
+     2
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 11,
+    "wrong_higher->wrong_higher": 5,
+    "wrong_species->wrong_higher": 3,
+    "wrong_species->lineage_rollup": 1,
+    "lineage_rollup->lineage_rollup": 1
+   }
+  },
+  "leopard|day": {
+   "n": 11,
+   "n_detected": 11,
+   "species_correct_none": 45.45,
+   "species_correct_geo": 45.45,
+   "lineage_none": 18.18,
+   "lineage_geo": 18.18,
+   "wrong_species_none": 18.18,
+   "wrong_species_geo": 9.09,
+   "geofence_acted": 9.09,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "leopard",
+     5
+    ],
+    [
+     "panthera species",
+     2
+    ],
+    [
+     "bushpig",
+     1
+    ],
+    [
+     "suidae family",
+     1
+    ],
+    [
+     "no cv result",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "leopard",
+     5
+    ],
+    [
+     "panthera species",
+     2
+    ],
+    [
+     "suidae family",
+     2
+    ],
+    [
+     "bushpig",
+     1
+    ],
+    [
+     "no cv result",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 5,
+    "lineage_rollup->lineage_rollup": 2,
+    "wrong_species->wrong_species": 1,
+    "wrong_higher->wrong_higher": 1,
+    "blank_unknown->blank_unknown": 1,
+    "wrong_species->wrong_higher": 1
+   }
+  },
+  "leopard|night": {
+   "n": 29,
+   "n_detected": 29,
+   "species_correct_none": 17.24,
+   "species_correct_geo": 17.24,
+   "lineage_none": 31.03,
+   "lineage_geo": 41.38,
+   "wrong_species_none": 44.83,
+   "wrong_species_geo": 27.59,
+   "geofence_acted": 17.24,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "bushpig",
+     8
+    ],
+    [
+     "leopard",
+     5
+    ],
+    [
+     "panthera species",
+     5
+    ],
+    [
+     "cat family",
+     4
+    ],
+    [
+     "jaguar",
+     3
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "bushpig",
+     8
+    ],
+    [
+     "cat family",
+     7
+    ],
+    [
+     "leopard",
+     5
+    ],
+    [
+     "panthera species",
+     5
+    ],
+    [
+     "suidae family",
+     3
+    ]
+   ],
+   "transitions": {
+    "lineage_rollup->lineage_rollup": 9,
+    "wrong_species->wrong_species": 8,
+    "species->species": 5,
+    "wrong_species->lineage_rollup": 3,
+    "wrong_species->wrong_higher": 2,
+    "higher_rollup->higher_rollup": 1,
+    "wrong_higher->wrong_higher": 1
+   }
+  },
+  "mongoose|day": {
+   "n": 10,
+   "n_detected": 10,
+   "species_correct_none": 30.0,
+   "species_correct_geo": 30.0,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 10.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "animal",
+     3
+    ],
+    [
+     "herpestidae family",
+     2
+    ],
+    [
+     "weasel family",
+     1
+    ],
+    [
+     "sciuridae family",
+     1
+    ],
+    [
+     "javan mongoose",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "herpestidae family",
+     3
+    ],
+    [
+     "animal",
+     3
+    ],
+    [
+     "weasel family",
+     1
+    ],
+    [
+     "sciuridae family",
+     1
+    ],
+    [
+     "",
+     1
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 4,
+    "species->species": 3,
+    "wrong_higher->wrong_higher": 2,
+    "blank_unknown->blank_unknown": 1
+   }
+  },
+  "mongoose|night": {
+   "n": 60,
+   "n_detected": 60,
+   "species_correct_none": 1.67,
+   "species_correct_geo": 1.67,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 11.67,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 13.33,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "animal",
+     20
+    ],
+    [
+     "carnivorous mammal",
+     14
+    ],
+    [
+     "weasel family",
+     8
+    ],
+    [
+     "mammal",
+     6
+    ],
+    [
+     "fisher",
+     4
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "animal",
+     20
+    ],
+    [
+     "carnivorous mammal",
+     14
+    ],
+    [
+     "weasel family",
+     13
+    ],
+    [
+     "mammal",
+     6
+    ],
+    [
+     "canine family",
+     2
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 40,
+    "wrong_higher->wrong_higher": 10,
+    "wrong_species->wrong_higher": 7,
+    "blank_unknown->blank_unknown": 2,
+    "species->species": 1
+   }
+  },
+  "palm_civet|night": {
+   "n": 7,
+   "n_detected": 7,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "animal",
+     4
+    ],
+    [
+     "carnivorous mammal",
+     2
+    ],
+    [
+     "civet genet family",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "animal",
+     4
+    ],
+    [
+     "carnivorous mammal",
+     2
+    ],
+    [
+     "civet genet family",
+     1
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 6,
+    "wrong_higher->wrong_higher": 1
+   }
+  },
+  "plains_zebra|day": {
+   "n": 68,
+   "n_detected": 68,
+   "species_correct_none": 82.35,
+   "species_correct_geo": 82.35,
+   "lineage_none": 11.76,
+   "lineage_geo": 13.24,
+   "wrong_species_none": 1.47,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 1.47,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "plains zebra",
+     56
+    ],
+    [
+     "equus species",
+     8
+    ],
+    [
+     "animal",
+     1
+    ],
+    [
+     "mountain zebra",
+     1
+    ],
+    [
+     "no cv result",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "plains zebra",
+     56
+    ],
+    [
+     "equus species",
+     8
+    ],
+    [
+     "animal",
+     1
+    ],
+    [
+     "equidae family",
+     1
+    ],
+    [
+     "no cv result",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 56,
+    "lineage_rollup->lineage_rollup": 8,
+    "higher_rollup->higher_rollup": 1,
+    "wrong_species->lineage_rollup": 1,
+    "blank_unknown->blank_unknown": 1,
+    "wrong_higher->wrong_higher": 1
+   }
+  },
+  "plains_zebra|night": {
+   "n": 38,
+   "n_detected": 38,
+   "species_correct_none": 63.16,
+   "species_correct_geo": 63.16,
+   "lineage_none": 21.05,
+   "lineage_geo": 21.05,
+   "wrong_species_none": 2.63,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 2.63,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "plains zebra",
+     24
+    ],
+    [
+     "equus species",
+     8
+    ],
+    [
+     "animal",
+     3
+    ],
+    [
+     "cervidae family",
+     1
+    ],
+    [
+     "white-tailed deer",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "plains zebra",
+     24
+    ],
+    [
+     "equus species",
+     8
+    ],
+    [
+     "animal",
+     3
+    ],
+    [
+     "cervidae family",
+     2
+    ],
+    [
+     "mammal",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 24,
+    "lineage_rollup->lineage_rollup": 8,
+    "higher_rollup->higher_rollup": 4,
+    "wrong_higher->wrong_higher": 1,
+    "wrong_species->wrong_higher": 1
+   }
+  },
+  "roan|day": {
+   "n": 17,
+   "n_detected": 17,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 23.53,
+   "lineage_geo": 29.41,
+   "wrong_species_none": 58.82,
+   "wrong_species_geo": 47.06,
+   "geofence_acted": 11.76,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "sable antelope",
+     7
+    ],
+    [
+     "bovidae family",
+     4
+    ],
+    [
+     "domestic cattle",
+     1
+    ],
+    [
+     "cervidae family",
+     1
+    ],
+    [
+     "white-tailed deer",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "sable antelope",
+     7
+    ],
+    [
+     "bovidae family",
+     5
+    ],
+    [
+     "cervidae family",
+     2
+    ],
+    [
+     "domestic cattle",
+     1
+    ],
+    [
+     "capra species",
+     1
+    ]
+   ],
+   "transitions": {
+    "wrong_species->wrong_species": 8,
+    "lineage_rollup->lineage_rollup": 4,
+    "wrong_higher->wrong_higher": 2,
+    "wrong_species->wrong_higher": 1,
+    "wrong_species->lineage_rollup": 1,
+    "higher_rollup->higher_rollup": 1
+   }
+  },
+  "roan|night": {
+   "n": 8,
+   "n_detected": 8,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 12.5,
+   "lineage_geo": 12.5,
+   "wrong_species_none": 37.5,
+   "wrong_species_geo": 37.5,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "sable antelope",
+     3
+    ],
+    [
+     "cervidae family",
+     2
+    ],
+    [
+     "bovidae family",
+     1
+    ],
+    [
+     "artiodactyla order",
+     1
+    ],
+    [
+     "mammal",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "sable antelope",
+     3
+    ],
+    [
+     "cervidae family",
+     2
+    ],
+    [
+     "bovidae family",
+     1
+    ],
+    [
+     "artiodactyla order",
+     1
+    ],
+    [
+     "mammal",
+     1
+    ]
+   ],
+   "transitions": {
+    "wrong_species->wrong_species": 3,
+    "wrong_higher->wrong_higher": 2,
+    "higher_rollup->higher_rollup": 2,
+    "lineage_rollup->lineage_rollup": 1
+   }
+  },
+  "sable|day": {
+   "n": 129,
+   "n_detected": 128,
+   "species_correct_none": 32.03,
+   "species_correct_geo": 32.03,
+   "lineage_none": 33.59,
+   "lineage_geo": 35.16,
+   "wrong_species_none": 14.06,
+   "wrong_species_geo": 9.38,
+   "geofence_acted": 4.69,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "bovidae family",
+     43
+    ],
+    [
+     "sable antelope",
+     41
+    ],
+    [
+     "animal",
+     10
+    ],
+    [
+     "artiodactyla order",
+     9
+    ],
+    [
+     "mammal",
+     6
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "bovidae family",
+     45
+    ],
+    [
+     "sable antelope",
+     41
+    ],
+    [
+     "animal",
+     10
+    ],
+    [
+     "artiodactyla order",
+     9
+    ],
+    [
+     "mammal",
+     6
+    ]
+   ],
+   "transitions": {
+    "lineage_rollup->lineage_rollup": 43,
+    "species->species": 41,
+    "higher_rollup->higher_rollup": 25,
+    "wrong_species->wrong_species": 12,
+    "wrong_species->wrong_higher": 4,
+    "wrong_species->lineage_rollup": 2,
+    "wrong_higher->wrong_higher": 1
+   }
+  },
+  "sable|night": {
+   "n": 135,
+   "n_detected": 135,
+   "species_correct_none": 27.41,
+   "species_correct_geo": 27.41,
+   "lineage_none": 19.26,
+   "lineage_geo": 26.67,
+   "wrong_species_none": 19.26,
+   "wrong_species_geo": 0.74,
+   "geofence_acted": 18.52,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "sable antelope",
+     37
+    ],
+    [
+     "bovidae family",
+     26
+    ],
+    [
+     "artiodactyla order",
+     21
+    ],
+    [
+     "mammal",
+     16
+    ],
+    [
+     "northern chamois",
+     7
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "sable antelope",
+     37
+    ],
+    [
+     "bovidae family",
+     36
+    ],
+    [
+     "artiodactyla order",
+     21
+    ],
+    [
+     "cervidae family",
+     17
+    ],
+    [
+     "mammal",
+     16
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 39,
+    "species->species": 37,
+    "lineage_rollup->lineage_rollup": 26,
+    "wrong_species->wrong_higher": 15,
+    "wrong_species->lineage_rollup": 10,
+    "wrong_higher->wrong_higher": 7,
+    "wrong_species->wrong_species": 1
+   }
+  },
+  "scrub_hare|night": {
+   "n": 33,
+   "n_detected": 33,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 51.52,
+   "lineage_geo": 69.7,
+   "wrong_species_none": 21.21,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 21.21,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "lepus species",
+     9
+    ],
+    [
+     "rabbit and hare family",
+     8
+    ],
+    [
+     "animal",
+     4
+    ],
+    [
+     "mammal",
+     4
+    ],
+    [
+     "cape hare",
+     3
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "rabbit and hare family",
+     14
+    ],
+    [
+     "lepus species",
+     9
+    ],
+    [
+     "animal",
+     4
+    ],
+    [
+     "mammal",
+     4
+    ],
+    [
+     "cervidae family",
+     2
+    ]
+   ],
+   "transitions": {
+    "lineage_rollup->lineage_rollup": 17,
+    "higher_rollup->higher_rollup": 8,
+    "wrong_species->lineage_rollup": 5,
+    "wrong_species->wrong_higher": 2,
+    "wrong_higher->lineage_rollup": 1
+   }
+  },
+  "serval|day": {
+   "n": 14,
+   "n_detected": 14,
+   "species_correct_none": 71.43,
+   "species_correct_geo": 71.43,
+   "lineage_none": 28.57,
+   "lineage_geo": 28.57,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "serval",
+     10
+    ],
+    [
+     "cat family",
+     4
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "serval",
+     10
+    ],
+    [
+     "cat family",
+     4
+    ]
+   ],
+   "transitions": {
+    "species->species": 10,
+    "lineage_rollup->lineage_rollup": 4
+   }
+  },
+  "serval|night": {
+   "n": 26,
+   "n_detected": 26,
+   "species_correct_none": 23.08,
+   "species_correct_geo": 23.08,
+   "lineage_none": 42.31,
+   "lineage_geo": 65.38,
+   "wrong_species_none": 15.38,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 15.38,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "cat family",
+     11
+    ],
+    [
+     "serval",
+     6
+    ],
+    [
+     "leopardus species",
+     3
+    ],
+    [
+     "leopard cat",
+     2
+    ],
+    [
+     "carnivorous mammal",
+     2
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cat family",
+     17
+    ],
+    [
+     "serval",
+     6
+    ],
+    [
+     "carnivorous mammal",
+     2
+    ],
+    [
+     "cervidae family",
+     1
+    ]
+   ],
+   "transitions": {
+    "lineage_rollup->lineage_rollup": 11,
+    "species->species": 6,
+    "wrong_species->lineage_rollup": 3,
+    "wrong_higher->lineage_rollup": 3,
+    "higher_rollup->higher_rollup": 2,
+    "wrong_species->wrong_higher": 1
+   }
+  },
+  "sharpes_grysbok|day": {
+   "n": 3,
+   "n_detected": 3,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "artiodactyla order",
+     2
+    ],
+    [
+     "cervidae family",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "artiodactyla order",
+     2
+    ],
+    [
+     "cervidae family",
+     1
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 2,
+    "wrong_higher->wrong_higher": 1
+   }
+  },
+  "sharpes_grysbok|night": {
+   "n": 4,
+   "n_detected": 4,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 25.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 25.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "animal",
+     2
+    ],
+    [
+     "artiodactyla order",
+     1
+    ],
+    [
+     "mule deer",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "animal",
+     2
+    ],
+    [
+     "artiodactyla order",
+     1
+    ],
+    [
+     "cervidae family",
+     1
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 3,
+    "wrong_species->wrong_higher": 1
+   }
+  },
+  "southern_ground_hornbill|day": {
+   "n": 129,
+   "n_detected": 129,
+   "species_correct_none": 17.05,
+   "species_correct_geo": 17.05,
+   "lineage_none": 0.78,
+   "lineage_geo": 0.78,
+   "wrong_species_none": 0.78,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.78,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "bird",
+     72
+    ],
+    [
+     "animal",
+     31
+    ],
+    [
+     "southern ground-hornbill",
+     22
+    ],
+    [
+     "bucerotidae family",
+     1
+    ],
+    [
+     "mitu species",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "bird",
+     72
+    ],
+    [
+     "animal",
+     31
+    ],
+    [
+     "southern ground-hornbill",
+     22
+    ],
+    [
+     "cracidae family",
+     2
+    ],
+    [
+     "bucerotidae family",
+     1
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 103,
+    "species->species": 22,
+    "lineage_rollup->lineage_rollup": 1,
+    "wrong_higher->wrong_higher": 1,
+    "blank_unknown->blank_unknown": 1,
+    "wrong_species->wrong_higher": 1
+   }
+  },
+  "southern_reedbuck|day": {
+   "n": 117,
+   "n_detected": 117,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 12.82,
+   "lineage_geo": 12.82,
+   "wrong_species_none": 54.7,
+   "wrong_species_geo": 17.09,
+   "geofence_acted": 37.61,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "white-tailed deer",
+     31
+    ],
+    [
+     "artiodactyla order",
+     23
+    ],
+    [
+     "bovidae family",
+     15
+    ],
+    [
+     "puku",
+     12
+    ],
+    [
+     "cervidae family",
+     11
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cervidae family",
+     54
+    ],
+    [
+     "artiodactyla order",
+     23
+    ],
+    [
+     "bovidae family",
+     15
+    ],
+    [
+     "puku",
+     12
+    ],
+    [
+     "common duiker",
+     8
+    ]
+   ],
+   "transitions": {
+    "wrong_species->wrong_higher": 44,
+    "higher_rollup->higher_rollup": 27,
+    "wrong_species->wrong_species": 20,
+    "lineage_rollup->lineage_rollup": 15,
+    "wrong_higher->wrong_higher": 11
+   }
+  },
+  "southern_reedbuck|night": {
+   "n": 133,
+   "n_detected": 133,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 3.76,
+   "lineage_geo": 10.53,
+   "wrong_species_none": 50.38,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 51.13,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "white-tailed deer",
+     30
+    ],
+    [
+     "cervidae family",
+     29
+    ],
+    [
+     "artiodactyla order",
+     19
+    ],
+    [
+     "common fallow deer",
+     15
+    ],
+    [
+     "bushbuck",
+     9
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cervidae family",
+     95
+    ],
+    [
+     "artiodactyla order",
+     19
+    ],
+    [
+     "bovidae family",
+     14
+    ],
+    [
+     "animal",
+     3
+    ],
+    [
+     "mammal",
+     2
+    ]
+   ],
+   "transitions": {
+    "wrong_species->wrong_higher": 58,
+    "wrong_higher->wrong_higher": 37,
+    "higher_rollup->higher_rollup": 24,
+    "wrong_species->lineage_rollup": 9,
+    "lineage_rollup->lineage_rollup": 5
+   }
+  },
+  "spotted_hyena|day": {
+   "n": 2,
+   "n_detected": 2,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 50.0,
+   "lineage_geo": 50.0,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "hyaenidae family",
+     1
+    ],
+    [
+     "carnivorous mammal",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "hyaenidae family",
+     1
+    ],
+    [
+     "carnivorous mammal",
+     1
+    ]
+   ],
+   "transitions": {
+    "lineage_rollup->lineage_rollup": 1,
+    "higher_rollup->higher_rollup": 1
+   }
+  },
+  "spotted_hyena|night": {
+   "n": 22,
+   "n_detected": 22,
+   "species_correct_none": 45.45,
+   "species_correct_geo": 45.45,
+   "lineage_none": 4.55,
+   "lineage_geo": 4.55,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "spotted hyaena",
+     10
+    ],
+    [
+     "animal",
+     5
+    ],
+    [
+     "carnivorous mammal",
+     2
+    ],
+    [
+     "blank",
+     1
+    ],
+    [
+     "",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "spotted hyaena",
+     10
+    ],
+    [
+     "animal",
+     5
+    ],
+    [
+     "carnivorous mammal",
+     2
+    ],
+    [
+     "blank",
+     1
+    ],
+    [
+     "",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 10,
+    "higher_rollup->higher_rollup": 7,
+    "blank_unknown->blank_unknown": 2,
+    "wrong_higher->wrong_higher": 2,
+    "lineage_rollup->lineage_rollup": 1
+   }
+  },
+  "squirrel|day": {
+   "n": 124,
+   "n_detected": 124,
+   "species_correct_none": 52.42,
+   "species_correct_geo": 52.42,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 3.23,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 20.97,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "sciuridae family",
+     41
+    ],
+    [
+     "animal",
+     31
+    ],
+    [
+     "mammal",
+     21
+    ],
+    [
+     "pallas's squirrel",
+     12
+    ],
+    [
+     "red-cheeked squirrel",
+     5
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "sciuridae family",
+     65
+    ],
+    [
+     "animal",
+     31
+    ],
+    [
+     "mammal",
+     21
+    ],
+    [
+     "procyonidae family",
+     2
+    ],
+    [
+     "carnivorous mammal",
+     2
+    ]
+   ],
+   "transitions": {
+    "species->species": 65,
+    "higher_rollup->higher_rollup": 53,
+    "wrong_species->wrong_higher": 4,
+    "wrong_higher->wrong_higher": 2
+   }
+  },
+  "vervet_monkey|day": {
+   "n": 125,
+   "n_detected": 125,
+   "species_correct_none": 52.8,
+   "species_correct_geo": 52.8,
+   "lineage_none": 24.8,
+   "lineage_geo": 37.6,
+   "wrong_species_none": 11.2,
+   "wrong_species_geo": 3.2,
+   "geofence_acted": 8.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "vervet monkey",
+     66
+    ],
+    [
+     "cercopithecidae family",
+     31
+    ],
+    [
+     "common long-tailed macaque",
+     9
+    ],
+    [
+     "macaque species",
+     7
+    ],
+    [
+     "blue monkey",
+     4
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "vervet monkey",
+     66
+    ],
+    [
+     "cercopithecidae family",
+     47
+    ],
+    [
+     "blue monkey",
+     4
+    ],
+    [
+     "animal",
+     4
+    ],
+    [
+     "mammal",
+     2
+    ]
+   ],
+   "transitions": {
+    "species->species": 66,
+    "lineage_rollup->lineage_rollup": 31,
+    "wrong_species->lineage_rollup": 9,
+    "wrong_higher->lineage_rollup": 7,
+    "higher_rollup->higher_rollup": 6,
+    "wrong_species->wrong_species": 4,
+    "wrong_species->wrong_higher": 1,
+    "blank_unknown->blank_unknown": 1
+   }
+  },
+  "vervet_monkey|night": {
+   "n": 1,
+   "n_detected": 1,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 0.0,
+   "lineage_geo": 0.0,
+   "wrong_species_none": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 0.0,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "animal",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "animal",
+     1
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 1
+   }
+  },
+  "yellow_baboon|day": {
+   "n": 130,
+   "n_detected": 130,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 17.69,
+   "lineage_geo": 94.62,
+   "wrong_species_none": 72.31,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 74.62,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "kinda baboon",
+     86
+    ],
+    [
+     "baboon species",
+     19
+    ],
+    [
+     "macaque species",
+     6
+    ],
+    [
+     "olive baboon",
+     5
+    ],
+    [
+     "cercopithecidae family",
+     4
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cercopithecidae family",
+     104
+    ],
+    [
+     "baboon species",
+     19
+    ],
+    [
+     "canis species",
+     3
+    ],
+    [
+     "mammal",
+     2
+    ],
+    [
+     "animal",
+     2
+    ]
+   ],
+   "transitions": {
+    "wrong_species->lineage_rollup": 94,
+    "lineage_rollup->lineage_rollup": 23,
+    "wrong_higher->lineage_rollup": 6,
+    "higher_rollup->higher_rollup": 4,
+    "wrong_higher->wrong_higher": 3
+   }
+  },
+  "yellow_baboon|night": {
+   "n": 11,
+   "n_detected": 11,
+   "species_correct_none": 0.0,
+   "species_correct_geo": 0.0,
+   "lineage_none": 54.55,
+   "lineage_geo": 72.73,
+   "wrong_species_none": 9.09,
+   "wrong_species_geo": 0.0,
+   "geofence_acted": 9.09,
+   "lost_species_name": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "none_outputs": [
+    [
+     "cercopithecidae family",
+     5
+    ],
+    [
+     "kinda baboon",
+     1
+    ],
+    [
+     "mammal",
+     1
+    ],
+    [
+     "baboon species",
+     1
+    ],
+    [
+     "animal",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "cercopithecidae family",
+     7
+    ],
+    [
+     "mammal",
+     1
+    ],
+    [
+     "baboon species",
+     1
+    ],
+    [
+     "animal",
+     1
+    ],
+    [
+     "cervidae family",
+     1
+    ]
+   ],
+   "transitions": {
+    "lineage_rollup->lineage_rollup": 6,
+    "higher_rollup->higher_rollup": 2,
+    "wrong_species->lineage_rollup": 1,
+    "wrong_higher->lineage_rollup": 1,
+    "wrong_higher->wrong_higher": 1
+   }
+  }
+ }
+}

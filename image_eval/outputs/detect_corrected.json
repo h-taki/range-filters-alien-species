@@ -1,0 +1,98 @@
+{
+ "mica": {
+  "candidates": {
+   "all": {
+    "n": 44987,
+    "counts": {
+     "no_box": 15456,
+     "kept": 29531
+    },
+    "share_no_box": 34.356591904327914,
+    "share_not_kept": 34.356591904327914
+   },
+   "known": {
+    "n": 44668,
+    "counts": {
+     "no_box": 15366,
+     "kept": 29302
+    },
+    "share_no_box": 34.40046565774156,
+    "share_not_kept": 34.40046565774156
+   },
+   "newcomer": {
+    "n": 319,
+    "counts": {
+     "no_box": 90,
+     "kept": 229
+    },
+    "share_no_box": 28.213166144200628,
+    "share_not_kept": 28.213166144200628
+   }
+  },
+  "not_in_crop_list": {
+   "known": 26535,
+   "newcomer": 346
+  }
+ },
+ "lux": {
+  "candidates": {
+   "all": {
+    "n": 26938,
+    "counts": {
+     "kept": 26290,
+     "no_box": 648
+    },
+    "share_no_box": 2.4055237953819884,
+    "share_not_kept": 2.4055237953819884
+   },
+   "known": {
+    "n": 24702,
+    "counts": {
+     "kept": 24111,
+     "no_box": 591
+    },
+    "share_no_box": 2.3925188243866895,
+    "share_not_kept": 2.3925188243866895
+   },
+   "newcomer": {
+    "n": 2236,
+    "counts": {
+     "kept": 2179,
+     "no_box": 57
+    },
+    "share_no_box": 2.5491949910554563,
+    "share_not_kept": 2.5491949910554563
+   }
+  },
+  "not_in_crop_list": {}
+ },
+ "nkhotakota_fetched": {
+  "all": {
+   "n": 4288,
+   "counts": {
+    "kept": 4284,
+    "sn_no_animal_or_no_crop": 4
+   },
+   "share_no_box": 0.0,
+   "share_not_kept": 0.09328358208955224
+  },
+  "known": {
+   "n": 3995,
+   "counts": {
+    "kept": 3991,
+    "sn_no_animal_or_no_crop": 4
+   },
+   "share_no_box": 0.0,
+   "share_not_kept": 0.10012515644555695
+  },
+  "newcomer": {
+   "n": 293,
+   "counts": {
+    "kept": 293
+   },
+   "share_no_box": 0.0,
+   "share_not_kept": 0.0
+  }
+ },
+ "nkhotakota_ok_in_T": 4414
+}

@@ -1,0 +1,39 @@
+== nk | evaluated 4284 known 3991 unregistered 293 sites 68
+  known correct: register 77.52 geofence 27.26 | diff +50.26 [46.63, 53.84]
+  alert recall: 2%: 17.41 5%: 29.01 10%: 45.05 20%: 66.89 30%: 79.18 | 10% CI [38.43, 52.34] reviewed 428
+  review 10%: sites 47 (with new classes 47) reviewed 408 | classifier alone 48.9 stratified 40.1 random 31.7 | strat-alone -8.8 [-13.8, -3.8] | strat-random +8.4 [6.0, 11.0] | false classes alone 1.53
+  review 20%: sites 47 (with new classes 47) reviewed 816 | classifier alone 48.9 stratified 62.5 random 49.5 | strat-alone +13.6 [8.8, 18.6] | strat-random +13.0 [9.8, 16.2] | false classes alone 1.53
+  [sensitivity: expansion claims also compete by rank] register 77.52 alert10 45.05
+== wel | evaluated 13194 known 12907 unregistered 287 sites 204
+  known correct: register 90.98 geofence 74.34 | diff +16.64 [12.18, 22.83]
+  alert recall: 2%: 30.31 5%: 44.95 10%: 68.99 20%: 95.47 30%: 99.30 | 10% CI [63.70, 73.82] reviewed 1319
+  review 10%: sites 138 (with new classes 125) reviewed 1272 | classifier alone 45.6 stratified 81.7 random 43.1 | strat-alone +36.1 [29.5, 42.7] | strat-random +38.6 [34.1, 43.1] | false classes alone 0.01
+  review 20%: sites 138 (with new classes 125) reviewed 2534 | classifier alone 45.6 stratified 93.8 random 59.6 | strat-alone +48.2 [41.9, 54.6] | strat-random +34.2 [29.8, 38.3] | false classes alone 0.01
+  [sensitivity: expansion claims also compete by rank] register 90.98 alert10 68.99
+== mica | evaluated 29531 known 29302 unregistered 229 sites 54
+  known correct: register 81.07 geofence 2.70 | diff +78.37 [73.30, 82.97]
+  alert recall: 2%: 21.83 5%: 37.12 10%: 49.34 20%: 59.39 30%: 70.31 | 10% CI [41.63, 57.08] reviewed 2953
+  species-rank unregistered 202 at 45 sites, recall 10% 54.95 [46.47, 63.21]
+  review 10%: sites 51 (with new classes 48) reviewed 2951 | classifier alone 20.4 stratified 57.2 random 43.6 | strat-alone +36.8 [31.1, 42.8] | strat-random +13.6 [10.4, 17.0] | false classes alone 2.43
+  review 20%: sites 51 (with new classes 48) reviewed 5899 | classifier alone 20.4 stratified 70.1 random 57.6 | strat-alone +49.7 [43.8, 55.8] | strat-random +12.4 [9.5, 15.5] | false classes alone 2.43
+  [sensitivity: expansion claims also compete by rank] register 68.05 alert10 34.93
+  --- why the alert recall changes (human-only units; old exclusive mask vs C3) ---
+  old mask recall10 42.79 | C3 recall10 49.34 | k 2953
+  known sequences whose own class has zero mass: old 3823 (13.0% of known), C3 215
+  alerts at 10%: old mask -> unregistered 98 known 2855 (of these known with zero own mass 1089); C3 -> unregistered 113 known 2840 (zero own mass 13)
+  median register mass, known: old 0.173 C3 0.202; unregistered: old 0.025 C3 0.033
+  classes of the old alerts on known sequences with zero own mass: [('Anas platyrhynchos', 1075), ('Anas strepera', 6), ('Acrocephalus scirpaceus', 2), ('Myodes glareolus', 2), ('Anas crecca', 2)]
+  unregistered newly alerted under C3: 16 ; no longer alerted: 1
+   gained: site 08230763 class Gallinula chloropus register 3 | mass old 0.0205 (rank 3781) C3 0.0205 (rank 2463)
+   gained: site 10abbd34 class Ondatra zibethicus register 6 | mass old 0.0219 (rank 3920) C3 0.0219 (rank 2577)
+   gained: site 48a46744 class Fulica atra register 14 | mass old 0.0216 (rank 3884) C3 0.0216 (rank 2551)
+   freed budget: known site 08230763 class Anas platyrhynchos register has ['Anas'] | mass old 0.0058 (rank 1781) C3 0.1017 (rank 8917)
+   freed budget: known site 08230763 class Anas platyrhynchos register has ['Anas'] | mass old 0.0100 (rank 2393) C3 0.1526 (rank 12182)
+   freed budget: known site 08230763 class Anas platyrhynchos register has ['Anas'] | mass old 0.0025 (rank 1205) C3 0.0496 (rank 4816)
+== lux | evaluated 26290 known 24111 unregistered 2179 sites 290
+  known correct: register 89.01 geofence 44.66 | diff +44.35 [42.27, 46.56]
+  alert recall: 2%: 23.73 5%: 55.39 10%: 77.79 20%: 87.65 30%: 91.28 | 10% CI [76.11, 79.49] reviewed 2629
+  first Procyon lotor records 105 at 105 sites, recall 10% 97.14 [93.33, 100.00]
+  review 10%: sites 272 (with new classes 272) reviewed 2602 | classifier alone 41.4 stratified 46.6 random 30.8 | strat-alone +5.2 [2.8, 7.7] | strat-random +15.8 [14.1, 17.5] | false classes alone 4.30
+  review 20%: sites 272 (with new classes 272) reviewed 5203 | classifier alone 41.4 stratified 67.7 random 47.5 | strat-alone +26.3 [24.0, 28.7] | strat-random +20.2 [18.4, 22.0] | false classes alone 4.30
+  [sensitivity: expansion claims also compete by rank] register 92.11 alert10 77.79

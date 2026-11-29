@@ -1,0 +1,4634 @@
+{
+ "name": "lux",
+ "n_units": 26294,
+ "n_labels": 2498,
+ "info": {
+  "nk_burn_decision_differs": 0
+ },
+ "kinds": {
+  "Accipiter nisus": "species",
+  "Accipitridae": "family",
+  "Anas": "genus",
+  "Anas platyrhynchos": "species",
+  "Anatidae": "family",
+  "Apodemus": "genus",
+  "Ardea cinerea": "species",
+  "Bos taurus": "species",
+  "Branta canadensis": "species",
+  "Bufo bufo": "none",
+  "Buteo buteo": "species",
+  "Canis lupus familiaris": "genus",
+  "Capra hircus": "species",
+  "Capreolus capreolus": "species",
+  "Castor fiber": "species",
+  "Cervidae": "family",
+  "Cervus elaphus": "species",
+  "Chloris chloris": "none",
+  "Ciconia nigra": "species",
+  "Coccothraustes coccothraustes": "none",
+  "Columba palumbus": "species",
+  "Columbidae": "family",
+  "Corvus": "genus",
+  "Corvus corone": "species",
+  "Cyanistes caeruleus": "species",
+  "Dama dama": "species",
+  "Dendrocopos major": "species",
+  "Dryocopus martius": "species",
+  "Emberiza citrinella": "none",
+  "Emberizidae": "none",
+  "Equus caballus": "species",
+  "Erinaceus europaeus": "species",
+  "Erithacus rubecula": "species",
+  "Felis": "genus",
+  "Felis catus": "species",
+  "Felis silvestris": "species",
+  "Fringilla coelebs": "species",
+  "Fringilla montifringilla": "species",
+  "Fulica atra": "species",
+  "Gallinula chloropus": "species",
+  "Garrulus glandarius": "species",
+  "Glis glis": "species",
+  "Leporidae": "family",
+  "Lepus europaeus": "species",
+  "Martes": "genus",
+  "Martes foina": "species",
+  "Martes martes": "species",
+  "Meles meles": "species",
+  "Muridae": "family",
+  "Mustela": "genus",
+  "Mustela erminea": "species",
+  "Mustela nivalis": "species",
+  "Mustela putorius": "species",
+  "Mustelidae": "family",
+  "Oryctolagus cuniculus": "species",
+  "Ovis musimon": "species",
+  "Paridae": "family",
+  "Parus major": "species",
+  "Pica pica": "species",
+  "Picidae": "family",
+  "Picus viridis": "species",
+  "Poecile palustris": "species",
+  "Procyon lotor": "species",
+  "Prunella modularis": "species",
+  "Pyrrhula pyrrhula": "species",
+  "Rattus norvegicus": "species",
+  "Sciurus vulgaris": "species",
+  "Scolopax rusticola": "species",
+  "Sitta europaea": "species",
+  "Soricidae": "family",
+  "Streptopelia turtur": "species",
+  "Strix aluco": "species",
+  "Sturnus vulgaris": "species",
+  "Sus scrofa": "species",
+  "Tachybaptus ruficollis": "species",
+  "Troglodytes troglodytes": "species",
+  "Turdidae": "family",
+  "Turdus": "genus",
+  "Turdus iliacus": "species",
+  "Turdus merula": "species",
+  "Turdus philomelos": "species",
+  "Turdus pilaris": "species",
+  "Turdus viscivorus": "species",
+  "Vulpes vulpes": "species"
+ },
+ "T": {
+  "Accipiter nisus": {
+   "kind": "species",
+   "genera": [
+    "accipiter"
+   ],
+   "species": [
+    "('accipiter', 'nisus')"
+   ],
+   "family": [
+    "accipitridae"
+   ],
+   "order": [
+    "accipitriformes"
+   ],
+   "cls": "aves"
+  },
+  "Accipitridae": {
+   "kind": "family",
+   "family": [
+    "accipitridae"
+   ],
+   "order": [
+    "accipitriformes"
+   ],
+   "cls": "aves",
+   "genera": [],
+   "species": []
+  },
+  "Anas": {
+   "kind": "genus",
+   "genera": [
+    "anas"
+   ],
+   "species": [],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Anas platyrhynchos": {
+   "kind": "species",
+   "genera": [
+    "anas"
+   ],
+   "species": [
+    "('anas', 'platyrhynchos')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Anatidae": {
+   "kind": "family",
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves",
+   "genera": [],
+   "species": []
+  },
+  "Apodemus": {
+   "kind": "genus",
+   "genera": [
+    "apodemus"
+   ],
+   "species": [],
+   "family": [
+    "muridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Ardea cinerea": {
+   "kind": "species",
+   "genera": [
+    "ardea"
+   ],
+   "species": [
+    "('ardea', 'cinerea')"
+   ],
+   "family": [
+    "ardeidae"
+   ],
+   "order": [
+    "pelecaniformes"
+   ],
+   "cls": "aves"
+  },
+  "Bos taurus": {
+   "kind": "species",
+   "genera": [
+    "bos"
+   ],
+   "species": [
+    "('bos', 'taurus')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Branta canadensis": {
+   "kind": "species",
+   "genera": [
+    "branta"
+   ],
+   "species": [
+    "('branta', 'canadensis')"
+   ],
+   "family": [
+    "anatidae"
+   ],
+   "order": [
+    "anseriformes"
+   ],
+   "cls": "aves"
+  },
+  "Bufo bufo": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Bufo bufo"
+  },
+  "Buteo buteo": {
+   "kind": "species",
+   "genera": [
+    "buteo"
+   ],
+   "species": [
+    "('buteo', 'buteo')"
+   ],
+   "family": [
+    "accipitridae"
+   ],
+   "order": [
+    "accipitriformes"
+   ],
+   "cls": "aves"
+  },
+  "Canis lupus familiaris": {
+   "kind": "genus",
+   "genera": [
+    "canis"
+   ],
+   "species": [],
+   "family": [
+    "canidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Capra hircus": {
+   "kind": "species",
+   "genera": [
+    "capra"
+   ],
+   "species": [
+    "('capra', 'hircus')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Capreolus capreolus": {
+   "kind": "species",
+   "genera": [
+    "capreolus"
+   ],
+   "species": [
+    "('capreolus', 'capreolus')"
+   ],
+   "family": [
+    "cervidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Castor fiber": {
+   "kind": "species",
+   "genera": [
+    "castor"
+   ],
+   "species": [
+    "('castor', 'fiber')"
+   ],
+   "family": [
+    "castoridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Cervidae": {
+   "kind": "family",
+   "family": [
+    "cervidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia",
+   "genera": [],
+   "species": []
+  },
+  "Cervus elaphus": {
+   "kind": "species",
+   "genera": [
+    "cervus"
+   ],
+   "species": [
+    "('cervus', 'elaphus')"
+   ],
+   "family": [
+    "cervidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Chloris chloris": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Chloris chloris"
+  },
+  "Ciconia nigra": {
+   "kind": "species",
+   "genera": [
+    "ciconia"
+   ],
+   "species": [
+    "('ciconia', 'nigra')"
+   ],
+   "family": [
+    "ciconiidae"
+   ],
+   "order": [
+    "ciconiiformes"
+   ],
+   "cls": "aves"
+  },
+  "Coccothraustes coccothraustes": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Coccothraustes coccothraustes"
+  },
+  "Columba palumbus": {
+   "kind": "species",
+   "genera": [
+    "columba"
+   ],
+   "species": [
+    "('columba', 'palumbus')"
+   ],
+   "family": [
+    "columbidae"
+   ],
+   "order": [
+    "columbiformes"
+   ],
+   "cls": "aves"
+  },
+  "Columbidae": {
+   "kind": "family",
+   "family": [
+    "columbidae"
+   ],
+   "order": [
+    "columbiformes"
+   ],
+   "cls": "aves",
+   "genera": [],
+   "species": []
+  },
+  "Corvus": {
+   "kind": "genus",
+   "genera": [
+    "corvus"
+   ],
+   "species": [],
+   "family": [
+    "corvidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Corvus corone": {
+   "kind": "species",
+   "genera": [
+    "corvus"
+   ],
+   "species": [
+    "('corvus', 'corone')"
+   ],
+   "family": [
+    "corvidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Cyanistes caeruleus": {
+   "kind": "species",
+   "genera": [
+    "cyanistes"
+   ],
+   "species": [
+    "('cyanistes', 'caeruleus')"
+   ],
+   "family": [
+    "paridae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Dama dama": {
+   "kind": "species",
+   "genera": [
+    "dama"
+   ],
+   "species": [
+    "('dama', 'dama')"
+   ],
+   "family": [
+    "cervidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Dendrocopos major": {
+   "kind": "species",
+   "genera": [
+    "dendrocopos"
+   ],
+   "species": [
+    "('dendrocopos', 'major')"
+   ],
+   "family": [
+    "picidae"
+   ],
+   "order": [
+    "piciformes"
+   ],
+   "cls": "aves"
+  },
+  "Dryocopus martius": {
+   "kind": "species",
+   "genera": [
+    "dryocopus"
+   ],
+   "species": [
+    "('dryocopus', 'martius')"
+   ],
+   "family": [
+    "picidae"
+   ],
+   "order": [
+    "piciformes"
+   ],
+   "cls": "aves"
+  },
+  "Emberiza citrinella": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Emberiza citrinella"
+  },
+  "Emberizidae": {
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": [],
+   "cls": "",
+   "kind": "none",
+   "absent": "Emberizidae"
+  },
+  "Equus caballus": {
+   "kind": "species",
+   "genera": [
+    "equus"
+   ],
+   "species": [
+    "('equus', 'caballus')"
+   ],
+   "family": [
+    "equidae"
+   ],
+   "order": [
+    "perissodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Erinaceus europaeus": {
+   "kind": "species",
+   "genera": [
+    "erinaceus"
+   ],
+   "species": [
+    "('erinaceus', 'europaeus')"
+   ],
+   "family": [
+    "erinaceidae"
+   ],
+   "order": [
+    "eulipotyphla"
+   ],
+   "cls": "mammalia"
+  },
+  "Erithacus rubecula": {
+   "kind": "species",
+   "genera": [
+    "erithacus"
+   ],
+   "species": [
+    "('erithacus', 'rubecula')"
+   ],
+   "family": [
+    "muscicapidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Felis": {
+   "kind": "genus",
+   "genera": [
+    "felis"
+   ],
+   "species": [],
+   "family": [
+    "felidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Felis catus": {
+   "kind": "species",
+   "genera": [
+    "felis"
+   ],
+   "species": [
+    "('felis', 'catus')"
+   ],
+   "family": [
+    "felidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Felis silvestris": {
+   "kind": "species",
+   "genera": [
+    "felis"
+   ],
+   "species": [
+    "('felis', 'silvestris')"
+   ],
+   "family": [
+    "felidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Fringilla coelebs": {
+   "kind": "species",
+   "genera": [
+    "fringilla"
+   ],
+   "species": [
+    "('fringilla', 'coelebs')"
+   ],
+   "family": [
+    "fringillidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Fringilla montifringilla": {
+   "kind": "species",
+   "genera": [
+    "fringilla"
+   ],
+   "species": [
+    "('fringilla', 'montifringilla')"
+   ],
+   "family": [
+    "fringillidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Fulica atra": {
+   "kind": "species",
+   "genera": [
+    "fulica"
+   ],
+   "species": [
+    "('fulica', 'atra')"
+   ],
+   "family": [
+    "rallidae"
+   ],
+   "order": [
+    "gruiformes"
+   ],
+   "cls": "aves"
+  },
+  "Gallinula chloropus": {
+   "kind": "species",
+   "genera": [
+    "gallinula"
+   ],
+   "species": [
+    "('gallinula', 'chloropus')"
+   ],
+   "family": [
+    "rallidae"
+   ],
+   "order": [
+    "gruiformes"
+   ],
+   "cls": "aves"
+  },
+  "Garrulus glandarius": {
+   "kind": "species",
+   "genera": [
+    "garrulus"
+   ],
+   "species": [
+    "('garrulus', 'glandarius')"
+   ],
+   "family": [
+    "corvidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Glis glis": {
+   "kind": "species",
+   "genera": [
+    "glis"
+   ],
+   "species": [
+    "('glis', 'glis')"
+   ],
+   "family": [
+    "gliridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Leporidae": {
+   "kind": "family",
+   "family": [
+    "leporidae"
+   ],
+   "order": [
+    "lagomorpha"
+   ],
+   "cls": "mammalia",
+   "genera": [],
+   "species": []
+  },
+  "Lepus europaeus": {
+   "kind": "species",
+   "genera": [
+    "lepus"
+   ],
+   "species": [
+    "('lepus', 'europaeus')"
+   ],
+   "family": [
+    "leporidae"
+   ],
+   "order": [
+    "lagomorpha"
+   ],
+   "cls": "mammalia"
+  },
+  "Martes": {
+   "kind": "genus",
+   "genera": [
+    "martes"
+   ],
+   "species": [],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Martes foina": {
+   "kind": "species",
+   "genera": [
+    "martes"
+   ],
+   "species": [
+    "('martes', 'foina')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Martes martes": {
+   "kind": "species",
+   "genera": [
+    "martes"
+   ],
+   "species": [
+    "('martes', 'martes')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Meles meles": {
+   "kind": "species",
+   "genera": [
+    "meles"
+   ],
+   "species": [
+    "('meles', 'meles')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Muridae": {
+   "kind": "family",
+   "family": [
+    "muridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia",
+   "genera": [],
+   "species": []
+  },
+  "Mustela": {
+   "kind": "genus",
+   "genera": [
+    "mustela"
+   ],
+   "species": [],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Mustela erminea": {
+   "kind": "species",
+   "genera": [
+    "mustela"
+   ],
+   "species": [
+    "('mustela', 'erminea')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Mustela nivalis": {
+   "kind": "species",
+   "genera": [
+    "mustela"
+   ],
+   "species": [
+    "('mustela', 'nivalis')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Mustela putorius": {
+   "kind": "species",
+   "genera": [
+    "mustela"
+   ],
+   "species": [
+    "('mustela', 'putorius')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Mustelidae": {
+   "kind": "family",
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia",
+   "genera": [],
+   "species": []
+  },
+  "Oryctolagus cuniculus": {
+   "kind": "species",
+   "genera": [
+    "oryctolagus"
+   ],
+   "species": [
+    "('oryctolagus', 'cuniculus')"
+   ],
+   "family": [
+    "leporidae"
+   ],
+   "order": [
+    "lagomorpha"
+   ],
+   "cls": "mammalia"
+  },
+  "Ovis musimon": {
+   "kind": "species",
+   "genera": [
+    "ovis"
+   ],
+   "species": [
+    "('ovis', 'musimon')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Paridae": {
+   "kind": "family",
+   "family": [
+    "paridae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves",
+   "genera": [],
+   "species": []
+  },
+  "Parus major": {
+   "kind": "species",
+   "genera": [
+    "parus"
+   ],
+   "species": [
+    "('parus', 'major')"
+   ],
+   "family": [
+    "paridae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Pica pica": {
+   "kind": "species",
+   "genera": [
+    "pica"
+   ],
+   "species": [
+    "('pica', 'pica')"
+   ],
+   "family": [
+    "corvidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Picidae": {
+   "kind": "family",
+   "family": [
+    "picidae"
+   ],
+   "order": [
+    "piciformes"
+   ],
+   "cls": "aves",
+   "genera": [],
+   "species": []
+  },
+  "Picus viridis": {
+   "kind": "species",
+   "genera": [
+    "picus"
+   ],
+   "species": [
+    "('picus', 'viridis')"
+   ],
+   "family": [
+    "picidae"
+   ],
+   "order": [
+    "piciformes"
+   ],
+   "cls": "aves"
+  },
+  "Poecile palustris": {
+   "kind": "species",
+   "genera": [
+    "poecile"
+   ],
+   "species": [
+    "('poecile', 'palustris')"
+   ],
+   "family": [
+    "paridae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Procyon lotor": {
+   "kind": "species",
+   "genera": [
+    "procyon"
+   ],
+   "species": [
+    "('procyon', 'lotor')"
+   ],
+   "family": [
+    "procyonidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "Prunella modularis": {
+   "kind": "species",
+   "genera": [
+    "prunella"
+   ],
+   "species": [
+    "('prunella', 'modularis')"
+   ],
+   "family": [
+    "prunellidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Pyrrhula pyrrhula": {
+   "kind": "species",
+   "genera": [
+    "pyrrhula"
+   ],
+   "species": [
+    "('pyrrhula', 'pyrrhula')"
+   ],
+   "family": [
+    "fringillidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Rattus norvegicus": {
+   "kind": "species",
+   "genera": [
+    "rattus"
+   ],
+   "species": [
+    "('rattus', 'norvegicus')"
+   ],
+   "family": [
+    "muridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Sciurus vulgaris": {
+   "kind": "species",
+   "genera": [
+    "sciurus"
+   ],
+   "species": [
+    "('sciurus', 'vulgaris')"
+   ],
+   "family": [
+    "sciuridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "Scolopax rusticola": {
+   "kind": "species",
+   "genera": [
+    "scolopax"
+   ],
+   "species": [
+    "('scolopax', 'rusticola')"
+   ],
+   "family": [
+    "scolopacidae"
+   ],
+   "order": [
+    "charadriiformes"
+   ],
+   "cls": "aves"
+  },
+  "Sitta europaea": {
+   "kind": "species",
+   "genera": [
+    "sitta"
+   ],
+   "species": [
+    "('sitta', 'europaea')"
+   ],
+   "family": [
+    "sittidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Soricidae": {
+   "kind": "family",
+   "family": [
+    "soricidae"
+   ],
+   "order": [
+    "eulipotyphla"
+   ],
+   "cls": "mammalia",
+   "genera": [],
+   "species": []
+  },
+  "Streptopelia turtur": {
+   "kind": "species",
+   "genera": [
+    "streptopelia"
+   ],
+   "species": [
+    "('streptopelia', 'turtur')"
+   ],
+   "family": [
+    "columbidae"
+   ],
+   "order": [
+    "columbiformes"
+   ],
+   "cls": "aves"
+  },
+  "Strix aluco": {
+   "kind": "species",
+   "genera": [
+    "strix"
+   ],
+   "species": [
+    "('strix', 'aluco')"
+   ],
+   "family": [
+    "strigidae"
+   ],
+   "order": [
+    "strigiformes"
+   ],
+   "cls": "aves"
+  },
+  "Sturnus vulgaris": {
+   "kind": "species",
+   "genera": [
+    "sturnus"
+   ],
+   "species": [
+    "('sturnus', 'vulgaris')"
+   ],
+   "family": [
+    "sturnidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Sus scrofa": {
+   "kind": "species",
+   "genera": [
+    "sus"
+   ],
+   "species": [
+    "('sus', 'scrofa')"
+   ],
+   "family": [
+    "suidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "Tachybaptus ruficollis": {
+   "kind": "species",
+   "genera": [
+    "tachybaptus"
+   ],
+   "species": [
+    "('tachybaptus', 'ruficollis')"
+   ],
+   "family": [
+    "podicipedidae"
+   ],
+   "order": [
+    "podicipediformes"
+   ],
+   "cls": "aves"
+  },
+  "Troglodytes troglodytes": {
+   "kind": "species",
+   "genera": [
+    "troglodytes"
+   ],
+   "species": [
+    "('troglodytes', 'troglodytes')"
+   ],
+   "family": [
+    "troglodytidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Turdidae": {
+   "kind": "family",
+   "family": [
+    "turdidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves",
+   "genera": [],
+   "species": []
+  },
+  "Turdus": {
+   "kind": "genus",
+   "genera": [
+    "turdus"
+   ],
+   "species": [],
+   "family": [
+    "turdidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Turdus iliacus": {
+   "kind": "species",
+   "genera": [
+    "turdus"
+   ],
+   "species": [
+    "('turdus', 'iliacus')"
+   ],
+   "family": [
+    "turdidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Turdus merula": {
+   "kind": "species",
+   "genera": [
+    "turdus"
+   ],
+   "species": [
+    "('turdus', 'merula')"
+   ],
+   "family": [
+    "turdidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Turdus philomelos": {
+   "kind": "species",
+   "genera": [
+    "turdus"
+   ],
+   "species": [
+    "('turdus', 'philomelos')"
+   ],
+   "family": [
+    "turdidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Turdus pilaris": {
+   "kind": "species",
+   "genera": [
+    "turdus"
+   ],
+   "species": [
+    "('turdus', 'pilaris')"
+   ],
+   "family": [
+    "turdidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Turdus viscivorus": {
+   "kind": "species",
+   "genera": [
+    "turdus"
+   ],
+   "species": [
+    "('turdus', 'viscivorus')"
+   ],
+   "family": [
+    "turdidae"
+   ],
+   "order": [
+    "passeriformes"
+   ],
+   "cls": "aves"
+  },
+  "Vulpes vulpes": {
+   "kind": "species",
+   "genera": [
+    "vulpes"
+   ],
+   "species": [
+    "('vulpes', 'vulpes')"
+   ],
+   "family": [
+    "canidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  }
+ },
+ "first_after": {
+  "e05478ae-a93d-4ea7-869c-313cf55e8a81": [
+   "Capreolus capreolus",
+   "Martes martes",
+   "Meles meles",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdus merula"
+  ],
+  "1f9c38be-5b94-4e56-af91-862629aefbfb": [
+   "Canis lupus familiaris",
+   "Emberizidae",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Garrulus glandarius",
+   "Martes martes",
+   "Procyon lotor",
+   "Prunella modularis",
+   "Soricidae",
+   "Sus scrofa",
+   "Troglodytes troglodytes",
+   "Turdidae"
+  ],
+  "dc363edb-80a0-4c67-b02f-f52cd93946ff": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Felis catus",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "2dcd546e-7c37-4a7a-a305-c9747bbb35c9": [
+   "Buteo buteo",
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Felis",
+   "Martes martes",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "1d169b6a-1cb9-489a-9659-9d6c5f5ddb01": [
+   "Capreolus capreolus",
+   "Cyanistes caeruleus",
+   "Erithacus rubecula",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Turdidae"
+  ],
+  "e3137a61-83e6-4275-b44a-7763335c3930": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Felis",
+   "Felis catus",
+   "Martes",
+   "Picus viridis",
+   "Turdus merula"
+  ],
+  "05bc1602-573a-47f4-88ca-7cf3541b492b": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Erithacus rubecula",
+   "Felis",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Mustela putorius",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "5af2d245-24f9-462b-a8a7-140f188e9b23": [
+   "Capreolus capreolus",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "4b51edc2-1ca6-4041-903c-66ea86913081": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Martes",
+   "Meles meles"
+  ],
+  "3ec4bc18-3661-4b47-b6b3-64386868e131": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Soricidae",
+   "Troglodytes troglodytes",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "44f0b24d-e48e-404e-a07a-c243754b6af3": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa"
+  ],
+  "a4b0d913-c3dd-43db-875f-e219af6997aa": [
+   "Cervus elaphus",
+   "Erithacus rubecula",
+   "Felis catus",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes martes",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "fab3159d-6f74-41e4-a2b4-08c4b6d08cc9": [
+   "Canis lupus familiaris",
+   "Cervus elaphus",
+   "Dama dama",
+   "Dendrocopos major",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes martes",
+   "Parus major",
+   "Sus scrofa",
+   "Turdidae",
+   "Vulpes vulpes"
+  ],
+  "7cd9005c-6bd7-4e6f-a9fd-2185e1331847": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Erithacus rubecula",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Mustela putorius",
+   "Sciurus vulgaris",
+   "Soricidae",
+   "Turdidae"
+  ],
+  "6e594fa0-74e7-4543-b6c1-25402f7d6cb9": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Dama dama",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Martes martes",
+   "Procyon lotor",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "9509e9f3-d482-4921-ad5f-be2429f15c79": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Dendrocopos major",
+   "Erithacus rubecula",
+   "Fringilla coelebs",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Parus major",
+   "Turdidae",
+   "Turdus philomelos",
+   "Turdus viscivorus"
+  ],
+  "67936ced-2e27-450a-b70c-dfc78f13a182": [
+   "Buteo buteo",
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Parus major",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "c27ab2bf-59aa-40df-b3c8-d13e28476159": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Procyon lotor",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "19e60e10-c213-435d-ad9a-e8f757fa4229": [
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Martes",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "497ee081-b344-42e0-b164-c5a523b1236c": [
+   "Canis lupus familiaris",
+   "Dendrocopos major",
+   "Felis",
+   "Martes",
+   "Mustela putorius",
+   "Parus major",
+   "Procyon lotor",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "f36f4b07-9505-4db8-952f-63d7ae46f769": [
+   "Anas platyrhynchos",
+   "Ardea cinerea",
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Garrulus glandarius",
+   "Martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Parus major",
+   "Picus viridis",
+   "Procyon lotor",
+   "Strix aluco",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "f69167c7-5786-4eb0-ab27-4e0217a9ea8f": [
+   "Erithacus rubecula",
+   "Meles meles",
+   "Turdidae"
+  ],
+  "169536f1-8f48-4a62-943b-b3b5fa0e08e1": [
+   "Capreolus capreolus",
+   "Erithacus rubecula",
+   "Felis",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Prunella modularis",
+   "Sitta europaea",
+   "Soricidae",
+   "Sus scrofa",
+   "Vulpes vulpes"
+  ],
+  "023aa24d-5dfb-4886-b6ea-1d4778000652": [
+   "Dendrocopos major",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Parus major",
+   "Sturnus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "11ea2c9f-9008-4449-b2ff-8f26c5e4fc8b": [
+   "Capreolus capreolus",
+   "Dendrocopos major",
+   "Garrulus glandarius",
+   "Meles meles",
+   "Picus viridis",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sitta europaea",
+   "Sturnus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "b2061984-35ec-451c-8270-1b46d2e3aa96": [
+   "Canis lupus familiaris",
+   "Cervus elaphus",
+   "Dryocopus martius",
+   "Martes foina",
+   "Martes martes",
+   "Mustela putorius",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae"
+  ],
+  "f8868ef6-1e64-410f-a8b7-f29732764e31": [
+   "Accipiter nisus",
+   "Anas platyrhynchos",
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Corvus corone",
+   "Cyanistes caeruleus",
+   "Erithacus rubecula",
+   "Felis",
+   "Mustela putorius",
+   "Parus major",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "6fce47af-8be2-4b72-b3f8-b8f86ef4e714": [
+   "Erithacus rubecula",
+   "Meles meles",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "620b3043-acce-42d9-add7-c485d40120e4": [
+   "Buteo buteo",
+   "Dendrocopos major",
+   "Erithacus rubecula",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Sciurus vulgaris",
+   "Sturnus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "13f80dfd-4f6b-4ab0-9c27-47fa5a13594f": [
+   "Buteo buteo",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Felis",
+   "Martes martes",
+   "Strix aluco",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "97389123-db5d-46b1-a078-00d8bca11ccc": [
+   "Columba palumbus",
+   "Martes martes",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "433fc36e-c33b-4734-8eb9-92e474e21106": [
+   "Buteo buteo",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "2c16f953-3da6-444c-9faf-93447e63b00e": [
+   "Columba palumbus",
+   "Felis",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "ae5903dd-8cb4-4041-ab44-7ba65ec343fd": [
+   "Fringilla coelebs",
+   "Martes martes",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "29d115b9-b53d-40ea-b46d-8f21d741b396": [
+   "Dendrocopos major",
+   "Martes",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "3f8ea76e-e90a-4553-822d-a1531fc3eb17": [
+   "Canis lupus familiaris",
+   "Felis silvestris",
+   "Martes",
+   "Martes martes",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "8df988c5-ffc0-41c9-ac1e-d1c24bcd1b50": [
+   "Cervus elaphus",
+   "Martes martes",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "05ce5a42-4175-4547-8d04-42941c3db883": [
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes martes",
+   "Parus major",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "bc805120-c5be-487f-9af7-cf6f8573668b": [
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Mustela putorius",
+   "Parus major",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "1a16f2bc-f691-4a54-89c9-e01c499b0cce": [
+   "Capreolus capreolus",
+   "Equus caballus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Martes",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "e2973018-0680-42df-855a-e2b16448e3cd": [
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Meles meles",
+   "Parus major",
+   "Sus scrofa",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "efcc03a8-24a2-490a-bc13-7933dda2cd1b": [
+   "Martes",
+   "Martes martes",
+   "Parus major",
+   "Procyon lotor",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "97cd83a7-2239-4d38-a85f-af88046f18bf": [
+   "Martes",
+   "Meles meles",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "e7a8029c-d5ac-47b8-a52b-261ce5d0792f": [
+   "Cyanistes caeruleus",
+   "Felis",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Oryctolagus cuniculus",
+   "Paridae",
+   "Parus major",
+   "Pica pica",
+   "Picus viridis",
+   "Prunella modularis",
+   "Troglodytes troglodytes",
+   "Turdidae"
+  ],
+  "12399bb0-f4e3-4511-84a4-d116318edfec": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Dendrocopos major",
+   "Erithacus rubecula",
+   "Fringilla coelebs",
+   "Martes",
+   "Martes martes",
+   "Parus major",
+   "Sus scrofa",
+   "Turdidae"
+  ],
+  "2247e38c-c933-4696-9e46-25720cc02bb2": [
+   "Dendrocopos major",
+   "Martes",
+   "Martes martes",
+   "Parus major",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "0936d774-681b-4a1d-977c-0d10d0d52196": [
+   "Buteo buteo",
+   "Erithacus rubecula",
+   "Martes martes",
+   "Sus scrofa"
+  ],
+  "768da950-cb82-42bf-9932-9b236deef24c": [
+   "Buteo buteo",
+   "Cervus elaphus",
+   "Dryocopus martius",
+   "Emberizidae",
+   "Erithacus rubecula",
+   "Martes martes",
+   "Parus major",
+   "Picus viridis",
+   "Prunella modularis",
+   "Sitta europaea",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "6d450434-659c-4fbb-80b1-2cc46545bfe6": [
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "c202e6a2-c17f-4985-950d-d319e05e1542": [
+   "Anas platyrhynchos",
+   "Ardea cinerea",
+   "Capreolus capreolus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Fulica atra",
+   "Gallinula chloropus",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes martes",
+   "Mustela putorius",
+   "Paridae",
+   "Sus scrofa",
+   "Tachybaptus ruficollis",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "b2732e11-59b4-416a-bf9a-ac6c25ded430": [
+   "Columba palumbus",
+   "Felis",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes martes",
+   "Scolopax rusticola",
+   "Streptopelia turtur",
+   "Turdidae"
+  ],
+  "56790365-94d7-4150-9a04-776f6f23290d": [
+   "Capreolus capreolus",
+   "Felis silvestris",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Picus viridis",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "1d42e87d-c86a-4124-8db2-0a5939224737": [
+   "Capreolus capreolus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Martes martes",
+   "Procyon lotor",
+   "Turdidae"
+  ],
+  "189d318e-7514-4d97-b20e-506c3168c97a": [
+   "Capreolus capreolus",
+   "Fringilla coelebs",
+   "Martes",
+   "Martes martes",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "13abeddf-2ac9-4cb0-a635-e26985f1d474": [
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes martes",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "6ca5cdd4-891b-4719-9caa-1027c7d288f9": [
+   "Ardea cinerea",
+   "Capreolus capreolus",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Martes foina",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "918a4558-c4d3-4b57-8831-cb4c65b1c7ac": [
+   "Capreolus capreolus",
+   "Dendrocopos major",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Martes martes",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae"
+  ],
+  "aa6f204b-65a8-4ad4-a3bc-8c18ca517a4c": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Felis silvestris",
+   "Martes martes",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "c15d03e7-c46c-4d69-86a8-ecf122193bd4": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Parus major",
+   "Pyrrhula pyrrhula",
+   "Sciurus vulgaris",
+   "Sitta europaea",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "94cf40f2-34c3-49da-bb49-3751b07d9285": [
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Martes martes",
+   "Parus major",
+   "Sus scrofa",
+   "Turdidae",
+   "Vulpes vulpes"
+  ],
+  "a5402246-3575-45c9-be61-c034136216f6": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Martes",
+   "Martes martes",
+   "Procyon lotor",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "63f0abbc-616b-4eef-be1e-40c643e42c03": [
+   "Accipiter nisus",
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes martes",
+   "Meles meles",
+   "Paridae",
+   "Picus viridis",
+   "Prunella modularis",
+   "Sciurus vulgaris",
+   "Scolopax rusticola",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "8581265d-9ac7-4f53-87b3-b958784acfb9": [
+   "Canis lupus familiaris",
+   "Meles meles",
+   "Vulpes vulpes"
+  ],
+  "7156de04-11da-403d-bdbe-6dacf9a8aa00": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes martes",
+   "Procyon lotor",
+   "Prunella modularis",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "44215b3a-c81a-4fe5-b0a0-507054ea48f3": [
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Felis catus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Parus major",
+   "Procyon lotor",
+   "Prunella modularis",
+   "Sitta europaea",
+   "Turdidae",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "5de53ff7-21c3-4192-b8ef-3528b5660d03": [
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Paridae",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "3086987e-bd75-4c1f-9934-040be484bf84": [
+   "Ardea cinerea",
+   "Capreolus capreolus",
+   "Felis",
+   "Felis catus",
+   "Fringilla coelebs",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Parus major",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "ea6d4373-e565-462b-b3ea-eadfe109104f": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Felis",
+   "Felis catus",
+   "Fringilla coelebs",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Mustela putorius",
+   "Parus major",
+   "Pica pica",
+   "Prunella modularis"
+  ],
+  "f2f9dd80-6152-4332-a652-1519226c4a63": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Erithacus rubecula",
+   "Martes",
+   "Meles meles",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Troglodytes troglodytes",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "cb08880b-0588-4d94-bd31-5a48d398a006": [
+   "Capreolus capreolus",
+   "Martes",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sitta europaea",
+   "Sus scrofa",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "5e125b46-28d9-48f2-a6c1-24ae85210141": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Corvus corone",
+   "Felis silvestris",
+   "Martes",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Sturnus vulgaris",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "06142b37-9314-4e42-8dc4-e91fdbce8f55": [
+   "Cervus elaphus",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "a06ff6fb-ea2a-41dd-8f12-76b73cce5343": [
+   "Cervus elaphus",
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Parus major",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "816e0899-9569-4a8b-9a95-5a7b31dbf895": [
+   "Columba palumbus",
+   "Felis silvestris",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "6e7eb69b-99e0-4200-97e6-bc1e3b1e393a": [
+   "Columba palumbus",
+   "Garrulus glandarius",
+   "Martes martes",
+   "Parus major",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "eb7509d5-0322-40c9-8ec1-834476ba2702": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Corvus corone",
+   "Garrulus glandarius",
+   "Martes martes",
+   "Procyon lotor",
+   "Sitta europaea",
+   "Troglodytes troglodytes",
+   "Turdidae"
+  ],
+  "a83e6ea9-b461-4333-89e4-0bdc90fbefe3": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Martes",
+   "Mustela putorius",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sitta europaea",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Vulpes vulpes"
+  ],
+  "b5777ff3-e4cd-4b30-a539-ee660cdd4503": [
+   "Capreolus capreolus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Martes",
+   "Martes martes",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "777fd3e1-d6a5-4aaa-bbae-760c2b3d1e83": [
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Erinaceus europaeus",
+   "Felis silvestris",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "60a625cb-a320-46b4-bcc2-12c2c2f6385e": [
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae"
+  ],
+  "a56a5f80-6455-42ab-ae39-01e65ca240ca": [
+   "Capreolus capreolus",
+   "Emberizidae",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Prunella modularis",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "3c76c623-9aa2-402b-9ec2-75ea36fa045e": [
+   "Columba palumbus",
+   "Lepus europaeus",
+   "Martes martes",
+   "Procyon lotor",
+   "Turdus merula"
+  ],
+  "2dfdca16-3bdb-46f7-9766-dfa10d70e44d": [
+   "Cervus elaphus",
+   "Dryocopus martius",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes martes",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "57a27c10-ef13-47ef-bf7e-dadb06982849": [
+   "Cervus elaphus",
+   "Dendrocopos major",
+   "Emberizidae",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Martes martes",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "f76e0290-f598-4b5c-b093-6e174d99bf93": [
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Parus major",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "e236f719-4498-42e6-9ba0-c7057c10c8ae": [
+   "Capreolus capreolus",
+   "Felis catus",
+   "Felis silvestris",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Paridae",
+   "Parus major",
+   "Procyon lotor",
+   "Troglodytes troglodytes",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "a5ce88bf-7931-40ed-a849-09dac6b6a431": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Corvus corone",
+   "Felis silvestris",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdus merula"
+  ],
+  "f82d3768-6a15-4180-aa47-f3c370bb4616": [
+   "Buteo buteo",
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Corvus corone",
+   "Dendrocopos major",
+   "Felis catus",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Picus viridis",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "66af8966-26de-44f1-b0e9-5dd50596f632": [
+   "Capreolus capreolus",
+   "Coccothraustes coccothraustes",
+   "Fringilla coelebs",
+   "Meles meles",
+   "Paridae",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "dae205f5-0ae5-4648-b3f6-8db9deff352b": [
+   "Buteo buteo",
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Lepus europaeus",
+   "Meles meles",
+   "Mustela putorius",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "5bc83fd4-6b50-4cae-901a-6a062298faf4": [
+   "Canis lupus familiaris",
+   "Felis silvestris",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "b3171ca1-f71a-4124-8a0a-5719136b1beb": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes",
+   "Martes martes",
+   "Parus major",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "726cbd35-ac42-4da9-a3a5-6268cc30b7b7": [
+   "Buteo buteo",
+   "Capreolus capreolus",
+   "Erinaceus europaeus",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Sturnus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "918ce9a3-d264-4135-8d52-093827c284ff": [
+   "Martes",
+   "Martes martes",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Vulpes vulpes"
+  ],
+  "d7ffcbd2-1655-421e-b7c8-8a5fa53bba99": [
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Martes martes",
+   "Meles meles",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Scolopax rusticola",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "15922e57-1690-40c4-923e-a87a806ff43e": [
+   "Capreolus capreolus",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Martes",
+   "Martes martes",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "afbad54d-1d1d-4db5-aaac-dcfa9c0c22bf": [
+   "Capreolus capreolus",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "1c95755d-0e87-4bb1-8db1-6af64aa7dfe4": [
+   "Cervus elaphus",
+   "Cyanistes caeruleus",
+   "Fringilla coelebs",
+   "Martes foina",
+   "Meles meles",
+   "Mustela putorius",
+   "Parus major",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "416f48a6-3269-42b2-b229-4bd118212c59": [
+   "Felis silvestris",
+   "Martes",
+   "Martes foina",
+   "Meles meles",
+   "Mustela putorius",
+   "Paridae",
+   "Parus major",
+   "Poecile palustris",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Vulpes vulpes"
+  ],
+  "eefe961e-5a19-4730-a6ef-d1e4c95384b5": [
+   "Canis lupus familiaris",
+   "Coccothraustes coccothraustes",
+   "Cyanistes caeruleus",
+   "Dendrocopos major",
+   "Erinaceus europaeus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Mustela putorius",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Troglodytes troglodytes"
+  ],
+  "c9f1f837-4669-4b68-a0fb-3522716a93d4": [
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Dryocopus martius",
+   "Erithacus rubecula",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes martes",
+   "Mustela putorius",
+   "Parus major",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "d9b0ebbf-1c29-459f-acdf-dce07951399a": [
+   "Garrulus glandarius",
+   "Martes",
+   "Martes martes",
+   "Mustelidae",
+   "Procyon lotor",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "36a52408-1010-48cf-8f51-1ef178218660": [
+   "Anas platyrhynchos",
+   "Corvus corone",
+   "Dama dama",
+   "Lepus europaeus",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "0d8e9292-e813-4397-83a9-dd14a082f99a": [
+   "Anas platyrhynchos",
+   "Apodemus",
+   "Felis",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Martes",
+   "Martes foina",
+   "Meles meles",
+   "Mustela putorius",
+   "Mustelidae",
+   "Parus major",
+   "Prunella modularis",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "5d1095f9-dfab-4015-a68d-07221d499221": [
+   "Dendrocopos major",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Martes martes",
+   "Picus viridis",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "f8a7c46a-6f35-4814-90e0-da6e78198674": [
+   "Coccothraustes coccothraustes",
+   "Dama dama",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Turdidae"
+  ],
+  "38724a8e-5f19-4f79-9526-fec35a02a8f0": [
+   "Apodemus",
+   "Columba palumbus",
+   "Corvus corone",
+   "Erinaceus europaeus",
+   "Felis catus",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "b2920a24-9b0e-434f-b3fd-896968d69520": [
+   "Canis lupus familiaris",
+   "Erithacus rubecula",
+   "Felis",
+   "Felis catus",
+   "Martes martes",
+   "Mustela nivalis",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "bf8a49ed-1df1-41b0-b42e-c1071e8b4d2b": [
+   "Columba palumbus",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Vulpes vulpes"
+  ],
+  "28392156-b5e5-4e46-a2d9-818e6be4da7c": [
+   "Apodemus",
+   "Canis lupus familiaris",
+   "Felis silvestris",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Mustelidae",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "47d47d44-6981-4d71-9fcb-922ffa09fd91": [
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Mustelidae",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Scolopax rusticola",
+   "Turdidae",
+   "Vulpes vulpes"
+  ],
+  "3457e5cc-a7e4-464f-8674-3c86b7e7a569": [
+   "Canis lupus familiaris",
+   "Cervus elaphus",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Erinaceus europaeus",
+   "Fringilla coelebs",
+   "Martes foina",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "c988a5b0-b43f-48f7-ab21-75ce278245c7": [
+   "Canis lupus familiaris",
+   "Felis",
+   "Felis silvestris",
+   "Martes foina",
+   "Martes martes",
+   "Parus major",
+   "Sturnus vulgaris",
+   "Turdidae"
+  ],
+  "efefc598-3863-4280-a974-e1b8a7435311": [
+   "Apodemus",
+   "Canis lupus familiaris",
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Erinaceus europaeus",
+   "Martes",
+   "Martes martes",
+   "Mustela putorius",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "30ada330-cd49-440a-adcc-1199648bec41": [
+   "Apodemus",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes martes",
+   "Poecile palustris",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "2e0247bc-bac4-4193-ad8f-39b53b2f2eff": [
+   "Apodemus",
+   "Canis lupus familiaris",
+   "Cervus elaphus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes",
+   "Martes foina",
+   "Meles meles",
+   "Mustela nivalis",
+   "Parus major",
+   "Pica pica",
+   "Sciurus vulgaris",
+   "Scolopax rusticola",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "0c211adb-03ed-43ef-a0de-75519909362a": [
+   "Apodemus",
+   "Canis lupus familiaris",
+   "Corvus corone",
+   "Felis catus",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes",
+   "Martes martes",
+   "Sturnus vulgaris"
+  ],
+  "18c40bc6-2148-4ba3-8095-6490c28815ee": [
+   "Cervus elaphus",
+   "Cyanistes caeruleus",
+   "Dendrocopos major",
+   "Fringilla coelebs",
+   "Martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sitta europaea",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "12a46131-8ebf-4457-8a4c-d0834494a0ce": [
+   "Apodemus",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "0935dec1-38eb-4bbb-90f8-7527969372bd": [
+   "Erithacus rubecula",
+   "Fringilla coelebs",
+   "Martes",
+   "Martes martes",
+   "Mustela nivalis",
+   "Mustelidae",
+   "Parus major",
+   "Procyon lotor",
+   "Prunella modularis",
+   "Soricidae",
+   "Sturnus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "d864d516-07c7-42f6-a51f-a5170057c24a": [
+   "Corvus corone",
+   "Cyanistes caeruleus",
+   "Erinaceus europaeus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "bcfb5269-0cea-432f-ae5d-00e7df23f850": [
+   "Bufo bufo",
+   "Capreolus capreolus",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Cyanistes caeruleus",
+   "Erithacus rubecula",
+   "Fringilla coelebs",
+   "Garrulus glandarius",
+   "Meles meles",
+   "Mustela putorius",
+   "Paridae",
+   "Sitta europaea",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "c3a5b4bd-d861-4d37-adeb-f395d99bd951": [
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "521fa3a4-6a41-40f0-bd16-fb367d530944": [
+   "Fringilla coelebs",
+   "Martes",
+   "Martes martes",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "4f4a851b-753d-4373-8db8-0ad2ef3960bf": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Martes martes",
+   "Vulpes vulpes"
+  ],
+  "8e44700d-c1af-4599-8227-bde1e8286686": [
+   "Felis catus",
+   "Martes",
+   "Martes martes",
+   "Mustela putorius",
+   "Mustelidae",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Vulpes vulpes"
+  ],
+  "710d8482-235b-4586-bc4e-8429f7806eb0": [
+   "Apodemus",
+   "Columba palumbus",
+   "Erinaceus europaeus",
+   "Felis catus",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Vulpes vulpes"
+  ],
+  "2b3cc021-2a24-45ab-88f0-2e2665d9df99": [
+   "Apodemus",
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Martes",
+   "Martes foina",
+   "Meles meles",
+   "Mustelidae",
+   "Parus major",
+   "Prunella modularis",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "08467b00-5be6-4857-bd17-0088fc5fc342": [
+   "Anas platyrhynchos",
+   "Canis lupus familiaris",
+   "Corvus corone",
+   "Erithacus rubecula",
+   "Felis",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Mustela erminea",
+   "Mustela putorius",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdidae"
+  ],
+  "8daf651a-7534-4281-a5d7-07129bcad4b6": [
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Scolopax rusticola",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "e327c761-8f0e-43f3-9eb2-ac73a8e8ba25": [
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Felis",
+   "Felis catus",
+   "Lepus europaeus",
+   "Meles meles",
+   "Mustelidae",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa"
+  ],
+  "05d91cab-dfb1-4028-a2ec-845abaddc034": [
+   "Cervus elaphus",
+   "Felis",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Vulpes vulpes"
+  ],
+  "7ae80e80-a819-426d-a5d5-18f1c95da1bd": [
+   "Apodemus",
+   "Capreolus capreolus",
+   "Erithacus rubecula",
+   "Felis catus",
+   "Felis silvestris",
+   "Martes martes",
+   "Procyon lotor",
+   "Turdidae",
+   "Vulpes vulpes"
+  ],
+  "201decc3-0d33-4e8f-8d7f-413b7193a2ab": [
+   "Lepus europaeus",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Procyon lotor",
+   "Sciurus vulgaris"
+  ],
+  "7eaad3e2-a257-4758-979a-83988a47dd02": [
+   "Felis catus",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdus iliacus",
+   "Turdus merula"
+  ],
+  "8a1bc073-95f5-41ef-91d8-70a21138575e": [
+   "Columba palumbus",
+   "Felis silvestris",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "e00f6cf6-8b1d-4032-8f86-e4fcd2541556": [
+   "Apodemus",
+   "Corvus corone",
+   "Martes",
+   "Mustelidae",
+   "Sciurus vulgaris",
+   "Turdus merula"
+  ],
+  "023b27d4-6d91-4ae8-b6db-cdb40e4f70c6": [
+   "Mustela putorius",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Vulpes vulpes"
+  ],
+  "f21a4426-6172-4628-952e-2dd8302d0e96": [
+   "Anas platyrhynchos",
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Martes foina",
+   "Muridae",
+   "Sus scrofa",
+   "Turdidae"
+  ],
+  "4122c21a-b478-4aaf-8e58-086340a3c406": [
+   "Apodemus",
+   "Capreolus capreolus",
+   "Martes",
+   "Martes martes",
+   "Mustelidae",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "32024915-67b1-4dba-8243-52545b4b5e33": [
+   "Capreolus capreolus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Vulpes vulpes"
+  ],
+  "c0f02029-5ee4-4053-ad74-3b51fbe9ccc4": [
+   "Bos taurus",
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Sus scrofa"
+  ],
+  "a3db1b53-e049-491a-869f-9da30eb53be8": [
+   "Apodemus",
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Felis catus",
+   "Fringilla coelebs",
+   "Martes martes",
+   "Meles meles",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae"
+  ],
+  "b56d1150-91f6-4456-befa-14825bea46f2": [
+   "Coccothraustes coccothraustes",
+   "Martes",
+   "Mustelidae",
+   "Ovis musimon",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Vulpes vulpes"
+  ],
+  "f19aa962-d2b9-4d46-8333-c2771c210fba": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Lepus europaeus",
+   "Meles meles",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus philomelos"
+  ],
+  "e4c7cdf7-c074-404f-94ca-0bb29ca639dc": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Felis",
+   "Garrulus glandarius",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "6ee8d22f-20ad-4bf2-a855-08711424036c": [
+   "Coccothraustes coccothraustes",
+   "Felis",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes",
+   "Martes martes",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sitta europaea",
+   "Turdidae",
+   "Turdus iliacus",
+   "Turdus philomelos"
+  ],
+  "184c13c6-d581-47a9-a8f3-22d0252dd558": [
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Felis catus",
+   "Fringilla coelebs",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "ae9fca67-4dfb-4665-b590-a35fe60e8401": [
+   "Ardea cinerea",
+   "Buteo buteo",
+   "Capreolus capreolus",
+   "Corvus corone",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Mustela putorius",
+   "Mustelidae",
+   "Parus major",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "24133a95-032f-4bf7-a909-1ab9db6bb6f1": [
+   "Cervus elaphus",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Martes martes",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "116a6a4a-7648-4eef-9165-8404b07f9e73": [
+   "Bos taurus",
+   "Cervus elaphus",
+   "Felis catus",
+   "Felis silvestris",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "43d224b1-d575-4204-bd6a-a19b3b3b6bab": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Meles meles",
+   "Mustela putorius",
+   "Procyon lotor",
+   "Scolopax rusticola",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "06cd4eb8-64b3-47f1-90b5-60f79706c413": [
+   "Felis",
+   "Felis silvestris",
+   "Martes foina",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "0854368a-5a4c-48c2-b826-2237783fb8ee": [
+   "Anas platyrhynchos",
+   "Apodemus",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Felis catus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Martes",
+   "Martes martes",
+   "Mustela putorius",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus philomelos"
+  ],
+  "51b054e1-4cd7-43cb-b5d1-d28fd9e30514": [
+   "Canis lupus familiaris",
+   "Felis catus",
+   "Martes",
+   "Sciurus vulgaris",
+   "Strix aluco",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "531c765f-87fb-42ab-8da3-bdf13d4e3368": [
+   "Accipiter nisus",
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Felis catus",
+   "Martes",
+   "Martes foina",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus iliacus",
+   "Vulpes vulpes"
+  ],
+  "22c878c5-9fe6-4bc6-a22f-9e6a132fd508": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Erinaceus europaeus",
+   "Felis catus",
+   "Martes",
+   "Mustela putorius",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "18151611-a64d-4d7f-b21e-3a4c9300f9b5": [
+   "Dendrocopos major",
+   "Felis catus",
+   "Lepus europaeus",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "f0e9c509-9e8f-4e56-8234-6b0550cffeec": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Dama dama",
+   "Felis silvestris",
+   "Martes",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Ovis musimon",
+   "Procyon lotor"
+  ],
+  "a522ac29-cabb-455b-9b74-35a1e2ad37c7": [
+   "Lepus europaeus",
+   "Martes",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Vulpes vulpes"
+  ],
+  "83715d2e-7f1c-44f4-ad98-aaf5ac0c5358": [
+   "Capreolus capreolus",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sturnus vulgaris",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "651cbcd7-3597-43f6-a33a-d22ea02a2cd1": [
+   "Apodemus",
+   "Cervidae",
+   "Cervus elaphus",
+   "Coccothraustes coccothraustes",
+   "Meles meles",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Vulpes vulpes"
+  ],
+  "9e1971b8-8d04-43c2-a12c-2cce04c36d23": [
+   "Erinaceus europaeus",
+   "Fringilla coelebs",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "dd7c9afd-0626-434f-94ca-b315d3f08742": [
+   "Canis lupus familiaris",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes",
+   "Meles meles"
+  ],
+  "d8828dbf-0227-48a5-b60e-e795dc776e02": [
+   "Erinaceus europaeus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Sciurus vulgaris",
+   "Scolopax rusticola",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "b2913034-f83c-4428-a10d-4db66fbf586f": [
+   "Columba palumbus",
+   "Felis silvestris",
+   "Martes",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Vulpes vulpes"
+  ],
+  "00a56ef2-9893-4c6e-a203-6ecc2b7ec4dc": [
+   "Columba palumbus",
+   "Dryocopus martius",
+   "Felis silvestris",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Turdus iliacus",
+   "Turdus merula"
+  ],
+  "c719e655-c33d-4718-a7f5-0fcbd9d7e0a7": [
+   "Columba palumbus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes martes",
+   "Mustela putorius",
+   "Mustelidae",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Vulpes vulpes"
+  ],
+  "e731fbbd-5fb5-4d58-a25a-9355c4fa71f5": [
+   "Columba palumbus",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa"
+  ],
+  "0ce7b8b2-e972-4027-aa15-8e1520c86ced": [
+   "Canis lupus familiaris",
+   "Lepus europaeus",
+   "Martes martes",
+   "Procyon lotor",
+   "Scolopax rusticola",
+   "Sus scrofa"
+  ],
+  "769236eb-bb85-41d1-b3b5-620ba0f68c90": [
+   "Cervidae",
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "fcb60a8f-5578-4897-a047-1b33c814bf12": [
+   "Canis lupus familiaris",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes martes",
+   "Mustela putorius",
+   "Sciurus vulgaris"
+  ],
+  "c8d4a5bd-d5f8-4577-b499-f8febc7e92cf": [
+   "Apodemus",
+   "Felis silvestris",
+   "Martes",
+   "Meles meles",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "a682ba00-12ae-4732-86c0-dcde7959b5a1": [
+   "Martes foina",
+   "Procyon lotor",
+   "Rattus norvegicus",
+   "Vulpes vulpes"
+  ],
+  "58ed5842-63ae-46d8-9c42-6e4ba6300104": [
+   "Capreolus capreolus",
+   "Martes",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "48aa74ff-9d04-4b22-8944-07f4fd7822bb": [
+   "Apodemus",
+   "Fringilla coelebs",
+   "Mustela erminea",
+   "Sciurus vulgaris",
+   "Turdus merula"
+  ],
+  "8ba57ba9-aee5-4da4-b5c0-73674452f759": [
+   "Canis lupus familiaris",
+   "Cervus elaphus",
+   "Felis",
+   "Felis catus",
+   "Lepus europaeus",
+   "Martes martes",
+   "Meles meles",
+   "Sus scrofa"
+  ],
+  "b5f15134-336c-4038-9215-b1ed72c746db": [
+   "Columba palumbus",
+   "Felis",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes foina",
+   "Pyrrhula pyrrhula",
+   "Turdus merula",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "dd175547-5b79-4566-bded-8d095067ca46": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Felis",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Mustela erminea",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdus merula",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "e7e9f59d-fbbc-49fc-a77a-55ffb4abf3f1": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Turdus merula"
+  ],
+  "f9a9c277-52cf-4165-9da6-0dab08377be9": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Parus major",
+   "Procyon lotor",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "e3922462-3dcb-411b-898b-6c065a6951ba": [
+   "Capreolus capreolus",
+   "Felis catus",
+   "Garrulus glandarius",
+   "Martes foina",
+   "Sus scrofa",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "fa5c04f5-8ef8-4117-b554-eab6fc40ccd2": [
+   "Felis",
+   "Garrulus glandarius",
+   "Martes martes",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "f3f95097-6002-4de8-ab2e-3fdce70590e9": [
+   "Columba palumbus",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "3fb80087-6506-459b-a2db-b12bdefea264": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes foina",
+   "Meles meles"
+  ],
+  "ed76e324-7599-4fb7-8757-230538dfaeba": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes martes",
+   "Sus scrofa",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "a0aa0e0e-7214-49b8-b42b-9b76b3372832": [
+   "Cervus elaphus",
+   "Felis",
+   "Martes martes",
+   "Procyon lotor",
+   "Sciurus vulgaris"
+  ],
+  "c1d8560f-0476-4cd9-8a2e-b7bb05eeb111": [
+   "Anas platyrhynchos",
+   "Ardea cinerea",
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Castor fiber",
+   "Columba palumbus",
+   "Meles meles",
+   "Turdus merula"
+  ],
+  "28b4b20d-eb1e-48ae-b12e-d4a9b6b14376": [
+   "Cervus elaphus",
+   "Felis catus",
+   "Felis silvestris",
+   "Martes martes"
+  ],
+  "8d1ede05-e525-4986-90db-0bf6e6b02051": [
+   "Columba palumbus",
+   "Mustela putorius",
+   "Vulpes vulpes"
+  ],
+  "d6444d67-2aab-4a2a-b357-10389e625e20": [
+   "Columba palumbus",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Procyon lotor",
+   "Turdus merula"
+  ],
+  "c3222f76-d401-42b0-8075-950218e404b5": [
+   "Cervus elaphus",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "5b7b6f3a-e71a-4d3e-bb39-729a96c51655": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Vulpes vulpes"
+  ],
+  "13243a32-4824-4d9f-aa7f-43946cbed7af": [
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Ovis musimon",
+   "Sitta europaea",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "cf4204bc-9a95-4614-8d2b-3f53acc2da77": [
+   "Columba palumbus",
+   "Corvus corone",
+   "Dendrocopos major",
+   "Erithacus rubecula",
+   "Martes martes",
+   "Mustela putorius",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "9765fb88-050f-4716-b20d-60b01afab841": [
+   "Dendrocopos major",
+   "Erithacus rubecula",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes martes",
+   "Paridae",
+   "Parus major",
+   "Sitta europaea",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "b6c3be56-4e49-43c4-af94-851473751005": [
+   "Anas platyrhynchos",
+   "Ardea cinerea",
+   "Buteo buteo",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Garrulus glandarius",
+   "Martes foina",
+   "Meles meles",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdus merula"
+  ],
+  "946937c3-02f9-4d93-a89c-6cc77ffa8e1e": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Emberizidae",
+   "Erithacus rubecula",
+   "Glis glis",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Sturnus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "438ea5cd-d206-49cd-92f1-d6ede9efb8ed": [
+   "Canis lupus familiaris",
+   "Felis catus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Sciurus vulgaris",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "f4c1d737-8116-4263-bdb4-1db93eb2373f": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Columbidae",
+   "Felis catus",
+   "Martes martes",
+   "Turdidae"
+  ],
+  "620e1e95-d8c7-40de-aec0-568d3037c782": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Columbidae",
+   "Erithacus rubecula",
+   "Felis catus",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Parus major",
+   "Picidae",
+   "Scolopax rusticola",
+   "Turdidae",
+   "Turdus",
+   "Turdus viscivorus"
+  ],
+  "b6376942-edcb-4ed3-b6f8-c5dd220d512e": [
+   "Felis",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Picidae",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "642c0456-1acb-4a19-b55f-6f922953546c": [
+   "Buteo buteo",
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Dendrocopos major",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Picus viridis",
+   "Scolopax rusticola",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "982904f1-423f-4936-b0fe-8b92967d2a89": [
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Mustela putorius",
+   "Paridae",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "a1dec6fa-df0e-4866-8ced-4e7581202b2b": [
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes martes",
+   "Mustela putorius",
+   "Paridae",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae"
+  ],
+  "052f6281-268c-4ff0-a93f-13e1960f5d92": [
+   "Branta canadensis",
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Corvus corone",
+   "Gallinula chloropus",
+   "Garrulus glandarius",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Paridae",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae"
+  ],
+  "9dfbb998-028d-4e82-94ad-2bcd6e58cb20": [
+   "Anas platyrhynchos",
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Corvus corone",
+   "Dendrocopos major",
+   "Erithacus rubecula",
+   "Felis catus",
+   "Martes martes",
+   "Mustela putorius",
+   "Sciurus vulgaris",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "998cfcc0-fe5b-4f6d-a1dd-fef59ab12e5a": [
+   "Erithacus rubecula",
+   "Martes martes",
+   "Meles meles",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "545fa0f9-2bc2-45ee-873f-bb9c381cc8ef": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Felis",
+   "Felis catus",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius"
+  ],
+  "69b2d441-a2aa-4ad8-976c-389facdce0d7": [
+   "Columba palumbus",
+   "Erinaceus europaeus",
+   "Erithacus rubecula",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Scolopax rusticola",
+   "Turdus",
+   "Turdus philomelos"
+  ],
+  "1836468e-0a31-4607-9cad-cc43e4887d5c": [
+   "Felis",
+   "Felis silvestris",
+   "Martes foina",
+   "Meles meles",
+   "Paridae",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "1da08feb-2890-44b6-8e6b-3fa73dfc6d54": [
+   "Dendrocopos major",
+   "Fringilla coelebs",
+   "Martes foina",
+   "Parus major",
+   "Turdus merula"
+  ],
+  "5ca9aa65-18fc-45f0-baa9-f4a42c0fd49e": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Felis catus",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes",
+   "Mustelidae",
+   "Paridae",
+   "Sciurus vulgaris",
+   "Scolopax rusticola",
+   "Strix aluco",
+   "Sus scrofa",
+   "Turdidae"
+  ],
+  "afe217fd-3e0a-4a19-b15b-5f3075ac3cd9": [
+   "Anatidae",
+   "Capreolus capreolus",
+   "Dendrocopos major",
+   "Erinaceus europaeus",
+   "Erithacus rubecula",
+   "Felis catus",
+   "Lepus europaeus",
+   "Martes foina",
+   "Meles meles",
+   "Mustela putorius",
+   "Paridae",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sturnus vulgaris"
+  ],
+  "89e1a776-4cff-4348-be8e-c000b58e11db": [
+   "Cervus elaphus",
+   "Felis",
+   "Lepus europaeus",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae"
+  ],
+  "ed5783ad-d4c7-42ee-9824-64211bbe4779": [
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Paridae",
+   "Scolopax rusticola",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "66ba4564-d446-4d50-927d-90f890f74407": [
+   "Cervus elaphus",
+   "Felis catus",
+   "Lepus europaeus",
+   "Martes foina",
+   "Meles meles",
+   "Vulpes vulpes"
+  ],
+  "e5935fa9-3fb9-4efa-8517-141a8441acfe": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Felis",
+   "Felis catus",
+   "Martes martes",
+   "Mustela putorius",
+   "Scolopax rusticola",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "0e01d067-fb9f-43ea-b2eb-ba19e36ac563": [
+   "Cervus elaphus",
+   "Felis silvestris",
+   "Martes martes",
+   "Turdus merula"
+  ],
+  "0bc25d9f-a6db-4e77-bbc8-6f661a0429a3": [
+   "Canis lupus familiaris",
+   "Lepus europaeus",
+   "Meles meles",
+   "Sciurus vulgaris",
+   "Turdus merula"
+  ],
+  "04975fc3-8537-4177-a3cd-9381e8bb5927": [
+   "Corvus corone",
+   "Dendrocopos major",
+   "Erithacus rubecula",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Vulpes vulpes"
+  ],
+  "d5049f00-17da-4c0e-b45c-1b937c192672": [
+   "Columba palumbus",
+   "Martes martes",
+   "Mustela putorius",
+   "Paridae",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "f12acdc5-d96a-4726-ab86-077709ea296b": [
+   "Canis lupus familiaris",
+   "Capra hircus",
+   "Capreolus capreolus",
+   "Coccothraustes coccothraustes",
+   "Dama dama",
+   "Lepus europaeus",
+   "Meles meles",
+   "Mustela nivalis",
+   "Mustela putorius",
+   "Oryctolagus cuniculus",
+   "Ovis musimon",
+   "Sciurus vulgaris",
+   "Sus scrofa"
+  ],
+  "2bda25d9-93c2-4e52-adc9-bcdbc53e41f2": [
+   "Paridae",
+   "Sciurus vulgaris",
+   "Scolopax rusticola",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "cc6139f2-cc3f-49a5-b338-7af48b37bf05": [
+   "Capreolus capreolus",
+   "Cervidae",
+   "Chloris chloris",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Felis",
+   "Martes foina",
+   "Meles meles",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus philomelos"
+  ],
+  "e6c153b5-b6c7-47ee-9f0d-4e968dd6514e": [
+   "Capreolus capreolus",
+   "Erithacus rubecula",
+   "Glis glis",
+   "Lepus europaeus",
+   "Martes martes",
+   "Parus major",
+   "Prunella modularis",
+   "Scolopax rusticola",
+   "Sus scrofa",
+   "Turdidae"
+  ],
+  "80b9bbe1-e92a-4983-ba33-7e47af920528": [
+   "Capreolus capreolus",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Sus scrofa",
+   "Turdidae"
+  ],
+  "04608c4d-702e-49e1-9941-9bcea02abe25": [
+   "Martes martes",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdus merula"
+  ],
+  "5ff9ffc9-192e-4e81-95a4-a6f14a7d3084": [
+   "Ardea cinerea",
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Ciconia nigra",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Emberiza citrinella",
+   "Erithacus rubecula",
+   "Garrulus glandarius",
+   "Martes",
+   "Martes foina",
+   "Mustela putorius",
+   "Parus major",
+   "Prunella modularis",
+   "Rattus norvegicus",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "c8769e63-85e8-4f41-9d2b-2c1f98cbcc45": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Columbidae",
+   "Felis",
+   "Martes foina",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "99149b1a-13f7-4889-bd10-1187979b93ec": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Lepus europaeus",
+   "Martes martes",
+   "Meles meles",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "4a879048-452b-4d62-8c15-e607d0714246": [
+   "Cervus elaphus",
+   "Dendrocopos major",
+   "Dryocopus martius",
+   "Felis",
+   "Martes martes",
+   "Meles meles",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "c99838f9-8f01-4c80-bcfc-eadce6cdc27e": [
+   "Canis lupus familiaris",
+   "Fringilla montifringilla",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "3e97018f-cf4e-4c76-a5f2-225234c350b0": [
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "3b93651f-7b42-4e15-98de-0ada25c02ca2": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Dama dama",
+   "Dryocopus martius",
+   "Lepus europaeus",
+   "Meles meles",
+   "Mustela putorius",
+   "Procyon lotor"
+  ],
+  "4f2f426f-fd8f-4101-8661-ab9a87f7bb12": [
+   "Anas platyrhynchos",
+   "Ardea cinerea",
+   "Capreolus capreolus",
+   "Ciconia nigra",
+   "Felis silvestris",
+   "Martes martes",
+   "Mustela putorius",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdus merula",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "6b35d4ff-4766-4324-b995-c39b19448439": [
+   "Capreolus capreolus",
+   "Corvus corone",
+   "Erinaceus europaeus",
+   "Felis silvestris",
+   "Paridae",
+   "Parus major",
+   "Procyon lotor",
+   "Sturnus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Vulpes vulpes"
+  ],
+  "07f3882e-49cb-4bc8-8a00-abf5fa5fcfad": [
+   "Anas platyrhynchos",
+   "Columba palumbus",
+   "Corvus corone",
+   "Felis",
+   "Felis silvestris",
+   "Martes foina",
+   "Meles meles",
+   "Mustela putorius",
+   "Mustelidae",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "aee0939a-cc3a-47b3-ab4d-2b719b6c1d33": [
+   "Capreolus capreolus",
+   "Lepus europaeus",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Turdus merula"
+  ],
+  "01b1a59c-5bc8-4a0c-a838-f9d7693072db": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Cyanistes caeruleus",
+   "Erithacus rubecula",
+   "Felis",
+   "Felis catus",
+   "Martes martes",
+   "Meles meles",
+   "Turdidae"
+  ],
+  "7a8b55f2-d1e4-42fc-9cc6-ab97d0a6e9c9": [
+   "Felis catus",
+   "Felis silvestris",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "504fb3eb-4438-4b59-83bb-683381fb90fa": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Corvus corone",
+   "Erinaceus europaeus",
+   "Felis",
+   "Felis catus",
+   "Lepus europaeus",
+   "Martes martes",
+   "Mustela putorius",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdus merula"
+  ],
+  "c2a3f96a-68f6-4dfe-9493-c9a9f663cc01": [
+   "Columba palumbus",
+   "Dendrocopos major",
+   "Equus caballus",
+   "Felis catus",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Oryctolagus cuniculus",
+   "Paridae",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "29e1acb7-418b-4fae-86fb-6a980c13a445": [
+   "Capreolus capreolus",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Scolopax rusticola",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "0d90a39b-d8c2-442e-bf46-b480aac191d3": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Lepus europaeus",
+   "Martes martes",
+   "Mustela putorius",
+   "Parus major",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "04a43e81-8e8d-4513-ae62-e8d3aef20402": [
+   "Canis lupus familiaris",
+   "Cyanistes caeruleus",
+   "Felis",
+   "Martes martes",
+   "Parus major",
+   "Prunella modularis",
+   "Turdidae",
+   "Turdus iliacus",
+   "Vulpes vulpes"
+  ],
+  "ee3626a4-f04b-4c1f-8976-baf1699f390c": [
+   "Felis silvestris",
+   "Mustela putorius",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus",
+   "Turdus merula"
+  ],
+  "396898e4-02ca-404d-b6f1-b19adc7a4e05": [
+   "Canis lupus familiaris",
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Martes martes",
+   "Parus major",
+   "Procyon lotor",
+   "Prunella modularis",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "2ef01b04-b5f2-4117-9642-d0839861e639": [
+   "Anas platyrhynchos",
+   "Capreolus capreolus",
+   "Felis",
+   "Martes foina",
+   "Martes martes",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "7bcfbd27-32d6-4632-b28e-bec3d97c7a8b": [
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus"
+  ],
+  "c615b169-fbe1-424f-abfd-89368e1f50ad": [
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Meles meles",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "6957ab12-632b-4da6-a9af-c0cd7011c0e7": [
+   "Capreolus capreolus",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes martes",
+   "Pyrrhula pyrrhula",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "b99c369e-ba1e-4c97-828c-730249fe3017": [
+   "Columba palumbus",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Procyon lotor",
+   "Sus scrofa"
+  ],
+  "1080ade0-0b55-4129-9d4a-3e67696161a9": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Scolopax rusticola",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "6061e54c-9c31-4f8a-b41c-fa81773c6ea2": [
+   "Canis lupus familiaris",
+   "Felis silvestris",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "408ffc3a-cb70-478c-bbe6-3fe41622e64d": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Garrulus glandarius",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ],
+  "770ec258-b9ef-40a9-bce6-520af192fe32": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Felis silvestris",
+   "Martes martes",
+   "Meles meles",
+   "Vulpes vulpes"
+  ],
+  "d6437faf-707b-43c9-bff3-5fe9133c8fa3": [
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "fcd29b01-9bc3-4fbe-aa6f-1dfeb3aa7e5c": [
+   "Dendrocopos major",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus philomelos"
+  ],
+  "a04e4ee8-d262-4dfa-a4a0-8d2a6f318df1": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Corvus corone",
+   "Dendrocopos major",
+   "Garrulus glandarius",
+   "Lepus europaeus",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Paridae",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sitta europaea",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "e3a20ab2-0b74-488f-b68c-3601f1b8d82a": [
+   "Canis lupus familiaris",
+   "Columba palumbus",
+   "Felis silvestris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus philomelos"
+  ],
+  "aa96934a-29ec-497c-bbef-1bb574748790": [
+   "Capreolus capreolus",
+   "Dendrocopos major",
+   "Erinaceus europaeus",
+   "Procyon lotor",
+   "Strix aluco",
+   "Turdus merula"
+  ],
+  "93d732eb-e417-438b-9c93-5a0535057e7f": [
+   "Felis",
+   "Martes foina",
+   "Martes martes",
+   "Parus major",
+   "Turdidae",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "fc26d842-87e3-4cde-ab5b-818a1932cc65": [
+   "Capreolus capreolus",
+   "Coccothraustes coccothraustes",
+   "Columba palumbus",
+   "Erithacus rubecula",
+   "Felis catus",
+   "Garrulus glandarius",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Pica pica",
+   "Sus scrofa",
+   "Turdus iliacus",
+   "Turdus merula"
+  ],
+  "320b83d0-33ee-434e-96d6-cc1d5a9bf792": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Dama dama",
+   "Lepus europaeus",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "44cc0c14-a4d7-4cf5-a813-05dbc40d09f1": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Dama dama",
+   "Garrulus glandarius",
+   "Martes martes",
+   "Ovis musimon",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "304168fd-b6a7-4542-bff6-86ee9047f9a3": [
+   "Cervidae",
+   "Cervus elaphus",
+   "Dama dama",
+   "Martes",
+   "Martes foina",
+   "Meles meles",
+   "Ovis musimon",
+   "Sus scrofa",
+   "Vulpes vulpes"
+  ],
+  "ec615871-d4ba-4cab-8487-220c0d39623f": [
+   "Fringilla coelebs",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "e1fd4508-c72b-4ed3-b4cd-457f5c46bc4e": [
+   "Felis silvestris",
+   "Martes martes",
+   "Mustela putorius",
+   "Sciurus vulgaris",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "4c22d67d-9bc7-4dfd-87e3-caf88d393eec": [
+   "Capreolus capreolus",
+   "Columba palumbus",
+   "Parus major",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus iliacus",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "accf23ce-e837-4dd7-808b-7d52397c9748": [
+   "Garrulus glandarius",
+   "Martes foina",
+   "Martes martes",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "a1186ca6-01f4-4074-916b-0d0817521df7": [
+   "Capreolus capreolus",
+   "Corvus corone",
+   "Felis silvestris",
+   "Scolopax rusticola",
+   "Turdus merula"
+  ],
+  "d29eb4df-e69f-4d51-800b-f97b100885b1": [
+   "Ardea cinerea",
+   "Capreolus capreolus",
+   "Lepus europaeus"
+  ],
+  "da84c75f-3aea-42ea-9eda-107c601e6065": [
+   "Canis lupus familiaris",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Vulpes vulpes"
+  ],
+  "750e673c-192e-46cd-9220-d6761924e385": [
+   "Cervus elaphus",
+   "Lepus europaeus",
+   "Martes foina",
+   "Parus major",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula"
+  ],
+  "0553d045-0681-4510-a6e7-4f0bb38fdb87": [
+   "Capreolus capreolus",
+   "Erithacus rubecula",
+   "Felis silvestris",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Mustela putorius",
+   "Parus major",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Turdus philomelos"
+  ],
+  "ce8ee8e1-1759-4c3f-970e-bbd9e6f0123d": [
+   "Columba palumbus",
+   "Garrulus glandarius",
+   "Martes martes",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula"
+  ],
+  "6820a996-b15b-4846-9751-d085f300ce4e": [
+   "Capreolus capreolus",
+   "Meles meles",
+   "Turdus merula"
+  ],
+  "b8b36f72-4943-4721-a104-4a47df0ca22b": [
+   "Capreolus capreolus",
+   "Felis silvestris",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Vulpes vulpes"
+  ],
+  "eacfb1db-7754-4690-beb8-88c12280dbf3": [
+   "Cervidae",
+   "Cervus elaphus",
+   "Dama dama",
+   "Felis silvestris",
+   "Lepus europaeus",
+   "Procyon lotor",
+   "Vulpes vulpes"
+  ],
+  "8a86cf26-a9e6-4a11-b2ec-92b9dae7a63f": [
+   "Buteo buteo",
+   "Capreolus capreolus",
+   "Cervidae",
+   "Cervus elaphus",
+   "Dama dama",
+   "Garrulus glandarius",
+   "Martes foina",
+   "Meles meles",
+   "Procyon lotor",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "489fa6b4-cac0-4f83-b797-bf0a87158edc": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Columba palumbus",
+   "Lepus europaeus",
+   "Martes foina",
+   "Parus major",
+   "Procyon lotor",
+   "Turdidae",
+   "Turdus iliacus",
+   "Vulpes vulpes"
+  ],
+  "92a98e7b-05cf-423b-a690-1d332c083647": [
+   "Capreolus capreolus",
+   "Garrulus glandarius",
+   "Martes foina",
+   "Martes martes",
+   "Meles meles",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "55dd9a11-b3b6-4b59-85ac-b94f98b94b02": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Corvus corone",
+   "Lepus europaeus",
+   "Martes martes",
+   "Procyon lotor",
+   "Vulpes vulpes"
+  ],
+  "0c13f3e2-c911-4e74-8723-6b62833c8bca": [
+   "Capreolus capreolus",
+   "Cervus elaphus",
+   "Felis silvestris",
+   "Garrulus glandarius",
+   "Martes foina",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Sus scrofa"
+  ],
+  "58196e3b-fbb1-48a6-894f-dabb91b95a61": [
+   "Capreolus capreolus",
+   "Martes foina",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "6fa66adf-aa4a-46ab-96e3-134c8cd22e60": [
+   "Canis lupus familiaris",
+   "Capreolus capreolus",
+   "Dendrocopos major",
+   "Felis silvestris",
+   "Fringilla coelebs",
+   "Lepus europaeus",
+   "Martes martes",
+   "Procyon lotor",
+   "Sus scrofa",
+   "Turdidae",
+   "Turdus merula",
+   "Turdus pilaris",
+   "Vulpes vulpes"
+  ],
+  "47579fbd-4174-41d8-80f9-40fe0c16aa93": [
+   "Lepus europaeus",
+   "Martes martes",
+   "Sciurus vulgaris",
+   "Turdus merula",
+   "Vulpes vulpes"
+  ],
+  "1c33e4cb-0140-40a7-8713-762f1f9bd975": [
+   "Capreolus capreolus",
+   "Garrulus glandarius"
+  ],
+  "ac4dadae-fe81-45e2-921a-15a46f5a5a31": [
+   "Dendrocopos major",
+   "Felis",
+   "Felis silvestris",
+   "Martes martes",
+   "Meles meles",
+   "Procyon lotor",
+   "Turdidae",
+   "Turdus philomelos",
+   "Vulpes vulpes"
+  ]
+ }
+}

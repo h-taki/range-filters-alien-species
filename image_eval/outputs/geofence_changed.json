@@ -1,0 +1,98 @@
+{
+ "nkhotakota": {
+  "n": 4284,
+  "flagged": 1112,
+  "flagged_pct": 25.95704948646125,
+  "name_restored": 135,
+  "wrong_removed": 952,
+  "unregistered": 293,
+  "unregistered_flagged": 37,
+  "name_restored_pct_of_flagged": 12.140287769784173,
+  "wrong_removed_pct_of_flagged": 85.61151079136691,
+  "unregistered_recall_pct": 12.627986348122867,
+  "names_lost_all": 135
+ },
+ "wellington": {
+  "n": 13194,
+  "flagged": 1011,
+  "flagged_pct": 7.662573897226012,
+  "name_restored": 1,
+  "wrong_removed": 13,
+  "unregistered": 287,
+  "unregistered_flagged": 23,
+  "name_restored_pct_of_flagged": 0.09891196834817013,
+  "wrong_removed_pct_of_flagged": 1.2858555885262117,
+  "unregistered_recall_pct": 8.013937282229966,
+  "names_lost_all": 1
+ },
+ "mica": {
+  "n": 29531,
+  "flagged": 1006,
+  "flagged_pct": 3.406589685415326,
+  "name_restored": 167,
+  "wrong_removed": 834,
+  "unregistered": 229,
+  "unregistered_flagged": 12,
+  "name_restored_pct_of_flagged": 16.600397614314115,
+  "wrong_removed_pct_of_flagged": 82.90258449304174,
+  "unregistered_recall_pct": 5.240174672489083,
+  "names_lost_all": 167,
+  "first_Ondatra zibethicus": {
+   "n": 11,
+   "n_sites": 11,
+   "flagged": 1,
+   "by_country": {
+    "BEL": [
+     7,
+     1
+    ],
+    "DEU": [
+     1,
+     0
+    ],
+    "NLD": [
+     3,
+     0
+    ]
+   }
+  },
+  "all_Ondatra zibethicus": {
+   "n": 2465,
+   "flagged": 208,
+   "name_restored": 157
+  }
+ },
+ "lux": {
+  "n": 26290,
+  "flagged": 3687,
+  "flagged_pct": 14.02434385697984,
+  "name_restored": 2662,
+  "wrong_removed": 1022,
+  "unregistered": 2179,
+  "unregistered_flagged": 172,
+  "name_restored_pct_of_flagged": 72.19962028749661,
+  "wrong_removed_pct_of_flagged": 27.719012747491185,
+  "unregistered_recall_pct": 7.893529141808169,
+  "names_lost_all": 2662,
+  "first_Procyon lotor": {
+   "n": 105,
+   "n_sites": 105,
+   "flagged": 95,
+   "by_country": {
+    "DEU": [
+     4,
+     0
+    ],
+    "LUX": [
+     101,
+     95
+    ]
+   }
+  },
+  "all_Procyon lotor": {
+   "n": 2719,
+   "flagged": 2662,
+   "name_restored": 2662
+  }
+ }
+}

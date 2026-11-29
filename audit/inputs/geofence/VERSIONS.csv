@@ -1,0 +1,11 @@
+file,repository_path,commit,commit_date_utc,md5
+geofence_release_19c249dbbd.json,data/model_package/geofence_release.json,19c249dbbd,2025-08-30T19:57:25Z,92c6602cda390201fdafa7cda74d3fdc
+geofence_release_c556b8137a.json,data/model_package/geofence_release.json,c556b8137a,2025-12-08T03:24:08Z,294a0a0b95148c03fa960d9495fde7fb
+geofence_release_ed053d39d4.json,data/model_package/geofence_release.json,ed053d39d4,2026-06-02T04:41:24Z,d916006072609b71f7c560947b169fb2
+geofence_release_7032ec97a7.json,data/model_package/geofence_release.json,7032ec97a7,2026-06-05T23:29:52Z,bb916f102d82f113449c788bc8189eee
+geofence_release_21488b54ee.json,data/model_package/geofence_release.json,21488b54ee,2026-06-06T00:20:01Z,6186687b085707c5f75aa8cbb653a4d9
+geofence_release_f4e0c57dda.json,data/model_package/geofence_release.json,f4e0c57dda,2026-11-05T23:50:42Z,81954afa6ab59775e3eaea717a3d306c
+geofence_release_9fe909f81b.json,data/model_package/geofence_release.json,9fe909f81b,2026-11-15T18:04:26Z,016acfa50e0ab8d2ae57beefe0713277
+geofence_fixes_main_20261109.csv,data/geofence_fixes.csv,main branch as of 2026-11-09,,1184fe1c9c11e174ba91cc025e2e3dd1
+geofence_fixes_9fe909f81b.csv,data/geofence_fixes.csv,9fe909f81b,2026-11-15T18:04:26Z,09f586dd7d63c10e9930b369d89619c4
+geofence_base_9fe909f81b.json,data/geofence_base.json,9fe909f81b,2026-11-15T18:04:26Z,bcbf5f1c86cd3b9654d13315f8ac0dbf

@@ -1,0 +1,19 @@
+wellington 0.05 0.0 done 1 s
+wellington 0.05 0.25 done 2 s
+wellington 0.05 0.5 done 4 s
+wellington 0.05 0.75 done 5 s
+wellington 0.05 1.0 done 6 s
+wellington 0.05 check {'alert_new': 83.16, 'alert_old': 83.16, 'stratified_new': 80.54346666666666, 'stratified_old': 66.32133333333334}
+wellington 0.1 0.0 done 7 s
+wellington 0.1 0.25 done 8 s
+wellington 0.1 0.5 done 9 s
+wellington 0.1 0.75 done 11 s
+wellington 0.1 1.0 done 11 s
+wellington 0.1 check {'alert_new': 83.36, 'alert_old': 83.36, 'stratified_new': 85.19386666666666, 'stratified_old': 73.95519999999999}
+wellington 0.2 0.0 done 13 s
+wellington 0.2 0.25 done 14 s
+wellington 0.2 0.5 done 15 s
+wellington 0.2 0.75 done 17 s
+wellington 0.2 1.0 done 18 s
+wellington 0.2 check {'alert_new': 88.62666666666667, 'alert_old': 88.62666666666667, 'stratified_new': 91.25760000000001, 'stratified_old': 83.5144}
+wellington written 18 s

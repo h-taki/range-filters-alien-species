@@ -1,0 +1,96 @@
+pairs 2128 species 314 countries 174
+2025-08-30 entries 3540
+2025-12-08 entries 3523
+2026-06-02 entries 3523
+2026-06-05 entries 3523
+2026-06-06 entries 3523
+2026-11-05 entries 3522
+2026-11-15 entries 3522
+keys only in 2026-11-05 []
+keys only in 2026-11-15 []
+entries with different rules 2026-11-05 -> 2026-11-15 : 49
+   by class;order: [('mammalia;diprotodontia', 49)]
+   by rank: Counter({'species': 27, 'genus': 14, 'family': 7, 'order': 1})
+==== A. lookup by binomial (Online Resource 1, Geofence versions)
+2025-08-30 species-level entries 2064 binomials with >1 key {}
+2025-12-08 species-level entries 2062 binomials with >1 key {}
+2026-06-02 species-level entries 2062 binomials with >1 key {}
+2026-06-05 species-level entries 2062 binomials with >1 key {}
+2026-06-06 species-level entries 2062 binomials with >1 key {}
+2026-11-05 species-level entries 2061 binomials with >1 key {}
+2026-11-15 species-level entries 2061 binomials with >1 key {}
+2025-08-30 suppressed 1286 of 2128 = 60.43% | binomials of the pairs missing in this version: {}
+2025-12-08 suppressed 1285 of 2128 = 60.39% | binomials of the pairs missing in this version: {}
+2026-06-02 suppressed 1285 of 2128 = 60.39% | binomials of the pairs missing in this version: {}
+2026-06-05 suppressed 1219 of 2128 = 57.28% | binomials of the pairs missing in this version: {}
+2026-06-06 suppressed 1244 of 2128 = 58.46% | binomials of the pairs missing in this version: {}
+2026-11-05 suppressed 1244 of 2128 = 58.46% | binomials of the pairs missing in this version: {}
+2026-11-15 suppressed 1246 of 2128 = 58.55% | binomials of the pairs missing in this version: {}
+==== B. lookup by full key of the 20260609 label
+2025-08-30 suppressed 1153 = 54.18% | pairs whose key is absent from this file: 240
+2025-12-08 suppressed 1285 = 60.39% | pairs whose key is absent from this file: 0
+2026-06-02 suppressed 1285 = 60.39% | pairs whose key is absent from this file: 0
+2026-06-05 suppressed 1219 = 57.28% | pairs whose key is absent from this file: 0
+2026-06-06 suppressed 1244 = 58.46% | pairs whose key is absent from this file: 0
+2026-11-05 suppressed 1244 = 58.46% | pairs whose key is absent from this file: 0
+2026-11-15 suppressed 1246 = 58.55% | pairs whose key is absent from this file: 0
+agreement of A and B for 2026-11-15 : 2128 of 2128
+check: flags stored in the pair table == recomputed for 2026-06-06 : True
+==== C. changes 2026-11-05 -> 2026-11-15
+newly allowed 0 []
+newly suppressed 2
+   by species: [('macropus eugenii', 1), ('macropus parma', 1)]
+   by country: [('NZL', 2)]
+   list: [('NZL', 'macropus eugenii'), ('NZL', 'macropus parma')]
+also 2026-06-06 -> 2026-11-15 : newly allowed 0 newly suppressed 2
+procyon lotor 2026-06-06 pairs 27 suppressed 22 allowed in ['BLZ', 'DEU', 'ESP', 'ITA', 'POL']
+procyon lotor 2026-11-05 pairs 27 suppressed 22 allowed in ['BLZ', 'DEU', 'ESP', 'ITA', 'POL']
+procyon lotor 2026-11-15 pairs 27 suppressed 22 allowed in ['BLZ', 'DEU', 'ESP', 'ITA', 'POL']
+   entry identical 2026-11-05 == 2026-11-15 : True
+ondatra zibethicus 2026-06-06 pairs 44 suppressed 44 allowed in []
+ondatra zibethicus 2026-11-05 pairs 44 suppressed 44 allowed in []
+ondatra zibethicus 2026-11-15 pairs 44 suppressed 44 allowed in []
+   entry identical 2026-11-05 == 2026-11-15 : True
+myocastor coypus 2026-06-06 pairs 52 suppressed 50 allowed in ['DEU', 'USA']
+myocastor coypus 2026-11-05 pairs 52 suppressed 50 allowed in ['DEU', 'USA']
+myocastor coypus 2026-11-15 pairs 52 suppressed 50 allowed in ['DEU', 'USA']
+   entry identical 2026-11-05 == 2026-11-15 : True
+neovison vison 2026-06-06 pairs 35 suppressed 35 allowed in []
+neovison vison 2026-11-05 pairs 35 suppressed 35 allowed in []
+neovison vison 2026-11-15 pairs 35 suppressed 35 allowed in []
+   entry identical 2026-11-05 == 2026-11-15 : True
+nyctereutes procyonoides 2026-06-06 pairs 30 suppressed 23 allowed in ['CZE', 'DEU', 'EST', 'LTU', 'LVA', 'POL', 'RUS']
+nyctereutes procyonoides 2026-11-05 pairs 30 suppressed 23 allowed in ['CZE', 'DEU', 'EST', 'LTU', 'LVA', 'POL', 'RUS']
+nyctereutes procyonoides 2026-11-15 pairs 30 suppressed 23 allowed in ['CZE', 'DEU', 'EST', 'LTU', 'LVA', 'POL', 'RUS']
+   entry identical 2026-11-05 == 2026-11-15 : True
+BEL suppressed/pairs: 2026-06-06 88/105 | 2026-11-05 88/105 | 2026-11-15 88/105 | changed pairs: []
+JPN suppressed/pairs: 2026-06-06 29/39 | 2026-11-05 29/39 | 2026-11-15 29/39 | changed pairs: []
+LUX suppressed/pairs: 2026-06-06 5/8 | 2026-11-05 5/8 | 2026-11-15 5/8 | changed pairs: []
+USA suppressed/pairs: 2026-06-06 9/39 | 2026-11-05 9/39 | 2026-11-15 9/39 | changed pairs: []
+CAN suppressed/pairs: 2026-06-06 2/18 | 2026-11-05 2/18 | 2026-11-15 2/18 | changed pairs: []
+AUS suppressed/pairs: 2026-06-06 7/53 | 2026-11-05 7/53 | 2026-11-15 7/53 | changed pairs: []
+NZL suppressed/pairs: 2026-06-06 17/51 | 2026-11-05 17/51 | 2026-11-15 19/51 | changed pairs: [('macropus eugenii', 'now suppressed'), ('macropus parma', 'now suppressed')]
+GBR suppressed/pairs: 2026-06-06 110/130 | 2026-11-05 110/130 | 2026-11-15 110/130 | changed pairs: []
+DEU suppressed/pairs: 2026-06-06 26/35 | 2026-11-05 26/35 | 2026-11-15 26/35 | changed pairs: []
+FRA suppressed/pairs: 2026-06-06 25/39 | 2026-11-05 25/39 | 2026-11-15 25/39 | changed pairs: []
+ZAF suppressed/pairs: 2026-06-06 23/43 | 2026-11-05 23/43 | 2026-11-15 23/43 | changed pairs: []
+BRA suppressed/pairs: 2026-06-06 7/22 | 2026-11-05 7/22 | 2026-11-15 7/22 | changed pairs: []
+MEX suppressed/pairs: 2026-06-06 13/24 | 2026-11-05 13/24 | 2026-11-15 13/24 | changed pairs: []
+raccoon in LUX suppressed: {'2025-08-30': True, '2025-12-08': True, '2026-06-02': True, '2026-06-05': True, '2026-06-06': True, '2026-11-05': True, '2026-11-15': True}
+raccoon allow list 2026-11-15 : ['BLZ', 'CAN', 'COL', 'CRI', 'DEU', 'ESP', 'GRL', 'GTM', 'HND', 'ITA', 'MEX', 'NIC', 'PAN', 'POL', 'SLV', 'USA'] block: []
+   procyonidae in LUX suppressed: {'2026-06-06': False, '2026-11-05': False, '2026-11-15': False}
+   procyon genus in LUX suppressed: {'2026-06-06': True, '2026-11-05': True, '2026-11-15': True}
+NEW: species suppressed in every country 169 of 314 | countries >=5 pairs 113 suppressed>allowed 73
+NEW: mammals 680 / 1215 birds 566 / 913
+NEW: suppressed pairs whose family is also not allowed: 169 (main text: 161 of 1,244 for 2026-06-06 )
+==== D. manual fixes: allow rules, old file (fetched 2026-11-09) and new file (9fe909f81b)
+fixes_main_20261109 rule lines 18566 allow 294 block 18272 | allow lines excluding labels allowed in >100 countries: 45 [('USA', 30), ('CAN', 14), ('COL', 1)]
+    labels allowed in >100 countries: ['mammalia;rodentia;muridae;rattus;norvegicus']
+    allow rules for countries other than USA/CAN: [('mammalia;artiodactyla;hippopotamidae;hippopotamus;amphibius', 'COL', '')]
+    block rules by rank of label: Counter({'species': 9397, 'genus': 6127, 'family': 2748})
+fixes_9fe909f81b rule lines 18814 allow 294 block 18520 | allow lines excluding labels allowed in >100 countries: 45 [('USA', 30), ('CAN', 14), ('COL', 1)]
+    labels allowed in >100 countries: ['mammalia;rodentia;muridae;rattus;norvegicus']
+    allow rules for countries other than USA/CAN: [('mammalia;artiodactyla;hippopotamidae;hippopotamus;amphibius', 'COL', '')]
+    block rules by rank of label: Counter({'species': 9397, 'genus': 6127, 'family': 2748, 'order': 248})
+fix rules added in new file: 248 [(('mammalia;diprotodontia;;;', 'block'), 248)] | removed: 0
+   added rules, countries NOT blocked for diprotodontia (i.e. kept): ['AUS']

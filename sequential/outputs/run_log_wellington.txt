@@ -1,0 +1,22 @@
+wellington check1 {'n': 13194, 'mass_mismatch': 0, 'max_abs_mass_diff': 0.0, 'reg_pick_mismatch': 0, 'newcomer_mismatch': 0} 0 s
+wellington check2 {"30": {"n": 13194, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 456, "seqs_known_in_paper_but_not_with_evaluated_only": 587, "coverage_site_mean": {"paper": 89.61762244667307, "full_side": 84.37813325470923, "full_strict": 81.68433781061664}, "coverage_site_mean_ge20": {"paper": 97.21713254741039, "full_side": 92.44026256713795, "full_strict": 91.28234292102835}}, "14": {"n": 13194, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 292, "seqs_known_in_paper_but_not_with_evaluated_only": 415, "coverage_site_mean": {"paper": 89.61762244667307, "full_side": 86.12066459688018, "full_strict": 83.57949124777551}, "coverage_site_mean_ge20": {"paper": 97.21713254741039, "full_side": 93.86666112548458, "full_strict": 92.81588826219298}}, "60": {"n": 13194, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 692, "seqs_known_in_paper_but_not_with_evaluated_only": 826, "coverage_site_mean": {"paper": 89.61762244667307, "full_side": 82.15527071940788, "full_strict": 79.72711516582272}, "coverage_site_mean_ge20": {"paper": 97.21713254741039, "full_side": 90.487269058928, "full_strict": 89.37696890589427}}} 1 s
+wellington open loop done 3 s
+wellington min1 30 0.05 done 5 s
+wellington min1 30 0.1 done 8 s
+wellington min1 30 0.2 done 11 s
+wellington min1 14 0.05 done 14 s
+wellington min1 14 0.1 done 18 s
+wellington min1 14 0.2 done 21 s
+wellington min1 60 0.05 done 24 s
+wellington min1 60 0.1 done 26 s
+wellington min1 60 0.2 done 29 s
+wellington carry 30 0.05 done 31 s
+wellington carry 30 0.1 done 34 s
+wellington carry 30 0.2 done 36 s
+wellington carry 14 0.05 done 39 s
+wellington carry 14 0.1 done 41 s
+wellington carry 14 0.2 done 44 s
+wellington carry 60 0.05 done 46 s
+wellington carry 60 0.1 done 48 s
+wellington carry 60 0.2 done 51 s
+wellington written 51 s

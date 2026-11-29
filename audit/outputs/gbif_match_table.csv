@@ -1,0 +1,914 @@
+griis_name,gbif_accepted_key,gbif_species,speciesnet_binomial,gbif_status
+Acanthis flammea,5231630,Acanthis flammea,,ACCEPTED
+Accipiter rufiventris,2480609,Accipiter rufiventris,,ACCEPTED
+Acomys nesiotes,2438261,Acomys nesiotes,,ACCEPTED
+Acridotheres burmannicus,7341615,Acridotheres burmannicus,,ACCEPTED
+Acridotheres cinereus,2489009,Acridotheres cinereus,,ACCEPTED
+Acridotheres cristatellus,2489010,Acridotheres cristatellus,,ACCEPTED
+Acridotheres fuscus,2489006,Acridotheres fuscus,,ACCEPTED
+Acridotheres ginginianus,2489004,Acridotheres ginginianus,,ACCEPTED
+Acridotheres javanicus,5845375,Acridotheres javanicus,,ACCEPTED
+Acridotheres melanopterus,5845376,Acridotheres melanopterus,,ACCEPTED
+Acridotheres tristis,2489005,Acridotheres tristis,acridotheres tristis,ACCEPTED
+Acryllium vulturinum,2473339,Acryllium vulturinum,acryllium vulturinum,ACCEPTED
+Actophilornis africanus,2481853,Actophilornis africanus,,ACCEPTED
+Addax nasomaculatus,2441101,Addax nasomaculatus,,ACCEPTED
+Aegithalos concinnus,2494998,Aegithalos concinnus,,ACCEPTED
+Aegypius monachus,5229165,Aegypius monachus,aegypius monachus,ACCEPTED
+Aepyceros melampus,2441144,Aepyceros melampus,aepyceros melampus,ACCEPTED
+Aethia cristatella,2481295,Aethia cristatella,,ACCEPTED
+Agapornis canus,2479555,Agapornis canus,,ACCEPTED
+Agapornis fischeri,2479544,Agapornis fischeri,,ACCEPTED
+Agapornis lilianae,2479559,Agapornis lilianae,,ACCEPTED
+Agapornis nigrigenis,2479545,Agapornis nigrigenis,,ACCEPTED
+Agapornis personatus,2479553,Agapornis personatus,,ACCEPTED
+Agapornis pullarius,2479546,Agapornis pullarius,,ACCEPTED
+Agapornis roseicollis,9770031,Agapornis roseicollis,,ACCEPTED
+Agelaius phoeniceus,9409198,Agelaius phoeniceus,agelaius phoeniceus,ACCEPTED
+Agropsar sturninus,6100940,Agropsar sturninus,,ACCEPTED
+Aimophila ruficeps,2491961,Aimophila ruficeps,aimophila ruficeps,ACCEPTED
+Aix galericulata,2498388,Aix galericulata,,ACCEPTED
+Aix sponsa,2498387,Aix sponsa,aix sponsa,ACCEPTED
+Alauda arvensis,8077224,Alauda arvensis,,ACCEPTED
+Alces alces,2440940,Alces alces,alces alces,ACCEPTED
+Alcippe brunnea,5231372,Alcippe brunnea,,ACCEPTED
+Alectoris barbara,2474045,Alectoris barbara,,ACCEPTED
+Alectoris chukar,2474029,Alectoris chukar,alectoris chukar,ACCEPTED
+Alectoris graeca,2474055,Alectoris graeca,alectoris graeca,ACCEPTED
+Alectoris melanocephala,5228006,Alectoris melanocephala,,ACCEPTED
+Alectoris rufa,2474051,Alectoris rufa,alectoris rufa,ACCEPTED
+Alectura lathami,5229426,Alectura lathami,alectura lathami,ACCEPTED
+Alisterus scapularis,2479925,Alisterus scapularis,alisterus scapularis,ACCEPTED
+Alopochen aegyptiaca,2498252,Alopochen aegyptiaca,alopochen aegyptiaca,ACCEPTED
+Amadina fasciata,2493707,Amadina fasciata,,ACCEPTED
+Amandava amandava,2493698,Amandava amandava,,ACCEPTED
+Amandava formosa,2493696,Amandava formosa,,ACCEPTED
+Amandava subflava,2493697,Amandava subflava,,ACCEPTED
+Amazona aestiva,2479662,Amazona aestiva,,ACCEPTED
+Amazona amazonica,2479666,Amazona amazonica,,ACCEPTED
+Amazona ochrocephala,2479612,Amazona ochrocephala,,ACCEPTED
+Amazona oratrix,2479646,Amazona oratrix,amazona oratrix,ACCEPTED
+Amazona tucumana,2479629,Amazona tucumana,,ACCEPTED
+Amazona viridigenalis,2479665,Amazona viridigenalis,,ACCEPTED
+Amazonetta brasiliensis,2498411,Amazonetta brasiliensis,,ACCEPTED
+Amblyramphus holosericeus,2484479,Amblyramphus holosericeus,,ACCEPTED
+Ammomanes deserti,2490641,Ammomanes deserti,,ACCEPTED
+Ammoperdix griseogularis,2473732,Ammoperdix griseogularis,,ACCEPTED
+Ammotragus lervia,2441005,Ammotragus lervia,,ACCEPTED
+Anaplectes melanotis,2494106,Anaplectes rubriceps,,SYNONYM
+Anas americana,2498155,Mareca americana,mareca americana,SYNONYM
+Anas aucklandica,2498078,Anas aucklandica,,ACCEPTED
+Anas bahamensis,2498090,Anas bahamensis,,ACCEPTED
+Anas capensis,2498094,Anas capensis,,ACCEPTED
+Anas castanea,2498097,Anas castanea,anas castanea,ACCEPTED
+Anas cyanoptera,9405036,Spatula cyanoptera,,SYNONYM
+Anas discors,9422220,Spatula discors,spatula discors,SYNONYM
+Anas erythrorhyncha,2498064,Anas erythrorhyncha,,ACCEPTED
+Anas falcata,9480191,Mareca falcata,,SYNONYM
+Anas flavirostris,2498065,Anas flavirostris,,ACCEPTED
+Anas formosa,9235549,Sibirionetta formosa,,SYNONYM
+Anas georgica,2498127,Anas georgica,,ACCEPTED
+Anas gibberifrons,2498104,Anas gibberifrons,,ACCEPTED
+Anas gracilis,2498095,Anas gracilis,,ACCEPTED
+Anas hottentota,9496048,Spatula hottentota,,SYNONYM
+Anas laysanensis,2498109,Anas laysanensis,,ACCEPTED
+Anas luzonica,2498108,Anas luzonica,,ACCEPTED
+Anas platalea,9290528,Spatula platalea,,SYNONYM
+Anas platyrhynchos,9761484,Anas platyrhynchos,anas platyrhynchos,ACCEPTED
+Anas poecilorhyncha,9450106,Anas poecilorhyncha,,ACCEPTED
+Anas puna,9583342,Spatula puna,,SYNONYM
+Anas rhynchotis,9288935,Spatula rhynchotis,spatula rhynchotis,SYNONYM
+Anas sibilatrix,9508460,Mareca sibilatrix,,SYNONYM
+Anas superciliosa,2498084,Anas superciliosa,anas superciliosa,ACCEPTED
+Anas undulata,2498156,Anas undulata,,ACCEPTED
+Anas versicolor,9462721,Spatula versicolor,,SYNONYM
+Anastomus lamelligerus,5229411,Anastomus lamelligerus,,ACCEPTED
+Anhinga melanogaster,2482081,Anhinga melanogaster,,ACCEPTED
+Anser anser,2498036,Anser anser,,ACCEPTED
+Anser caerulescens,2498167,Anser caerulescens,,ACCEPTED
+Anser canagicus,2498163,Anser canagicus,,ACCEPTED
+Anser cygnoides,2498034,Anser cygnoides,,ACCEPTED
+Anser fabalis,2498027,Anser fabalis,,ACCEPTED
+Anser indicus,2498035,Anser indicus,,ACCEPTED
+Anser rossi,2498161,Anser rossii,,ACCEPTED
+Anseranas semipalmata,2497981,Anseranas semipalmata,,ACCEPTED
+Anthropoides paradiseus,2474937,Anthropoides paradiseus,anthropoides paradiseus,ACCEPTED
+Anthropoides virgo,2474936,Anthropoides virgo,,ACCEPTED
+Antilope cervicapra,2441065,Antilope cervicapra,,ACCEPTED
+Aplonis panayensis,2489036,Aplonis panayensis,,ACCEPTED
+Apodemus agrarius,2437761,Apodemus agrarius,apodemus agrarius,ACCEPTED
+Apodemus flavicollis,2437756,Apodemus flavicollis,,ACCEPTED
+Apodemus uralensis,2437775,Apodemus uralensis,,ACCEPTED
+Aquila nipalensis,2480513,Aquila nipalensis,aquila nipalensis,ACCEPTED
+Aquila rapax,2480514,Aquila rapax,aquila rapax,ACCEPTED
+Ara ambiguus,5959233,Ara ambiguus,,ACCEPTED
+Ara ararauna,5959231,Ara ararauna,,ACCEPTED
+Ara chloropterus,5959225,Ara chloropterus,,ACCEPTED
+Ara macao,5959227,Ara macao,,ACCEPTED
+Ara militaris,5959230,Ara militaris,,ACCEPTED
+Arachnothera magna,2484659,Arachnothera magna,,ACCEPTED
+Aratinga acuticaudata,2479089,Aratinga acuticaudata,,ACCEPTED
+Aratinga erythrogenys,2479104,Aratinga erythrogenys,,ACCEPTED
+Aratinga finschi,2479105,Aratinga finschi,,ACCEPTED
+Aratinga holochlora,2479146,Aratinga holochlora,,ACCEPTED
+Aratinga leucophthalma,2479115,Aratinga leucophthalma,,ACCEPTED
+Aratinga mitrata,2479153,Aratinga mitrata,,ACCEPTED
+Aratinga nenday,2480102,Nandayus nenday,,SYNONYM
+Aratinga pertinax,2479127,Aratinga pertinax,,ACCEPTED
+Aratinga solstitialis,2479158,Aratinga solstitialis,,ACCEPTED
+Aratinga wagleri,2479159,Aratinga wagleri,,ACCEPTED
+Aratinga weddellii,2479113,Aratinga weddellii,,ACCEPTED
+Ardea alba,9752617,Ardea alba,ardea alba,ACCEPTED
+Ardea goliath,2480927,Ardea goliath,,ACCEPTED
+Ardeola bacchus,2480907,Ardeola bacchus,,ACCEPTED
+Ardeotis arabs,2474904,Ardeotis arabs,,ACCEPTED
+Arvicola amphibius,4265185,Arvicola amphibius,,ACCEPTED
+Atelerix albiventris,2437140,Atelerix albiventris,atelerix albiventris,ACCEPTED
+Atelerix algirus,2437136,Atelerix algirus,,ACCEPTED
+Athene noctua,2497266,Athene noctua,athene noctua,ACCEPTED
+Atlantoxerus getulus,2437470,Atlantoxerus getulus,,ACCEPTED
+Axis axis,2440934,Axis axis,axis axis,ACCEPTED
+Axis porcinus,5220128,Axis porcinus,,ACCEPTED
+Aythya americana,2498263,Aythya americana,,ACCEPTED
+Aythya baeri,2498260,Aythya baeri,,ACCEPTED
+Aythya collaris,2498264,Aythya collaris,aythya collaris,ACCEPTED
+Aythya novaeseelandiae,2498262,Aythya novaeseelandiae,,ACCEPTED
+Aythya valisineria,2498256,Aythya valisineria,,ACCEPTED
+Babax lanceolatus,2493149,Babax lanceolatus,,ACCEPTED
+Balearica pavonina,5228232,Balearica pavonina,,ACCEPTED
+Balearica regulorum,5228229,Balearica regulorum,balearica regulorum,ACCEPTED
+Bambusicola thoracicus,5227939,Bambusicola thoracicus,bambusicola thoracicus,ACCEPTED
+Barnardius zonarius,2479720,Barnardius zonarius,barnardius zonarius,ACCEPTED
+Bison bison,2441176,Bison bison,bison bison,ACCEPTED
+Bison bonasus,2441184,Bison bonasus,bison bonasus,ACCEPTED
+Bombycilla japonica,2484608,Bombycilla japonica,,ACCEPTED
+Bos indicus,4262587,Bos taurus,,SYNONYM
+Bos javanicus,2441027,Bos javanicus,bos javanicus,ACCEPTED
+Bos taurus,2441022,Bos taurus,bos taurus,ACCEPTED
+Boselaphus tragocamelus,2441133,Boselaphus tragocamelus,boselaphus tragocamelus,ACCEPTED
+Bostrychia hagedash,5229203,Bostrychia hagedash,bostrychia hagedash,ACCEPTED
+Branta bernicla,5232446,Branta bernicla,,ACCEPTED
+Branta canadensis,5232437,Branta canadensis,branta canadensis,ACCEPTED
+Branta hutchinsii,5232452,Branta hutchinsii,,ACCEPTED
+Branta leucopsis,5232464,Branta leucopsis,,ACCEPTED
+Branta sandvicensis,5232445,Branta sandvicensis,,ACCEPTED
+Brotogeris chiriri,2479583,Brotogeris chiriri,,ACCEPTED
+Brotogeris cyanoptera,2479576,Brotogeris cyanoptera,,ACCEPTED
+Brotogeris versicolurus,2479582,Brotogeris versicolurus,,ACCEPTED
+Bubalus bubalis,7422937,Bubalus bubalis,bubalus bubalis,ACCEPTED
+Bubo africanus,5959111,Bubo africanus,,ACCEPTED
+Bubo bubo,5959092,Bubo bubo,bubo bubo,ACCEPTED
+Bubo magellanicus,5959144,Bubo magellanicus,,ACCEPTED
+Bubo scandiacus,5959143,Bubo scandiacus,,ACCEPTED
+Bubo virginianus,5959118,Bubo virginianus,bubo virginianus,ACCEPTED
+Bubulcus ibis,2480830,Bubulcus ibis,bubulcus ibis,ACCEPTED
+Bucephala albeola,2498329,Bucephala albeola,bucephala albeola,ACCEPTED
+Bucephala islandica,2498325,Bucephala islandica,,ACCEPTED
+Buceros bicornis,2476012,Buceros bicornis,,ACCEPTED
+Bucorvus abyssinicus,2476042,Bucorvus abyssinicus,,ACCEPTED
+Bucorvus leadbeateri,2476041,Bucorvus leadbeateri,bucorvus leadbeateri,ACCEPTED
+Bufalus bufalis,7422937,Bubalus bubalis,bubalus bubalis,ACCEPTED
+Burhinus superciliaris,2482096,Burhinus superciliaris,,ACCEPTED
+Buteo auguralis,2480568,Buteo auguralis,,ACCEPTED
+Buteo jamaicensis,2480542,Buteo jamaicensis,buteo jamaicensis,ACCEPTED
+Buteo lineatus,2480529,Buteo lineatus,buteo lineatus,ACCEPTED
+Buteo regalis,2480566,Buteo regalis,buteo regalis,ACCEPTED
+Bycanistes brevis,5228450,Bycanistes brevis,bycanistes brevis,ACCEPTED
+Cacatua alba,2479870,Cacatua alba,cacatua alba,ACCEPTED
+Cacatua galerita,2479888,Cacatua galerita,cacatua galerita,ACCEPTED
+Cacatua goffiniana,2479886,Cacatua goffiniana,,ACCEPTED
+Cacatua roseicapilla,2479598,Eolophus roseicapilla,eolophus roseicapilla,SYNONYM
+Cacatua sulphurea,2479893,Cacatua sulphurea,cacatua sulphurea,ACCEPTED
+Cairina moschata,9751099,Cairina moschata,cairina moschata,ACCEPTED
+Callipepla californica,5228080,Callipepla californica,callipepla californica,ACCEPTED
+Callithrix geoffroyi,5219539,Callithrix geoffroyi,,ACCEPTED
+Callithrix jacchus,5219542,Callithrix jacchus,callithrix jacchus,ACCEPTED
+Callithrix penicillata,5219541,Callithrix penicillata,,ACCEPTED
+Callocephalon fimbriatum,2480030,Callocephalon fimbriatum,,ACCEPTED
+Callonetta leucophrys,2498384,Callonetta leucophrys,,ACCEPTED
+Callosciurus erythraeus,2437394,Callosciurus erythraeus,callosciurus erythraeus,ACCEPTED
+Callosciurus finlaysonii,2437399,Callosciurus finlaysonii,callosciurus finlaysonii,ACCEPTED
+Callosciurus prevostii,2437397,Callosciurus prevostii,callosciurus prevostii,ACCEPTED
+Calyptorhynchus banksii,2480108,Calyptorhynchus banksii,,ACCEPTED
+Camelus dromedarius,9055455,Camelus dromedarius,camelus dromedarius,ACCEPTED
+Canis aureus,5219219,Canis aureus,canis aureus,ACCEPTED
+Canis lupus,5219173,Canis lupus,canis lupus,ACCEPTED
+Canis procyonoides,2434552,Nyctereutes procyonoides,nyctereutes procyonoides,SYNONYM
+Capra hircus,2441056,Capra hircus,,ACCEPTED
+Capra ibex,2441055,Capra ibex,capra ibex,ACCEPTED
+Capra nubiana,2441049,Capra nubiana,capra nubiana,ACCEPTED
+Capra pyrenaica,2441054,Capra pyrenaica,,ACCEPTED
+Capreolus capreolus,5220126,Capreolus capreolus,capreolus capreolus,ACCEPTED
+Capreolus pygargus,5220127,Capreolus pygargus,,ACCEPTED
+Caracara cheriway,8991514,Caracara plancus,caracara cheriway,SYNONYM
+Caracara plancus,2480989,Caracara plancus,caracara plancus,ACCEPTED
+Cardinalis cardinalis,2490384,Cardinalis cardinalis,cardinalis cardinalis,ACCEPTED
+Carduelis carduelis,2494686,Carduelis carduelis,carduelis carduelis,ACCEPTED
+Carpodacus roseus,2494514,Carpodacus roseus,,ACCEPTED
+Carpodacus sibiricus,7690055,Carpodacus sibiricus,,ACCEPTED
+Castor canadensis,2439838,Castor canadensis,castor canadensis,ACCEPTED
+Castor fiber,4409131,Castor fiber,castor fiber,ACCEPTED
+Casuarius casuarius,5231783,Casuarius casuarius,,ACCEPTED
+Cathartes aura,2481930,Cathartes aura,cathartes aura,ACCEPTED
+Catreus wallichii,5227753,Catreus wallichii,,ACCEPTED
+Cavia porcellus,5219702,Cavia porcellus,,ACCEPTED
+Cercopithecus mona,5219566,Cercopithecus mona,cercopithecus mona,ACCEPTED
+Cereopsis novaehollandiae,5232432,Cereopsis novaehollandiae,,ACCEPTED
+Cervus elaphus,2440958,Cervus elaphus,cervus elaphus,ACCEPTED
+Cervus nippon,2440954,Cervus nippon,cervus nippon,ACCEPTED
+Ceryle rudis,2475679,Ceryle rudis,,ACCEPTED
+Chaetophractus villosus,2440816,Chaetophractus villosus,,ACCEPTED
+Chaimarrornis leucocephalus,2492482,Chaimarrornis leucocephalus,,ACCEPTED
+Chalcomitra senegalensis,7340870,Chalcomitra senegalensis,,ACCEPTED
+Charmosyna papou,2479745,Charmosyna papou,,ACCEPTED
+Charmosyna placentis,2479761,Charmosyna placentis,,ACCEPTED
+Chen caerulescens,2498167,Anser caerulescens,,SYNONYM
+Chen canagica,2498163,Anser canagicus,,SYNONYM
+Chen rossii,2498161,Anser rossii,,SYNONYM
+Chenonetta jubata,2498046,Chenonetta jubata,chenonetta jubata,ACCEPTED
+Chinchilla lanigera,5219944,Chinchilla lanigera,,ACCEPTED
+Chionis albus,5789302,Chionis albus,,ACCEPTED
+Chloephaga melanoptera,5232422,Chloephaga melanoptera,,ACCEPTED
+Chloephaga picta,5232428,Chloephaga picta,,ACCEPTED
+Chloephaga poliocephala,5232423,Chloephaga poliocephala,,ACCEPTED
+Chloephaga rubidiceps,5232427,Chloephaga rubidiceps,,ACCEPTED
+Chloris ambigua,6101014,Chloris ambigua,,ACCEPTED
+Chloris chloris,5845582,Chloris chloris,,ACCEPTED
+Chloris sinica,6101015,Chloris sinica,,ACCEPTED
+Chloris spinoides,6101013,Chloris spinoides,,ACCEPTED
+Chlorocebus aethiops,2436566,Chlorocebus aethiops,,ACCEPTED
+Chlorocebus sabaeus,4267116,Chlorocebus sabaeus,,ACCEPTED
+Chroicocephalus cirrocephalus,6065820,Chroicocephalus cirrocephalus,,ACCEPTED
+Chroicocephalus hartlaubii,6065817,Chroicocephalus hartlaubii,,ACCEPTED
+Chrysolophus amherstiae,5228033,Chrysolophus amherstiae,chrysolophus amherstiae,ACCEPTED
+Chrysolophus pictus,5228034,Chrysolophus pictus,chrysolophus pictus,ACCEPTED
+Chrysomus icterocephalus,2484103,Chrysomus icterocephalus,,ACCEPTED
+Ciconia abdimii,2481915,Ciconia abdimii,,ACCEPTED
+Ciconia boyciana,2481916,Ciconia boyciana,,ACCEPTED
+Cinnyricinclus leucogaster,2489057,Cinnyricinclus leucogaster,,ACCEPTED
+Cinnyris asiaticus,7340608,Cinnyris asiaticus,,ACCEPTED
+Cinnyris osea,7340679,Cinnyris osea,cinnyris osea,ACCEPTED
+Cinnyris venustus,7340636,Cinnyris venustus,,ACCEPTED
+Civettictis civetta,2434634,Civettictis civetta,civettictis civetta,ACCEPTED
+Coereba flaveola,2493744,Coereba flaveola,coereba flaveola,ACCEPTED
+Colinus virginianus,9791464,Colinus virginianus,colinus virginianus,ACCEPTED
+Colius striatus,5229467,Colius striatus,,ACCEPTED
+Columba guinea,5231817,Columba guinea,,ACCEPTED
+Columba livia,2495414,Columba livia,columba livia,ACCEPTED
+Columbina cruziana,2495891,Columbina cruziana,,ACCEPTED
+Columbina passerina,2495869,Columbina passerina,columbina passerina,ACCEPTED
+Copsychus saularis,2492680,Copsychus saularis,copsychus saularis,ACCEPTED
+Coracias abyssinicus,2475373,Coracias abyssinicus,,ACCEPTED
+Coracias benghalensis,2475379,Coracias benghalensis,,ACCEPTED
+Coracias caudatus,2475360,Coracias caudatus,coracias caudatus,ACCEPTED
+Coragyps atratus,2481942,Coragyps atratus,coragyps atratus,ACCEPTED
+Corvus albicollis,2482478,Corvus albicollis,corvus albicollis,ACCEPTED
+Corvus albus,2482519,Corvus albus,,ACCEPTED
+Corvus frugilegus,2482513,Corvus frugilegus,corvus frugilegus,ACCEPTED
+Corvus macrorhynchos,2482487,Corvus macrorhynchos,corvus macrorhynchos,ACCEPTED
+Corvus splendens,2482499,Corvus splendens,,ACCEPTED
+Coscoroba coscoroba,2498288,Coscoroba coscoroba,,ACCEPTED
+Coturnix chinensis,8082581,Synoicus chinensis,,SYNONYM
+Coturnix coturnix,2474156,Coturnix coturnix,,ACCEPTED
+Coturnix japonica,2474162,Coturnix japonica,,ACCEPTED
+Creatophora cinerea,2489016,Creatophora cinerea,,ACCEPTED
+Cricetomys gambianus,2438550,Cricetomys gambianus,cricetomys gambianus,ACCEPTED
+Cricetus cricetus,2438704,Cricetus cricetus,,ACCEPTED
+Crinifer zonurus,2475212,Crinifer zonurus,,ACCEPTED
+Crithagra frontalis,6100975,Crithagra frontalis,,ACCEPTED
+Crithagra gularis,6100998,Crithagra gularis,,ACCEPTED
+Crithagra leucopygia,6100990,Crithagra leucopygia,,ACCEPTED
+Crithagra mozambica,6100996,Crithagra mozambica,,ACCEPTED
+Crocidura dsinezumi,2435532,Crocidura dsinezumi,,ACCEPTED
+Crocidura leucodon,2435723,Crocidura leucodon,,ACCEPTED
+Crocidura russula,2435654,Crocidura russula,,ACCEPTED
+Crocidura suaveolens,2435687,Crocidura suaveolens,,ACCEPTED
+Crossoptilon auritum,2474099,Crossoptilon auritum,crossoptilon auritum,ACCEPTED
+Crossoptilon mantchuricum,2474098,Crossoptilon mantchuricum,,ACCEPTED
+Cryptospiza reichenovii,2493691,Cryptospiza reichenovii,,ACCEPTED
+Cuniculus paca,4263039,Cuniculus paca,cuniculus paca,ACCEPTED
+Cursorius cursor,2480740,Cursorius cursor,,ACCEPTED
+Cyanochen cyanoptera,2498380,Cyanochen cyanoptera,,ACCEPTED
+Cyanocitta cristata,2482593,Cyanocitta cristata,cyanocitta cristata,ACCEPTED
+Cyanocorax chrysops,2482575,Cyanocorax chrysops,cyanocorax chrysops,ACCEPTED
+Cyanoliseus patagonus,2479529,Cyanoliseus patagonus,,ACCEPTED
+Cyanopica cooki,5844936,Cyanopica cooki,cyanopica cooki,ACCEPTED
+Cyanopica cyanus,7341881,Cyanopica cyanus,cyanopica cyanus,ACCEPTED
+Cyanoramphus auriceps,5229105,Cyanoramphus auriceps,,ACCEPTED
+Cyanoramphus novaezelandiae,5229110,Cyanoramphus novaezelandiae,,ACCEPTED
+Cygnus atractus,2498344,Cygnus atratus,cygnus atratus,SYNONYM
+Cygnus atratus,2498344,Cygnus atratus,cygnus atratus,ACCEPTED
+Cygnus buccinator,2498345,Cygnus buccinator,,ACCEPTED
+Cygnus columbianus,2498338,Cygnus columbianus,,ACCEPTED
+Cygnus melancoryphus,2498335,Cygnus melancoryphus,,ACCEPTED
+Cygnus olor,2498343,Cygnus olor,cygnus olor,ACCEPTED
+Cynomys ludovicianus,2437232,Cynomys ludovicianus,cynomys ludovicianus,ACCEPTED
+Dacelo novaeguineae,2475648,Dacelo novaeguineae,dacelo novaeguineae,ACCEPTED
+Dama dama,5220136,Dama dama,dama dama,ACCEPTED
+Dasyprocta leporina,2437577,Dasyprocta leporina,dasyprocta leporina,ACCEPTED
+Dasyprocta mexicana,2437584,Dasyprocta mexicana,,ACCEPTED
+Dasyprocta punctata,2437576,Dasyprocta punctata,dasyprocta punctata,ACCEPTED
+Dasypus novemcinctus,2440779,Dasypus novemcinctus,dasypus novemcinctus,ACCEPTED
+Dendrocitta vagabunda,2482451,Dendrocitta vagabunda,,ACCEPTED
+Dendrocopos medius,8773033,Dendrocoptes medius,,SYNONYM
+Dendrocopos syriacus,2478031,Dendrocopos syriacus,,ACCEPTED
+Dendrocygna arborea,2498406,Dendrocygna arborea,,ACCEPTED
+Dendrocygna arcuata,2498398,Dendrocygna arcuata,,ACCEPTED
+Dendrocygna autumnalis,2498393,Dendrocygna autumnalis,dendrocygna autumnalis,ACCEPTED
+Dendrocygna bicolor,2498402,Dendrocygna bicolor,,ACCEPTED
+Dendrocygna eytoni,2498405,Dendrocygna eytoni,,ACCEPTED
+Dendrocygna javanica,2498404,Dendrocygna javanica,,ACCEPTED
+Dendrocygna viduata,2498396,Dendrocygna viduata,,ACCEPTED
+Desmana moschata,2436117,Desmana moschata,,ACCEPTED
+Diceros bicornis,5220111,Diceros bicornis,diceros bicornis,ACCEPTED
+Didelphis marsupialis,2439920,Didelphis marsupialis,didelphis marsupialis,ACCEPTED
+Diuca diuca,2491645,Diuca diuca,,ACCEPTED
+Dolichotis patagonum,2437619,Dolichotis patagonum,,ACCEPTED
+Dromaius novaehollandiae,2495134,Dromaius novaehollandiae,dromaius novaehollandiae,ACCEPTED
+Dryocopus martius,2477872,Dryocopus martius,dryocopus martius,ACCEPTED
+Eclectus roratus,2480075,Eclectus roratus,,ACCEPTED
+Ectopistes migratorius,2495898,Ectopistes migratorius,,ACCEPTED
+Egretta gularis,2480898,Egretta gularis,,ACCEPTED
+Egretta novaehollandiae,2480897,Egretta novaehollandiae,egretta novaehollandiae,ACCEPTED
+Elanoides forficatus,2480461,Elanoides forficatus,,ACCEPTED
+Elaphurus davidianus,2440938,Elaphurus davidianus,,ACCEPTED
+Eliomys quercinus,2439683,Eliomys quercinus,eliomys quercinus,ACCEPTED
+Emberiza bruniceps,2491521,Emberiza bruniceps,,ACCEPTED
+Emberiza cioides,2491538,Emberiza cioides,,ACCEPTED
+Emberiza cirlus,7626513,Emberiza cirlus,,ACCEPTED
+Emberiza citrinella,2491534,Emberiza citrinella,,ACCEPTED
+Emberiza elegans,2491475,Emberiza elegans,,ACCEPTED
+Emberiza rutila,2491517,Emberiza rutila,,ACCEPTED
+Entomyzon cyanotis,2487049,Entomyzon cyanotis,entomyzon cyanotis,ACCEPTED
+Eophona migratoria,2494146,Eophona migratoria,,ACCEPTED
+Eophona personata,2494143,Eophona personata,,ACCEPTED
+Eos bornea,2479486,Eos bornea,,ACCEPTED
+Eos reticulata,2479484,Eos reticulata,,ACCEPTED
+Ephippiorhynchus senegalensis,2481904,Ephippiorhynchus senegalensis,,ACCEPTED
+Eptesicus serotinus,2432359,Eptesicus serotinus,,ACCEPTED
+Equus africanus,5787168,Equus africanus,equus africanus,ACCEPTED
+Equus asinus,2440891,Equus asinus,equus asinus,ACCEPTED
+Equus burchelli,8561892,Equus quagga,,SYNONYM
+Equus caballus,2440886,Equus caballus,equus caballus,ACCEPTED
+Erinaceus amurensis,5219617,Erinaceus amurensis,,ACCEPTED
+Erinaceus europaeus,5219616,Erinaceus europaeus,erinaceus europaeus,ACCEPTED
+Erinaceus roumanicus,5219618,Erinaceus roumanicus,,ACCEPTED
+Erythrocebus patas,2436548,Erythrocebus patas,erythrocebus patas,ACCEPTED
+Erythrura gouldiae,5789080,Erythrura gouldiae,,ACCEPTED
+Estrilda astrild,2493660,Estrilda astrild,,ACCEPTED
+Estrilda caerulescens,2493661,Estrilda caerulescens,,ACCEPTED
+Estrilda melpoda,2493669,Estrilda melpoda,,ACCEPTED
+Estrilda rhodopyga,2493654,Estrilda rhodopyga,,ACCEPTED
+Estrilda rufibarba,2493659,Estrilda rufibarba,,ACCEPTED
+Estrilda troglodytes,2493662,Estrilda troglodytes,,ACCEPTED
+Eudocimus albus,5229205,Eudocimus albus,eudocimus albus,ACCEPTED
+Eudocimus ruber,5229204,Eudocimus ruber,,ACCEPTED
+Eudyptes moseleyi,4352338,Eudyptes moseleyi,,ACCEPTED
+Euodice cantans,7340335,Euodice cantans,,ACCEPTED
+Euodice malabarica,5789082,Euodice malabarica,,ACCEPTED
+Euphagus carolinensis,2484184,Euphagus carolinus,euphagus carolinus,SYNONYM
+Euplectes afer,2494097,Euplectes afer,,ACCEPTED
+Euplectes albonotatus,2494091,Euplectes albonotatus,,ACCEPTED
+Euplectes ardens,2494098,Euplectes ardens,,ACCEPTED
+Euplectes axillaris,2494092,Euplectes axillaris,,ACCEPTED
+Euplectes diadematus,2494093,Euplectes diadematus,,ACCEPTED
+Euplectes franciscanus,2494086,Euplectes franciscanus,,ACCEPTED
+Euplectes gierowii,2494100,Euplectes gierowii,,ACCEPTED
+Euplectes hordeaceus,2494101,Euplectes hordeaceus,,ACCEPTED
+Euplectes jacksoni,2494089,Euplectes jacksoni,,ACCEPTED
+Euplectes macroura,7340811,Euplectes macroura,,ACCEPTED
+Euplectes nigroventris,2494102,Euplectes nigroventris,,ACCEPTED
+Euplectes orix,2494088,Euplectes orix,,ACCEPTED
+Euplectes progne,2494090,Euplectes progne,,ACCEPTED
+Eutamias sibiricus,2437450,Tamias sibiricus,eutamias sibiricus,SYNONYM
+Falco ardosiaceus,2481031,Falco ardosiaceus,,ACCEPTED
+Falco biarmicus,8014966,Falco biarmicus,,ACCEPTED
+Falco cherrug,2481034,Falco cherrug,,ACCEPTED
+Falco fasciinucha,2480997,Falco fasciinucha,,ACCEPTED
+Falco jugger,2480999,Falco jugger,,ACCEPTED
+Falco mexicanus,2481000,Falco mexicanus,falco mexicanus,ACCEPTED
+Falco pelegrinoides,9568608,Falco peregrinus,,SYNONYM
+Falco rusticolus,8069880,Falco rusticolus,,ACCEPTED
+Falco sparverius,9685907,Falco sparverius,falco sparverius,ACCEPTED
+Falco subniger,2481020,Falco subniger,,ACCEPTED
+Felis catus,2435035,Felis catus,felis catus,ACCEPTED
+Felis chaus,2435066,Felis chaus,felis chaus,ACCEPTED
+Felis silvestris,7964291,Felis silvestris,felis silvestris,ACCEPTED
+Ficedula albicollis,2492601,Ficedula albicollis,,ACCEPTED
+Ficedula strophiata,5231282,Ficedula strophiata,,ACCEPTED
+Forpus coelestis,2479087,Forpus coelestis,,ACCEPTED
+Forpus passerinus,2479081,Forpus passerinus,,ACCEPTED
+Forpus xanthopterygius,2479075,Forpus xanthopterygius,,ACCEPTED
+Foudia madagascariensis,2494077,Foudia madagascariensis,,ACCEPTED
+Francolinus erckelii,2473861,Pternistis erckelii,,SYNONYM
+Francolinus francolinus,5227919,Francolinus francolinus,,ACCEPTED
+Francolinus leucoscepus,8759579,Pternistis leucoscepus,,SYNONYM
+Francolinus pondicerianus,11273070,Ortygornis pondicerianus,,SYNONYM
+Fringilla coelebs,2494422,Fringilla coelebs,fringilla coelebs,ACCEPTED
+Funambulus pennantii,2437243,Funambulus pennantii,,ACCEPTED
+Gallinula mortierii,9003282,Gallinula mortierii,,ACCEPTED
+Gallirallus australis,2474535,Gallirallus australis,,ACCEPTED
+Gallus gallus,9326020,Gallus gallus,gallus gallus,ACCEPTED
+Gallus sonneratii,5227765,Gallus sonneratii,gallus sonneratii,ACCEPTED
+Garrulax albogularis,2493453,Garrulax albogularis,,ACCEPTED
+Garrulax canorus,2493479,Garrulax canorus,,ACCEPTED
+Garrulax cineraceus,2493441,Garrulax cineraceus,,ACCEPTED
+Garrulax leucolophus,2493447,Garrulax leucolophus,garrulax leucolophus,ACCEPTED
+Garrulax ocellatus,2493472,Garrulax ocellatus,,ACCEPTED
+Garrulax pectoralis,2493462,Garrulax pectoralis,garrulax pectoralis,ACCEPTED
+Garrulax perspicillatus,2493455,Garrulax perspicillatus,,ACCEPTED
+Garrulax sannio,2493450,Garrulax sannio,,ACCEPTED
+Geokichla citrina,6100882,Geokichla citrina,geokichla citrina,ACCEPTED
+Geokichla erythronota,6100872,Geokichla erythronota,,ACCEPTED
+Geopelia cuneata,2495494,Geopelia cuneata,geopelia cuneata,ACCEPTED
+Geopelia humeralis,2495487,Geopelia humeralis,geopelia humeralis,ACCEPTED
+Geopelia placida,2495495,Geopelia placida,geopelia placida,ACCEPTED
+Geopelia striata,2495486,Geopelia striata,,ACCEPTED
+Geophaps plumifera,2495395,Geophaps plumifera,geophaps plumifera,ACCEPTED
+Geronticus eremita,2480770,Geronticus eremita,,ACCEPTED
+Giraffa camelopardalis,2441205,Giraffa camelopardalis,giraffa camelopardalis,ACCEPTED
+Glis glis,5706486,Glis glis,glis glis,ACCEPTED
+Gracula religiosa,2488999,Gracula religiosa,,ACCEPTED
+Gracupica contra,7341597,Gracupica contra,,ACCEPTED
+Gracupica nigricollis,5845390,Gracupica nigricollis,,ACCEPTED
+Grallina cyanoleuca,2486655,Grallina cyanoleuca,grallina cyanoleuca,ACCEPTED
+Grus antigone,2474945,Grus antigone,,ACCEPTED
+Grus grus,2474950,Grus grus,grus grus,ACCEPTED
+Grus japonensis,2474944,Grus japonensis,,ACCEPTED
+Grus leucogeranus,2474961,Grus leucogeranus,,ACCEPTED
+Grus vipio,2474942,Grus vipio,,ACCEPTED
+Gymnorhina tibicen,2489450,Gymnorhina tibicen,gymnorhina tibicen,ACCEPTED
+Gymnoris superciliaris,6100969,Gymnoris superciliaris,,ACCEPTED
+Gyps africanus,9487001,Gyps africanus,,ACCEPTED
+Gyps bengalensis,2480383,Gyps bengalensis,,ACCEPTED
+Gyps fulvus,2480389,Gyps fulvus,gyps fulvus,ACCEPTED
+Gyps rueppellii,2480384,Gyps rueppellii,,ACCEPTED
+Haemorhous mexicanus,8323485,Haemorhous mexicanus,haemorhous mexicanus,ACCEPTED
+Haliaeetus leucocephalus,2480446,Haliaeetus leucocephalus,haliaeetus leucocephalus,ACCEPTED
+Haliaeetus leucoryphus,2480453,Haliaeetus leucoryphus,,ACCEPTED
+Haliaeetus pelagicus,2480445,Haliaeetus pelagicus,,ACCEPTED
+Haliaeetus vocifer,2480454,Haliaeetus vocifer,,ACCEPTED
+Hemiechinus auritus,2437125,Hemiechinus auritus,hemiechinus auritus,ACCEPTED
+Hemitragus jemlahicus,5220174,Hemitragus jemlahicus,,ACCEPTED
+Hemixos castanonotus,2486187,Hemixos castanonotus,,ACCEPTED
+Hemixos flavala,2486188,Hemixos flavala,,ACCEPTED
+Herpestes auropunctatus,6164088,Herpestes javanicus,urva auropunctata,SYNONYM
+Herpestes edwardsi,2434286,Herpestes edwardsi,herpestes edwardsii,ACCEPTED
+Herpestes javanicus,2434271,Herpestes javanicus,urva javanica,ACCEPTED
+Heteronetta atricapilla,2497999,Heteronetta atricapilla,,ACCEPTED
+Heterophasia capistrata,2493392,Heterophasia capistrata,,ACCEPTED
+Himantopus mexicanus,5229128,Himantopus mexicanus,himantopus mexicanus,ACCEPTED
+Hippolais olivetorum,2493219,Hippolais olivetorum,,ACCEPTED
+Hippopotamus amphibius,2441247,Hippopotamus amphibius,hippopotamus amphibius,ACCEPTED
+Hippotragus equinus,2441030,Hippotragus equinus,hippotragus equinus,ACCEPTED
+Histrionicus histrionicus,2498224,Histrionicus histrionicus,,ACCEPTED
+Hoplopterus armatus,5229136,Vanellus armatus,,SYNONYM
+Hydrochoerus hydrochaeris,5786666,Hydrochoerus hydrochaeris,hydrochoerus hydrochaeris,ACCEPTED
+Hydropotes inermis,2440931,Hydropotes inermis,hydropotes inermis,ACCEPTED
+Hypsipetes leucocephalus,5230300,Hypsipetes leucocephalus,,ACCEPTED
+Hystrix indica,5219884,Hystrix indica,hystrix indica,ACCEPTED
+Icterus graceannae,5229929,Icterus graceannae,,ACCEPTED
+Icterus pectoralis,5229910,Icterus pectoralis,,ACCEPTED
+Iduna rama,5739357,Iduna rama,,ACCEPTED
+Ixobrychus sinensis,2480848,Ixobrychus sinensis,,ACCEPTED
+Junco hyemalis,9362842,Junco hyemalis,junco hyemalis,ACCEPTED
+Kobus ellipsiprymnus,5220160,Kobus ellipsiprymnus,kobus ellipsiprymnus,ACCEPTED
+Kobus leche,5220162,Kobus leche,,ACCEPTED
+Kobus vardonii,5220163,Kobus vardonii,kobus vardonii,ACCEPTED
+Lagonosticta rhodopareia,2493683,Lagonosticta rhodopareia,,ACCEPTED
+Lagonosticta senegala,2493680,Lagonosticta senegala,,ACCEPTED
+Lagopus lagopus,2473421,Lagopus lagopus,lagopus lagopus,ACCEPTED
+Lama glama,5220190,Lama glama,lama glama,ACCEPTED
+Lamprotornis chalybaeus,2489071,Lamprotornis chalybaeus,lamprotornis chalybaeus,ACCEPTED
+Lamprotornis nitens,2489073,Lamprotornis nitens,,ACCEPTED
+Lamprotornis purpureus,2489080,Lamprotornis purpureus,,ACCEPTED
+Lamprotornis regius,5845381,Lamprotornis regius,,ACCEPTED
+Lamprotornis splendidus,2489089,Lamprotornis splendidus,,ACCEPTED
+Lamprotornis superbus,2489075,Lamprotornis superbus,lamprotornis superbus,ACCEPTED
+Larus novaehollandiae,7192427,Chroicocephalus novaehollandiae,,SYNONYM
+Leiothrix argentauris,5231397,Leiothrix argentauris,leiothrix argentauris,ACCEPTED
+Leiothrix lutea,5231398,Leiothrix lutea,,ACCEPTED
+Leipoa ocellata,2482152,Leipoa ocellata,,ACCEPTED
+Lemur catta,2436412,Lemur catta,,ACCEPTED
+Leontopithecus chrysomelas,2436481,Leontopithecus chrysomelas,,ACCEPTED
+Leptoptilos crumenifer,9772663,Leptoptilos crumenifer,,ACCEPTED
+Leptoptilos crumeniferus,2481946,Leptoptilos crumeniferus,,ACCEPTED
+Lepus capensis,2436736,Lepus capensis,lepus capensis,ACCEPTED
+Lepus corsicanus,2436789,Lepus corsicanus,lepus corsicanus,ACCEPTED
+Lepus europaeus,7952072,Lepus europaeus,lepus europaeus,ACCEPTED
+Lepus granatensis,2436790,Lepus granatensis,lepus granatensis,ACCEPTED
+Lepus nigricollis,2436825,Lepus nigricollis,lepus nigricollis,ACCEPTED
+Lepus timidus,2436756,Lepus timidus,lepus timidus,ACCEPTED
+Leucopsar rothschildi,2489068,Leucopsar rothschildi,,ACCEPTED
+Leucosarcia melanoleuca,2495910,Leucosarcia melanoleuca,leucosarcia melanoleuca,ACCEPTED
+Lonchura atricapilla,2493623,Lonchura atricapilla,,ACCEPTED
+Lonchura castaneothorax,2493615,Lonchura castaneothorax,,ACCEPTED
+Lonchura cucullata,2493624,Lonchura cucullata,,ACCEPTED
+Lonchura ferruginosa,2493605,Lonchura ferruginosa,,ACCEPTED
+Lonchura hunsteini,2493611,Lonchura hunsteini,,ACCEPTED
+Lonchura leucogastroides,2493622,Lonchura leucogastroides,,ACCEPTED
+Lonchura maja,2493599,Lonchura maja,,ACCEPTED
+Lonchura malacca,2493626,Lonchura malacca,,ACCEPTED
+Lonchura oryzivora,4845776,Lonchura oryzivora,,ACCEPTED
+Lonchura punctulata,2493598,Lonchura punctulata,,ACCEPTED
+Lonchura striata,2493618,Lonchura striata,,ACCEPTED
+Lophodytes cucullatus,2498408,Lophodytes cucullatus,lophodytes cucullatus,ACCEPTED
+Lophonetta specularioides,2498294,Lophonetta specularioides,,ACCEPTED
+Lophura leucomelanos,5227993,Lophura leucomelanos,,ACCEPTED
+Lophura nycthemera,5227966,Lophura nycthemera,lophura nycthemera,ACCEPTED
+Lophura swinhoii,5227984,Lophura swinhoii,,ACCEPTED
+Lynx lynx,2435240,Lynx lynx,lynx lynx,ACCEPTED
+Macaca arctoides,2436605,Macaca arctoides,macaca arctoides,ACCEPTED
+Macaca cyclopis,2436615,Macaca cyclopis,,ACCEPTED
+Macaca fascicularis,2436603,Macaca fascicularis,macaca fascicularis,ACCEPTED
+Macaca fuscata,2436608,Macaca fuscata,,ACCEPTED
+Macaca mulatta,2436604,Macaca mulatta,macaca mulatta,ACCEPTED
+Macaca nemestrina,2436611,Macaca nemestrina,macaca nemestrina,ACCEPTED
+Macaca nigra,2436616,Macaca nigra,,ACCEPTED
+Macrocephalon maleo,2482154,Macrocephalon maleo,,ACCEPTED
+Macropus dorsalis,5219980,Macropus dorsalis,macropus dorsalis,ACCEPTED
+Macropus eugenii,5219989,Macropus eugenii,macropus eugenii,ACCEPTED
+Macropus parma,5219984,Macropus parma,macropus parma,ACCEPTED
+Macropus rufogriseus,2440196,Macropus rufogriseus,macropus rufogriseus,ACCEPTED
+Madoqua kirkii,2441001,Madoqua kirkii,madoqua kirkii,ACCEPTED
+Malacorhynchus membranaceus,5232435,Malacorhynchus membranaceus,,ACCEPTED
+Mareca falcata,9480191,Mareca falcata,,ACCEPTED
+Mareca sibilatrix,9508460,Mareca sibilatrix,,ACCEPTED
+Marmaronetta angustirostris,2498390,Marmaronetta angustirostris,,ACCEPTED
+Marmota bobak,2437375,Marmota bobak,,ACCEPTED
+Marmota camtschatica,2437376,Marmota camtschatica,,ACCEPTED
+Marmota marmota,2437377,Marmota marmota,marmota marmota,ACCEPTED
+Martes foina,5218887,Martes foina,martes foina,ACCEPTED
+Martes zibellina,5218826,Martes zibellina,,ACCEPTED
+Megalaima lineata,7934047,Psilopogon lineatus,,SYNONYM
+Melanerpes carolinus,2478106,Melanerpes carolinus,melanerpes carolinus,ACCEPTED
+Melanitta perspicillata,2498246,Melanitta perspicillata,,ACCEPTED
+Melanocorypha mongolica,2490610,Melanocorypha mongolica,,ACCEPTED
+Meleagris gallopavo,9606290,Meleagris gallopavo,meleagris gallopavo,ACCEPTED
+Melierax metabates,2480733,Melierax metabates,,ACCEPTED
+Melopsittacus undulatus,2479798,Melopsittacus undulatus,melopsittacus undulatus,ACCEPTED
+Melospiza melodia,2492196,Melospiza melodia,melospiza melodia,ACCEPTED
+Mephitis mephitis,5219380,Mephitis mephitis,mephitis mephitis,ACCEPTED
+Meriones tamariscinus,5219727,Meriones tamariscinus,,ACCEPTED
+Meriones unguiculatus,5219721,Meriones unguiculatus,,ACCEPTED
+Merops apiaster,2475443,Merops apiaster,merops apiaster,ACCEPTED
+Merops bullockoides,2475445,Merops bullockoides,,ACCEPTED
+Merops nubicus,2475396,Merops nubicus,,ACCEPTED
+Merops philippinus,2475452,Merops philippinus,,ACCEPTED
+Mesocricetus auratus,2438482,Mesocricetus auratus,,ACCEPTED
+Mesocricetus raddei,2438481,Mesocricetus raddei,,ACCEPTED
+Micromys minutus,5219833,Micromys minutus,,ACCEPTED
+Microtus arvalis,2438606,Microtus arvalis,microtus arvalis,ACCEPTED
+Microtus levis,4265013,Microtus levis,,ACCEPTED
+Microtus oeconomus,2438635,Microtus oeconomus,,ACCEPTED
+Minla cyanouroptera,2493355,Minla cyanouroptera,,ACCEPTED
+Minla strigula,2493357,Minla strigula,,ACCEPTED
+Mirafra javanica,2490585,Mirafra javanica,,ACCEPTED
+Molothrus ater,2484391,Molothrus ater,molothrus ater,ACCEPTED
+Molothrus bonariensis,2484396,Molothrus bonariensis,molothrus bonariensis,ACCEPTED
+Motacilla citreola,2490307,Motacilla citreola,,ACCEPTED
+Muntiacus reeversi,2440946,Muntiacus reevesi,muntiacus reevesi,ACCEPTED
+Muntiacus reevesi,2440946,Muntiacus reevesi,muntiacus reevesi,ACCEPTED
+Mus musculus,7429082,Mus musculus,mus musculus,ACCEPTED
+Muscardinus avellanarius,2439658,Muscardinus avellanarius,,ACCEPTED
+Muscicapa thalassina,7341536,Eumyias thalassinus,,SYNONYM
+Musophaga violacea,2475215,Musophaga violacea,,ACCEPTED
+Mustela erminea,5219019,Mustela erminea,mustela erminea,ACCEPTED
+Mustela eversmanii,5219057,Mustela eversmanii,,ACCEPTED
+Mustela furo,5218913,Mustela putorius,,SYNONYM
+Mustela lutreola,5219007,Mustela lutreola,,ACCEPTED
+Mustela nivalis,5218987,Mustela nivalis,mustela nivalis,ACCEPTED
+Mustela putorius,5218911,Mustela putorius,mustela putorius,ACCEPTED
+Mustela sibirica,5218972,Mustela sibirica,mustela sibirica,ACCEPTED
+Mustela vison,5218823,Mustela vison,neovison vison,ACCEPTED
+Mycerobas affinis,2494407,Mycerobas affinis,,ACCEPTED
+Mycerobas carnipes,2494402,Mycerobas carnipes,,ACCEPTED
+Mycerobas icterioides,2494408,Mycerobas icterioides,,ACCEPTED
+Mycteria ibis,2481936,Mycteria ibis,,ACCEPTED
+Mycteria leucocephala,2481938,Mycteria leucocephala,,ACCEPTED
+Myiopsitta monachus,2479407,Myiopsitta monachus,,ACCEPTED
+Myiopsitta monarchus,2479407,Myiopsitta monachus,,ACCEPTED
+Myocaster coypus,4264680,Myocastor coypus,myocastor coypus,SYNONYM
+Myocastor coypus,4264680,Myocastor coypus,myocastor coypus,ACCEPTED
+Myodes glareolus,5706764,Myodes glareolus,,ACCEPTED
+Myodes rutilus,5706762,Myodes rutilus,,ACCEPTED
+Nandayus nenday,2480102,Nandayus nenday,,ACCEPTED
+Nasua nasua,2433536,Nasua nasua,nasua nasua,ACCEPTED
+Necrosyrtes monachus,2480715,Necrosyrtes monachus,,ACCEPTED
+Nectarinia tacazze,5230037,Nectarinia tacazze,,ACCEPTED
+Neochen jubata,2498320,Neochen jubata,neochen jubata,ACCEPTED
+Neochmia ruficauda,2493739,Neochmia ruficauda,,ACCEPTED
+Neophema pulchella,2479509,Neophema pulchella,neophema pulchella,ACCEPTED
+Neotragus moschatus,2441071,Neotragus moschatus,nesotragus moschatus,ACCEPTED
+Neovison vison,5218823,Mustela vison,neovison vison,SYNONYM
+Nesoenas picturatus,5788470,Nesoenas picturatus,nesoenas picturatus,ACCEPTED
+Netta erythrophthalma,2498177,Netta erythrophthalma,,ACCEPTED
+Netta peposaca,2498181,Netta peposaca,,ACCEPTED
+Nettapus auritus,2498313,Nettapus auritus,,ACCEPTED
+Nettapus coromandelianus,2498310,Nettapus coromandelianus,,ACCEPTED
+Ninox connivens,2497798,Ninox connivens,,ACCEPTED
+Nipponia nippon,2480810,Nipponia nippon,,ACCEPTED
+Numida meleagris,2473341,Numida meleagris,numida meleagris,ACCEPTED
+Nyctereutes procyonoides,2434552,Nyctereutes procyonoides,nyctereutes procyonoides,ACCEPTED
+Nymphicus hollandicus,2479977,Nymphicus hollandicus,nymphicus hollandicus,ACCEPTED
+Octodon degus,5219900,Octodon degus,,ACCEPTED
+Ocyphaps lophotes,2495190,Ocyphaps lophotes,ocyphaps lophotes,ACCEPTED
+Odocoileus hemionus,2440974,Odocoileus hemionus,odocoileus hemionus,ACCEPTED
+Odocoileus virginianus,2440965,Odocoileus virginianus,odocoileus virginianus,ACCEPTED
+Oena capensis,2495342,Oena capensis,,ACCEPTED
+Ondatra zibethicus,5219858,Ondatra zibethicus,ondatra zibethicus,ACCEPTED
+Onychognathus morio,5230739,Onychognathus morio,,ACCEPTED
+Onychognathus nabouroup,5230735,Onychognathus nabouroup,,ACCEPTED
+Onychognathus tristramii,5230734,Onychognathus tristramii,,ACCEPTED
+Oreortyx picta,2474320,Oreortyx pictus,oreortyx pictus,ACCEPTED
+Oriolus auratus,2488960,Oriolus auratus,,ACCEPTED
+Oriolus chinensis,9750846,Oriolus chinensis,,ACCEPTED
+Oriolus larvatus,2488966,Oriolus larvatus,,ACCEPTED
+Oriolus xanthornus,2488963,Oriolus xanthornus,,ACCEPTED
+Orthopsittaca manilata,2479446,Orthopsittaca manilata,,ACCEPTED
+Oryctolagus cuniculus,2436940,Oryctolagus cuniculus,oryctolagus cuniculus,ACCEPTED
+Oryx dammah,5220165,Oryx dammah,,ACCEPTED
+Oryx gazella,5220166,Oryx gazella,oryx gazella,ACCEPTED
+Otaria flavescens,5218774,Otaria byronia,,SYNONYM
+Otus asio,2497415,Megascops asio,megascops asio,SYNONYM
+Ovibos moschatus,2441108,Ovibos moschatus,,ACCEPTED
+Ovis ammon,2441122,Ovis ammon,ovis ammon,ACCEPTED
+Ovis aries,2441110,Ovis aries,ovis aries,ACCEPTED
+Oxyura ferruginea,5232468,Oxyura ferruginea,,ACCEPTED
+Oxyura jamaicensis,2498305,Oxyura jamaicensis,,ACCEPTED
+Oxyura leucocephala,2498302,Oxyura leucocephala,,ACCEPTED
+Oxyura maccoa,5232470,Oxyura maccoa,,ACCEPTED
+Oxyura vittata,5232469,Oxyura vittata,,ACCEPTED
+Paguma larvata,2434654,Paguma larvata,paguma larvata,ACCEPTED
+Paludipasser locustella,7340452,Paludipasser locustella,,ACCEPTED
+Panthera leo,5219404,Panthera leo,panthera leo,ACCEPTED
+Panthera tigris,5219416,Panthera tigris,panthera tigris,ACCEPTED
+Papio hamadryas,5219586,Papio hamadryas,,ACCEPTED
+Parabuteo unicinctus,2480410,Parabuteo unicinctus,parabuteo unicinctus,ACCEPTED
+Parantechinus apicalis,2435446,Parantechinus apicalis,,ACCEPTED
+Paroaria coronata,2492081,Paroaria coronata,,ACCEPTED
+Passer castanopterus,5231192,Passer castanopterus,,ACCEPTED
+Passer domesticus,5231190,Passer domesticus,passer domesticus,ACCEPTED
+Passer euchlorus,5231207,Passer euchlorus,,ACCEPTED
+Passer luteus,5231210,Passer luteus,,ACCEPTED
+Passer montanus,5231198,Passer montanus,,ACCEPTED
+Passerella iliaca,2491872,Passerella iliaca,passerella iliaca,ACCEPTED
+Passerina amoena,5230861,Passerina amoena,,ACCEPTED
+Passerina caerulea,5230862,Passerina caerulea,passerina caerulea,ACCEPTED
+Passerina ciris,5230852,Passerina ciris,,ACCEPTED
+Passerina cyanea,2490327,Passerina cyanea,,ACCEPTED
+Passerina leclancherii,5230870,Passerina leclancherii,,ACCEPTED
+Passerina versicolor,5230855,Passerina versicolor,,ACCEPTED
+Pavo cristatus,9451184,Pavo cristatus,pavo cristatus,ACCEPTED
+Pavo muticus,2473599,Pavo muticus,pavo muticus,ACCEPTED
+Pelecanus conspicillatus,5229156,Pelecanus conspicillatus,,ACCEPTED
+Pelecanus crispus,2480353,Pelecanus crispus,,ACCEPTED
+Pelecanus onocrotalus,2480350,Pelecanus onocrotalus,,ACCEPTED
+Pelecanus rufescens,2480352,Pelecanus rufescens,,ACCEPTED
+Perameles gunnii,5219455,Perameles gunnii,,ACCEPTED
+Perdix dauurica,5227956,Perdix dauurica,,ACCEPTED
+Perdix perdix,2473958,Perdix perdix,perdix perdix,ACCEPTED
+Periparus venustulus,2487872,Periparus venustulus,,ACCEPTED
+Petrogale penicillata,2440113,Petrogale penicillata,petrogale penicillata,ACCEPTED
+Phacochoerus africanus,2441212,Phacochoerus africanus,phacochoerus africanus,ACCEPTED
+Phalacrocorax auritus,2481875,Phalacrocorax auritus,phalacrocorax auritus,ACCEPTED
+Phalacrocorax carbo,2481890,Phalacrocorax carbo,,ACCEPTED
+Phalcoboenus australis,2481091,Phalcoboenus australis,,ACCEPTED
+Phalcoboenus megalopterus,2481092,Phalcoboenus megalopterus,,ACCEPTED
+Phascolarctos cinereus,2440012,Phascolarctos cinereus,phascolarctos cinereus,ACCEPTED
+Phasianus colchicus,9752149,Phasianus colchicus,phasianus colchicus,ACCEPTED
+Phasianus versicolor,5227775,Phasianus versicolor,,ACCEPTED
+Pheucticus chrysopeplus,2490495,Pheucticus chrysopeplus,,ACCEPTED
+Pheucticus ludovicianus,2490494,Pheucticus ludovicianus,,ACCEPTED
+Pheucticus melanocephalus,2490487,Pheucticus melanocephalus,pheucticus melanocephalus,ACCEPTED
+Phodopus sungorus,2437845,Phodopus sungorus,,ACCEPTED
+Phoebastria albatrus,2481385,Phoebastria albatrus,,ACCEPTED
+Phoeniconaias minor,2481104,Phoeniconaias minor,,ACCEPTED
+Phoenicopterus chilensis,2481110,Phoenicopterus chilensis,,ACCEPTED
+Phoenicopterus roseus,4352332,Phoenicopterus roseus,,ACCEPTED
+Phoenicopterus ruber,9691034,Phoenicopterus ruber,,ACCEPTED
+Phoenicurus auroreus,5231223,Phoenicurus auroreus,,ACCEPTED
+Phoenicurus erythrogastrus,7340976,Phoenicurus erythrogastrus,,ACCEPTED
+Pica pica,5229490,Pica pica,pica pica,ACCEPTED
+Pipilo maculatus,9709230,Pipilo maculatus,pipilo maculatus,ACCEPTED
+Pipistrellus kuhlii,5218464,Pipistrellus kuhlii,,ACCEPTED
+Platalea alba,2480800,Platalea alba,,ACCEPTED
+Platycercus adscitus,2479308,Platycercus adscitus,platycercus adscitus,ACCEPTED
+Platycercus elegans,2479311,Platycercus elegans,platycercus elegans,ACCEPTED
+Platycercus eximius,2479329,Platycercus eximius,platycercus eximius,ACCEPTED
+Platycercus icterotis,2479320,Platycercus icterotis,platycercus icterotis,ACCEPTED
+Platycercus venustus,2479323,Platycercus venustus,,ACCEPTED
+Plectropterus gambensis,5232465,Plectropterus gambensis,,ACCEPTED
+Plegadis ridgwayi,2480772,Plegadis ridgwayi,,ACCEPTED
+Ploceus aurantius,2494028,Ploceus aurantius,,ACCEPTED
+Ploceus benghalensis,2494022,Ploceus benghalensis,,ACCEPTED
+Ploceus castaneiceps,2494025,Ploceus castaneiceps,,ACCEPTED
+Ploceus cucullatus,2494058,Ploceus cucullatus,,ACCEPTED
+Ploceus galbula,2494029,Ploceus galbula,,ACCEPTED
+Ploceus intermedius,2494014,Ploceus intermedius,,ACCEPTED
+Ploceus jacksoni,2494066,Ploceus jacksoni,,ACCEPTED
+Ploceus manyar,2494036,Ploceus manyar,,ACCEPTED
+Ploceus melanocephalus,2494070,Ploceus melanocephalus,,ACCEPTED
+Ploceus philippinus,2494056,Ploceus philippinus,,ACCEPTED
+Ploceus rubiginosus,2494071,Ploceus rubiginosus,,ACCEPTED
+Ploceus subaureus,2494012,Ploceus subaureus,,ACCEPTED
+Ploceus velatus,2494015,Ploceus velatus,,ACCEPTED
+Ploceus vitellinus,2494057,Ploceus vitellinus,,ACCEPTED
+Pluvianus aegyptius,2480762,Pluvianus aegyptius,,ACCEPTED
+Poephila acuticauda,5231425,Poephila acuticauda,poephila acuticauda,ACCEPTED
+Poephila guttata,2493633,Taeniopygia guttata,,SYNONYM
+Poicephalus cryptoxanthus,2479955,Poicephalus cryptoxanthus,,ACCEPTED
+Poicephalus robustus,2479958,Poicephalus robustus,,ACCEPTED
+Poicephalus senegalus,2479964,Poicephalus senegalus,,ACCEPTED
+Polysticta stelleri,5232431,Polysticta stelleri,,ACCEPTED
+Polytelis alexandrae,2479497,Polytelis alexandrae,,ACCEPTED
+Polytelis anthopeplus,2479498,Polytelis anthopeplus,,ACCEPTED
+Polytelis swainsonii,2479501,Polytelis swainsonii,,ACCEPTED
+Porphyrio alleni,4408502,Porphyrio alleni,,ACCEPTED
+Porphyrio porphyrio,2474416,Porphyrio porphyrio,porphyrio porphyrio,ACCEPTED
+Prinia flaviventris,2492765,Prinia flaviventris,,ACCEPTED
+Prionailurus bengalensis,2434903,Prionailurus bengalensis,prionailurus bengalensis,ACCEPTED
+Procavia capensis,5219598,Procavia capensis,procavia capensis,ACCEPTED
+Procyon cancrivorus,9518324,Procyon cancrivorus,procyon cancrivorus,ACCEPTED
+Procyon lotor,5218786,Procyon lotor,procyon lotor,ACCEPTED
+Prunella modularis,5231763,Prunella modularis,,ACCEPTED
+Psephotus haematonotus,2480089,Psephotus haematonotus,,ACCEPTED
+Psittacula alexandri,5229045,Psittacula alexandri,,ACCEPTED
+Psittacula cyanocephala,5229044,Psittacula cyanocephala,,ACCEPTED
+Psittacula derbiana,5229072,Psittacula derbiana,,ACCEPTED
+Psittacula eupatria,5229055,Psittacula eupatria,,ACCEPTED
+Psittacula finschii,5229034,Psittacula finschii,,ACCEPTED
+Psittacula krameri,2479226,Psittacula krameri,,ACCEPTED
+Psittacula roseata,5229062,Psittacula roseata,,ACCEPTED
+Psittacus erithacus,2480181,Psittacus erithacus,,ACCEPTED
+Pterocles alchata,2480204,Pterocles alchata,,ACCEPTED
+Pteromys volans,2437258,Pteromys volans,,ACCEPTED
+Pteronetta hartlaubii,2498054,Pteronetta hartlaubii,,ACCEPTED
+Pycnonotus aurigaster,2486121,Pycnonotus aurigaster,,ACCEPTED
+Pycnonotus barbatus,2486147,Pycnonotus barbatus,,ACCEPTED
+Pycnonotus cafer,2486131,Pycnonotus cafer,,ACCEPTED
+Pycnonotus goiavier,2486144,Pycnonotus goiavier,,ACCEPTED
+Pycnonotus jocosus,2486151,Pycnonotus jocosus,,ACCEPTED
+Pycnonotus leucogenys,2486129,Pycnonotus leucogenys,,ACCEPTED
+Pycnonotus leucotis,2486132,Pycnonotus leucotis,,ACCEPTED
+Pycnonotus melanicterus,2486145,Pycnonotus melanicterus,,ACCEPTED
+Pycnonotus sinensis,2486150,Pycnonotus sinensis,,ACCEPTED
+Pycnonotus xanthorrhous,2486130,Pycnonotus xanthorrhous,,ACCEPTED
+Pyrrhocorax graculus,2482553,Pyrrhocorax graculus,pyrrhocorax graculus,ACCEPTED
+Pyrrhula erythaca,2494536,Pyrrhula erythaca,,ACCEPTED
+Pyrrhura perlata,2479851,Pyrrhura perlata,,ACCEPTED
+Pyrrhura rupicola,2479813,Pyrrhura rupicola,,ACCEPTED
+Quelea erythrops,2493988,Quelea erythrops,,ACCEPTED
+Quelea quelea,2493987,Quelea quelea,,ACCEPTED
+Quiscalus major,2484133,Quiscalus major,quiscalus major,ACCEPTED
+Quiscalus quiscula,2484155,Quiscalus quiscula,quiscalus quiscula,ACCEPTED
+Ramphastos toco,2478765,Ramphastos toco,ramphastos toco,ACCEPTED
+Ramphastos vitellinus,2478782,Ramphastos vitellinus,ramphastos vitellinus,ACCEPTED
+Rangifer tarandus,5220114,Rangifer tarandus,rangifer tarandus,ACCEPTED
+Rattus exulans,2439244,Rattus exulans,rattus exulans,ACCEPTED
+Rattus norvegicus,2439261,Rattus norvegicus,rattus norvegicus,ACCEPTED
+Rattus rattus,2439270,Rattus rattus,rattus rattus,ACCEPTED
+Rattus tanezumi,2439262,Rattus tanezumi,rattus tanezumi,ACCEPTED
+Rhea americana,2495165,Rhea americana,rhea americana,ACCEPTED
+Rhea pennata,2495160,Rhea pennata,,ACCEPTED
+Rhodospiza obsoleta,2494787,Rhodospiza obsoleta,,ACCEPTED
+Rhynchotus rufescens,2477464,Rhynchotus rufescens,rhynchotus rufescens,ACCEPTED
+Rousettus aegyptiacus,2432953,Rousettus aegyptiacus,,ACCEPTED
+Rupicapra rupicapra,5220170,Rupicapra rupicapra,rupicapra rupicapra,ACCEPTED
+Rusa marianna,7261388,Rusa marianna,,ACCEPTED
+Rusa timorensis,4262397,Rusa timorensis,rusa timorensis,ACCEPTED
+Rusa unicolor,7261386,Rusa unicolor,rusa unicolor,ACCEPTED
+Saimiri sciureus,2436661,Saimiri sciureus,saimiri sciureus,ACCEPTED
+Sapajus apella,7477334,Sapajus apella,sapajus macrocephalus,ACCEPTED
+Sarcophilus harrisii,2435451,Sarcophilus harrisii,,ACCEPTED
+Sarkidiornis melanotos,2498001,Sarkidiornis melanotos,,ACCEPTED
+Sciurus anomalus,8243249,Sciurus anomalus,sciurus anomalus,ACCEPTED
+Sciurus aureogaster,5219663,Sciurus aureogaster,sciurus aureogaster,ACCEPTED
+Sciurus carolinensis,5219681,Sciurus carolinensis,sciurus carolinensis,ACCEPTED
+Sciurus granatensis,5219666,Sciurus granatensis,sciurus granatensis,ACCEPTED
+Sciurus niger,5219683,Sciurus niger,sciurus niger,ACCEPTED
+Sciurus stramineus,5219690,Sciurus stramineus,sciurus stramineus,ACCEPTED
+Sciurus vulgaris,8211070,Sciurus vulgaris,sciurus vulgaris,ACCEPTED
+Scopus umbretta,5229154,Scopus umbretta,,ACCEPTED
+Serinus canaria,2494303,Serinus canaria,,ACCEPTED
+Serinus canicollis,5231530,Serinus canicollis,,ACCEPTED
+Serinus pusillus,2494194,Serinus pusillus,,ACCEPTED
+Sialia sialis,2490941,Sialia sialis,sialia sialis,ACCEPTED
+Sibirionetta formosa,9235549,Sibirionetta formosa,,ACCEPTED
+Sicalis flaveola,2491862,Sicalis flaveola,,ACCEPTED
+Sinosuthora webbiana,6100921,Sinosuthora webbiana,,ACCEPTED
+Sousa plumbea,2440506,Sousa plumbea,,ACCEPTED
+Spatula cyanoptera,9345027,Spatula cyanoptera,spatula cyanoptera,ACCEPTED
+Spermophaga haematina,2493640,Spermophaga haematina,,ACCEPTED
+Spermophilus fulvus,2437306,Spermophilus fulvus,,ACCEPTED
+Spermophilus major,2437320,Spermophilus major,,ACCEPTED
+Spermophilus pygmaeus,2437322,Spermophilus pygmaeus,,ACCEPTED
+Spheniscus magellanicus,5229385,Spheniscus magellanicus,,ACCEPTED
+Spinus notatus,7341794,Spinus notatus,,ACCEPTED
+Spinus tristis,5231640,Spinus tristis,,ACCEPTED
+Spizaetus melanoleucus,5788513,Spizaetus melanoleucus,spizaetus melanoleucus,ACCEPTED
+Spizixos semitorques,2486222,Spizixos semitorques,,ACCEPTED
+Spodiopsar cineraceus,6100944,Spodiopsar cineraceus,,ACCEPTED
+Spodiopsar sericeus,6100945,Spodiopsar sericeus,,ACCEPTED
+Starnoenas cyanocephala,2496135,Starnoenas cyanocephala,,ACCEPTED
+Streptopelia bitorquata,2495720,Streptopelia bitorquata,,ACCEPTED
+Streptopelia chinensis,6101224,Spilopelia chinensis,spilopelia chinensis,SYNONYM
+Streptopelia decaocto,2495696,Streptopelia decaocto,streptopelia decaocto,ACCEPTED
+Streptopelia lugens,2495699,Streptopelia lugens,streptopelia lugens,ACCEPTED
+Streptopelia risoria,2495688,Streptopelia roseogrisea,,SYNONYM
+Streptopelia roseogrisea,2495688,Streptopelia roseogrisea,,ACCEPTED
+Streptopelia senegalensis,6101223,Spilopelia senegalensis,spilopelia senegalensis,SYNONYM
+Streptopelia tranquebarica,2495691,Streptopelia tranquebarica,,ACCEPTED
+Strix nebulosa,2497522,Strix nebulosa,,ACCEPTED
+Strix rufipes,2497562,Strix rufipes,,ACCEPTED
+Struthio camelus,2495150,Struthio camelus,struthio camelus,ACCEPTED
+Sturnella bellicosa,2484251,Sturnella bellicosa,,ACCEPTED
+Sturnia malabarica,7341580,Sturnia malabarica,,ACCEPTED
+Sturnia pagodarum,6100941,Sturnia pagodarum,,ACCEPTED
+Sturnia sinensis,6091856,Sturnia sinensis,,ACCEPTED
+Sturnus vulgaris,9809229,Sturnus vulgaris,sturnus vulgaris,ACCEPTED
+Suncus etruscus,2435506,Suncus etruscus,,ACCEPTED
+Suncus murinus,2435520,Suncus murinus,suncus murinus,ACCEPTED
+Suricata suricatta,2434126,Suricata suricatta,suricata suricatta,ACCEPTED
+Sus scrofa,7705930,Sus scrofa,sus scrofa,ACCEPTED
+Sylvilagus floridanus,2436886,Sylvilagus floridanus,sylvilagus floridanus,ACCEPTED
+Syrmaticus reevesii,2473477,Syrmaticus reevesii,syrmaticus reevesii,ACCEPTED
+Syrmaticus soemmerringii,2473484,Syrmaticus soemmerringii,,ACCEPTED
+Tadorna cana,2498010,Tadorna cana,,ACCEPTED
+Tadorna ferruginea,2498015,Tadorna ferruginea,,ACCEPTED
+Tadorna radjah,9647688,Radjah radjah,,SYNONYM
+Tadorna tadornoides,2498007,Tadorna tadornoides,tadorna tadornoides,ACCEPTED
+Tadorna variegata,2498011,Tadorna variegata,,ACCEPTED
+Taeniopygia guttata,2493633,Taeniopygia guttata,,ACCEPTED
+Tamias sibiricus,2437450,Tamias sibiricus,eutamias sibiricus,ACCEPTED
+Tamias striatus,2437438,Tamias striatus,tamias striatus,ACCEPTED
+Tamiasciurus hudsonicus,2437282,Tamiasciurus hudsonicus,tamiasciurus hudsonicus,ACCEPTED
+Tamiops swinhoei,2437262,Tamiops swinhoei,tamiops swinhoei,ACCEPTED
+Tanygnathus lucionensis,5229074,Tanygnathus lucionensis,,ACCEPTED
+Tanygnathus sumatranus,5229086,Tanygnathus sumatranus,,ACCEPTED
+Tauraco persa,2475243,Tauraco persa,,ACCEPTED
+Taurotragus derbianus,5220168,Taurotragus derbianus,,ACCEPTED
+Taurotragus oryx,5220167,Taurotragus oryx,tragelaphus oryx,ACCEPTED
+Tenrec ecaudatus,5218435,Tenrec ecaudatus,tenrec ecaudatus,ACCEPTED
+Terathopius ecaudatus,2480377,Terathopius ecaudatus,terathopius ecaudatus,ACCEPTED
+Tetrao urogallus,2473577,Tetrao urogallus,tetrao urogallus,ACCEPTED
+Tetraogallus himalayensis,2473455,Tetraogallus himalayensis,,ACCEPTED
+Thalassornis leuconotus,2498229,Thalassornis leuconotus,,ACCEPTED
+Theristicus caudatus,2480790,Theristicus caudatus,theristicus caudatus,ACCEPTED
+Theristicus melanopis,2480786,Theristicus melanopis,,ACCEPTED
+Thraupis episcopus,2488602,Thraupis episcopus,,ACCEPTED
+Threskiornis aethiopicus,2480764,Threskiornis aethiopicus,,ACCEPTED
+Threskiornis molucca,2480765,Threskiornis molucca,threskiornis moluccus,ACCEPTED
+Threskiornis spinicollis,2480766,Threskiornis spinicollis,,ACCEPTED
+Tiaris bicolor,9426540,Melanospiza bicolor,,SYNONYM
+Tityra cayana,2486483,Tityra cayana,,ACCEPTED
+Tragelaphus eurycerus,5220180,Tragelaphus eurycerus,tragelaphus eurycerus,ACCEPTED
+Tragelaphus imberbis,5220177,Tragelaphus imberbis,tragelaphus imberbis,ACCEPTED
+Tragelaphus spekii,5220179,Tragelaphus spekii,tragelaphus spekii,ACCEPTED
+Tragelaphus strepsiceros,5220183,Tragelaphus strepsiceros,tragelaphus strepsiceros,ACCEPTED
+Tragopan temminckii,2473544,Tragopan temminckii,tragopan temminckii,ACCEPTED
+Treron bicinctus,2495776,Treron bicinctus,,ACCEPTED
+Trichoglossus haematodus,2479686,Trichoglossus haematodus,,ACCEPTED
+Trichosurus vulpecula,2440254,Trichosurus vulpecula,trichosurus vulpecula,ACCEPTED
+Trochalopteron erythrocephalum,6101120,Trochalopteron erythrocephalum,,ACCEPTED
+Trochalopteron formosum,6101130,Trochalopteron formosum,,ACCEPTED
+Trochalopteron milnei,6101137,Trochalopteron milnei,trochalopteron milnei,ACCEPTED
+Turdus dissimilis,2490789,Turdus dissimilis,turdus dissimilis,ACCEPTED
+Turdus kessleri,2490747,Turdus kessleri,,ACCEPTED
+Turdus merula,2490719,Turdus merula,turdus merula,ACCEPTED
+Turdus philomelos,7901064,Turdus philomelos,turdus philomelos,ACCEPTED
+Tympanuchus cupido,2473510,Tympanuchus cupido,,ACCEPTED
+Tympanuchus pallidicinctus,2473529,Tympanuchus pallidicinctus,,ACCEPTED
+Tyto alba,2497921,Tyto alba,tyto alba,ACCEPTED
+Uraeginthus angolensis,2493726,Uraeginthus angolensis,,ACCEPTED
+Uraeginthus bengalus,2493723,Uraeginthus bengalus,,ACCEPTED
+Uraeginthus cyanocephalus,2493725,Uraeginthus cyanocephalus,,ACCEPTED
+Urocissa caerulea,2482421,Urocissa caerulea,,ACCEPTED
+Urocissa erythroryncha,6100962,Urocissa erythroryncha,urocissa erythroryncha,ACCEPTED
+Urva javanica,2434271,Herpestes javanicus,urva javanica,SYNONYM
+Vanellus armatus,5229136,Vanellus armatus,,ACCEPTED
+Vanellus chilensis,5229146,Vanellus chilensis,,ACCEPTED
+Vanellus miles,5229134,Vanellus miles,vanellus miles,ACCEPTED
+Vanellus spinosus,5229142,Vanellus spinosus,,ACCEPTED
+Vicugna pacos,7515593,Vicugna pacos,,ACCEPTED
+Vicugna vicugna,5220192,Vicugna vicugna,,ACCEPTED
+Vidua chalybeata,2484613,Vidua chalybeata,,ACCEPTED
+Vidua macroura,2484628,Vidua macroura,,ACCEPTED
+Vidua paradisaea,2484626,Vidua paradisaea,,ACCEPTED
+Vidua regia,2484627,Vidua regia,,ACCEPTED
+Vini peruviana,2480018,Vini peruviana,,ACCEPTED
+Vireo altiloquus,2487463,Vireo altiloquus,,ACCEPTED
+Viverricula indica,2434600,Viverricula indica,viverricula indica,ACCEPTED
+Vulpes corsac,5219293,Vulpes corsac,vulpes corsac,ACCEPTED
+Vulpes lagopus,5219303,Vulpes lagopus,,ACCEPTED
+Vulpes vulpes,5219243,Vulpes vulpes,vulpes vulpes,ACCEPTED
+Wallabia bicolor,2440149,Wallabia bicolor,wallabia bicolor,ACCEPTED
+Yuhina diademata,2493182,Yuhina diademata,,ACCEPTED
+Zonotrichia capensis,5231103,Zonotrichia capensis,zonotrichia capensis,ACCEPTED
+Zosterops capensis,9483893,Zosterops capensis,,ACCEPTED
+Zosterops erythropleurus,2489345,Zosterops erythropleurus,,ACCEPTED
+Zosterops japonicus,9300456,Zosterops japonicus,,ACCEPTED
+Zosterops lateralis,2489396,Zosterops lateralis,zosterops lateralis,ACCEPTED
+Zosterops luteus,2489373,Zosterops luteus,,ACCEPTED
+Zosterops palpebrosus,2489362,Zosterops palpebrosus,,ACCEPTED
+Zosterops poliogastrus,7341633,Zosterops poliogastrus,,ACCEPTED

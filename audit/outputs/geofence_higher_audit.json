@@ -1,0 +1,5025 @@
+{
+ "n_countries": 249,
+ "n_species_labels": 2020,
+ "n_higher_labels": 404,
+ "higher_allowed_in_all_countries": [
+  "acanthizidae family",
+  "accipiter species",
+  "accipitridae family",
+  "accipitriformes order",
+  "alectoris species",
+  "anas species",
+  "anatidae family",
+  "anseriformes order",
+  "apodemus species",
+  "apodidae family",
+  "arborophila species",
+  "ardeidae family",
+  "artiodactyla order",
+  "artiodactyla order",
+  "bandicoot",
+  "bat",
+  "bos species",
+  "bovidae family",
+  "bubo species",
+  "buteo species",
+  "butorides species",
+  "campephilus species",
+  "canine family",
+  "canis species",
+  "capra species",
+  "caprimulgidae family",
+  "caprimulgiformes order",
+  "cardinalidae family",
+  "carnivorous mammal",
+  "cat family",
+  "cathartidae family",
+  "cathartiformes order",
+  "cebidae family",
+  "celeus species",
+  "cephalophus species",
+  "cercopithecidae family",
+  "cervidae family",
+  "charadriidae family",
+  "charadriiformes order",
+  "colaptes species",
+  "columba species",
+  "columbidae family",
+  "columbiformes order",
+  "corvidae family",
+  "corvus species",
+  "coua species",
+  "cracidae family",
+  "crax species",
+  "cricetidae family",
+  "crypturellus species",
+  "dasyuridae family",
+  "dendrocopos species",
+  "didelphimorphia order",
+  "dipodidae family",
+  "diprotodontia order",
+  "equidae family",
+  "equus species",
+  "falco species",
+  "falcon",
+  "falconidae family",
+  "felis species",
+  "fringillidae family",
+  "galliformes order",
+  "gallus species",
+  "garrulus species",
+  "gazella species",
+  "grallaria species",
+  "gruiformes order",
+  "honeyeater family",
+  "knipolegus species",
+  "lagomorpha order",
+  "lanius species",
+  "laridae family",
+  "larus species",
+  "lophura species",
+  "marmosa species",
+  "megapodiidae family",
+  "meleagris species",
+  "melozone species",
+  "microgale species",
+  "motacilla species",
+  "muridae family",
+  "muscicapidae family",
+  "nasuella species",
+  "ochotona species",
+  "odontophoridae family",
+  "oenanthe species",
+  "otus species",
+  "ovis species",
+  "owl",
+  "paridae family",
+  "parulidae family",
+  "passer species",
+  "passerellidae family",
+  "passeridae family",
+  "passeriformes order",
+  "pelecaniformes order",
+  "peramelidae family",
+  "perissodactyla order",
+  "peromyscus species",
+  "petroicidae family",
+  "phaethornis species",
+  "phasianidae family",
+  "phyllastrephus species",
+  "picidae family",
+  "possum family",
+  "primate",
+  "procellariidae family",
+  "procyonidae family",
+  "psittacidae family",
+  "pteropodidae family",
+  "ptilonorhynchidae family",
+  "pycnonotus species",
+  "quail species",
+  "rallidae family",
+  "ramphastidae family",
+  "ramphastos species",
+  "rattus species",
+  "rodent",
+  "sapajus species",
+  "sciuridae family",
+  "scolopacidae family",
+  "soricidae family",
+  "spiny rat family",
+  "strigidae family",
+  "strix species",
+  "sturnidae family",
+  "suidae family",
+  "sus species",
+  "sylvia species",
+  "tamiasciurus species",
+  "tamiops species",
+  "tenrecidae family",
+  "threskiornithidae family",
+  "tinamidae family",
+  "trochilidae family",
+  "troglodytidae family",
+  "turdidae family",
+  "turdus species",
+  "turnicidae family",
+  "tyrannidae family",
+  "tyto species",
+  "urocitellus species",
+  "vespertilionidae family",
+  "weasel family",
+  "weasel species",
+  "xenoperdix species",
+  "xerus species",
+  "zoothera species"
+ ],
+ "n_higher_allowed_in_all_countries": 149,
+ "pairs_higher_allowed_without_any_species": 23242,
+ "pairs_higher_allowed": 44704,
+ "by_label_1": [
+  {
+   "label": "coua species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 248,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "ptilonorhynchidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 248,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "xenoperdix species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 248,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "tenrecidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 248,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "petroicidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 248,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "dasyuridae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 248,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "microgale species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 248,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "acanthizidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 248,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "apodidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 247,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "knipolegus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 247,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "dipodidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 247,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "peromyscus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 246,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "peramelidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 246,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "bandicoot",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 246,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "melozone species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 246,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "diprotodontia order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 245,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "nasuella species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 245,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "honeyeater family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 244,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "tamiasciurus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 243,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "urocitellus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 243,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "megapodiidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 242,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "ochotona species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 242,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "psittacidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 241,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "tamiops species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 239,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "campephilus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 239,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "sapajus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 238,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "celeus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 237,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "phyllastrephus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 237,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "lophura species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 235,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "ramphastidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 235,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "ramphastos species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 235,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "arborophila species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 235,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "spiny rat family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 234,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "phaethornis species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 233,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "cebidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 232,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "crax species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 231,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "pycnonotus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 231,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "cardinalidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 231,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "arremon species",
+   "level": "genus",
+   "n_allowed": 248,
+   "n_allowed_without_any_species": 230,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "grallaria species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 230,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "marmosa species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 229,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "crypturellus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 228,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "xerus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 227,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "trochilidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 227,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "tinamidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 227,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "gazella species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 227,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "cracidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 227,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "zoothera species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 226,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "turnicidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 224,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "soricidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 223,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "colaptes species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 223,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "otus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 223,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA"
+   ]
+  },
+  {
+   "label": "possum family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 222,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "didelphimorphia order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 222,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "odontophoridae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 221,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "procyonidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 217,
+   "examples": [
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG"
+   ]
+  },
+  {
+   "label": "cathartidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 216,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "cathartiformes order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 216,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "tyrannidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 216,
+   "examples": [
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG"
+   ]
+  },
+  {
+   "label": "cephalophus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 214,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "passerellidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 214,
+   "examples": [
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG"
+   ]
+  },
+  {
+   "label": "quail species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 213,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "vespertilionidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 211,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG"
+   ]
+  },
+  {
+   "label": "lanius species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 208,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "sylvia species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 207,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG"
+   ]
+  },
+  {
+   "label": "capreolus species",
+   "level": "genus",
+   "n_allowed": 248,
+   "n_allowed_without_any_species": 197,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BDI"
+   ]
+  },
+  {
+   "label": "caprimulgidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 196,
+   "examples": [
+    "AFG",
+    "AGO",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "AUT",
+    "AZE"
+   ]
+  },
+  {
+   "label": "procellariidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 195,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ATF",
+    "ATG"
+   ]
+  },
+  {
+   "label": "alectoris species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 195,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ARE",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BDI"
+   ]
+  },
+  {
+   "label": "caprimulgiformes order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 194,
+   "examples": [
+    "AFG",
+    "AGO",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "AUT",
+    "AZE"
+   ]
+  },
+  {
+   "label": "parulidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 192,
+   "examples": [
+    "AFG",
+    "AGO",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "AUS"
+   ]
+  },
+  {
+   "label": "pteropodidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 188,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF"
+   ]
+  },
+  {
+   "label": "apodemus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 188,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG"
+   ]
+  },
+  {
+   "label": "cercopithecidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 185,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG"
+   ]
+  },
+  {
+   "label": "ursus species",
+   "level": "genus",
+   "n_allowed": 248,
+   "n_allowed_without_any_species": 184,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BDI",
+    "BEL"
+   ]
+  },
+  {
+   "label": "dendrocopos species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 183,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BDI"
+   ]
+  },
+  {
+   "label": "cricetidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 180,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG"
+   ]
+  },
+  {
+   "label": "leiotrichidae family",
+   "level": "family",
+   "n_allowed": 194,
+   "n_allowed_without_any_species": 172,
+   "examples": [
+    "AFG",
+    "AGO",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "AUS",
+    "AUT",
+    "AZE"
+   ]
+  },
+  {
+   "label": "garrulus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 172,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BDI"
+   ]
+  },
+  {
+   "label": "bear family",
+   "level": "family",
+   "n_allowed": 248,
+   "n_allowed_without_any_species": 172,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BDI",
+    "BEL"
+   ]
+  },
+  {
+   "label": "threskiornithidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 169,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AIA",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG"
+   ]
+  },
+  {
+   "label": "paridae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 160,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BEN",
+    "BES"
+   ]
+  },
+  {
+   "label": "bubo species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 157,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ALA",
+    "ARE",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BDI",
+    "BEN"
+   ]
+  },
+  {
+   "label": "charadriidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 150,
+   "examples": [
+    "ALA",
+    "ALB",
+    "AND",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "AUT",
+    "AZE",
+    "BEL",
+    "BEN",
+    "BFA"
+   ]
+  },
+  {
+   "label": "oenanthe species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 147,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BES",
+    "BGD"
+   ]
+  },
+  {
+   "label": "fringillidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 145,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BDI",
+    "BEN",
+    "BES",
+    "BFA"
+   ]
+  },
+  {
+   "label": "weasel species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 140,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BDI",
+    "BEN"
+   ]
+  },
+  {
+   "label": "troglodytidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 135,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BDI",
+    "BEN",
+    "BES"
+   ]
+  },
+  {
+   "label": "cervidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 130,
+   "examples": [
+    "AFG",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BHR"
+   ]
+  },
+  {
+   "label": "bat",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 128,
+   "examples": [
+    "AFG",
+    "AIA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BEL",
+    "BES"
+   ]
+  },
+  {
+   "label": "gallinago species",
+   "level": "genus",
+   "n_allowed": 197,
+   "n_allowed_without_any_species": 127,
+   "examples": [
+    "AFG",
+    "AGO",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "AUS",
+    "AUT",
+    "BDI",
+    "BEL",
+    "BEN",
+    "BFA"
+   ]
+  },
+  {
+   "label": "strix species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 121,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ALA",
+    "ARE",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BES",
+    "BFA"
+   ]
+  },
+  {
+   "label": "pitta species",
+   "level": "genus",
+   "n_allowed": 158,
+   "n_allowed_without_any_species": 118,
+   "examples": [
+    "AFG",
+    "AIA",
+    "ALA",
+    "ARE",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "AZE",
+    "BEN",
+    "BES",
+    "BFA"
+   ]
+  },
+  {
+   "label": "corvus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 117,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BEN",
+    "BES",
+    "BFA",
+    "BHR"
+   ]
+  },
+  {
+   "label": "scolopacidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 107,
+   "examples": [
+    "AGO",
+    "ALA",
+    "ARE",
+    "ASM",
+    "ATA",
+    "ATF",
+    "AUS",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BHR",
+    "BVT"
+   ]
+  },
+  {
+   "label": "corvidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 105,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BEN",
+    "BES",
+    "BFA",
+    "BHR",
+    "BHS"
+   ]
+  },
+  {
+   "label": "passer species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 100,
+   "examples": [
+    "AIA",
+    "ASM",
+    "ATF",
+    "ATG",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BHR",
+    "BLM",
+    "BMU",
+    "BRB",
+    "BRN"
+   ]
+  },
+  {
+   "label": "passeridae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 100,
+   "examples": [
+    "AIA",
+    "ASM",
+    "ATF",
+    "ATG",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BHR",
+    "BLM",
+    "BMU",
+    "BRB",
+    "BRN"
+   ]
+  },
+  {
+   "label": "picidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 98,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AIA",
+    "ARE",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BES",
+    "BHR",
+    "BLM"
+   ]
+  },
+  {
+   "label": "motacilla species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 98,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BES",
+    "BHS",
+    "BLM",
+    "BLZ",
+    "BMU"
+   ]
+  },
+  {
+   "label": "sciuridae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 95,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ARE",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BHR",
+    "BHS",
+    "BLM",
+    "BMU",
+    "BRB"
+   ]
+  },
+  {
+   "label": "anas species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 95,
+   "examples": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ARG",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BDI",
+    "BEN",
+    "BES",
+    "BFA"
+   ]
+  },
+  {
+   "label": "eutamias species",
+   "level": "genus",
+   "n_allowed": 102,
+   "n_allowed_without_any_species": 95,
+   "examples": [
+    "AFG",
+    "ALA",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARM",
+    "AUT",
+    "AZE",
+    "BEL",
+    "BGD",
+    "BGR",
+    "BHR"
+   ]
+  },
+  {
+   "label": "accipiter species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 94,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ALA",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BES",
+    "BHS",
+    "BLM",
+    "BMU"
+   ]
+  },
+  {
+   "label": "herpestidae family",
+   "level": "family",
+   "n_allowed": 194,
+   "n_allowed_without_any_species": 93,
+   "examples": [
+    "ALA",
+    "ALB",
+    "AND",
+    "ARM",
+    "ASM",
+    "ATA",
+    "ATF",
+    "AUS",
+    "AUT",
+    "AZE",
+    "BEL",
+    "BGR"
+   ]
+  },
+  {
+   "label": "lagomorpha order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 92,
+   "examples": [
+    "AIA",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BLM",
+    "BMU",
+    "BRB",
+    "BRN",
+    "BVT",
+    "CCK",
+    "COG"
+   ]
+  },
+  {
+   "label": "sturnidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 90,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BES",
+    "BLM",
+    "BLZ",
+    "BMU",
+    "BOL"
+   ]
+  },
+  {
+   "label": "muscicapidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 87,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ARG",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BES",
+    "BHS",
+    "BLM",
+    "BLZ",
+    "BMU"
+   ]
+  },
+  {
+   "label": "hedgehog family",
+   "level": "family",
+   "n_allowed": 194,
+   "n_allowed_without_any_species": 86,
+   "examples": [
+    "AGO",
+    "ALB",
+    "ASM",
+    "ATA",
+    "ATF",
+    "AUS",
+    "BGD",
+    "BGR",
+    "BIH",
+    "BRN",
+    "BTN",
+    "BVT"
+   ]
+  },
+  {
+   "label": "buteo species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 86,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ALA",
+    "ARE",
+    "ASM",
+    "ATA",
+    "ATF",
+    "AUS",
+    "BEN",
+    "BES",
+    "BHR",
+    "BLM"
+   ]
+  },
+  {
+   "label": "tyto species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 79,
+   "examples": [
+    "ABW",
+    "AFG",
+    "AIA",
+    "ALA",
+    "ARM",
+    "ATA",
+    "ATG",
+    "AZE",
+    "BES",
+    "BHS",
+    "BLM",
+    "BMU"
+   ]
+  },
+  {
+   "label": "turdus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 77,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ARE",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BES",
+    "BHR",
+    "BLM",
+    "BLZ",
+    "BMU"
+   ]
+  },
+  {
+   "label": "weasel family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 74,
+   "examples": [
+    "AIA",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "AUS",
+    "BHS",
+    "BLM",
+    "BMU",
+    "BRB",
+    "BVT",
+    "CCK"
+   ]
+  },
+  {
+   "label": "larus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 73,
+   "examples": [
+    "AFG",
+    "AGO",
+    "ASM",
+    "ATA",
+    "ATF",
+    "AUS",
+    "BMU",
+    "BOL",
+    "BRA",
+    "BTN",
+    "BVT",
+    "BWA"
+   ]
+  },
+  {
+   "label": "columba species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 64,
+   "examples": [
+    "ASM",
+    "ATA",
+    "ATF",
+    "BDI",
+    "BMU",
+    "BVT",
+    "CCK",
+    "CIV",
+    "CMR",
+    "COG",
+    "COK",
+    "COM"
+   ]
+  },
+  {
+   "label": "strigidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 60,
+   "examples": [
+    "AIA",
+    "ALA",
+    "ASM",
+    "ATA",
+    "ATF",
+    "BES",
+    "BFA",
+    "BLM",
+    "BMU",
+    "BRB",
+    "BVT",
+    "CCK"
+   ]
+  },
+  {
+   "label": "branta species",
+   "level": "genus",
+   "n_allowed": 69,
+   "n_allowed_without_any_species": 54,
+   "examples": [
+    "ALA",
+    "AUT",
+    "AZE",
+    "BEL",
+    "BGR",
+    "BLR",
+    "BMU",
+    "CHE",
+    "CHN",
+    "CRI",
+    "CZE",
+    "DEU"
+   ]
+  },
+  {
+   "label": "owl",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 43,
+   "examples": [
+    "AIA",
+    "ALA",
+    "ATA",
+    "BES",
+    "BLM",
+    "BMU",
+    "BRB",
+    "BVT",
+    "CCK",
+    "COK",
+    "CXR",
+    "GRL"
+   ]
+  },
+  {
+   "label": "turdidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 42,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ARE",
+    "ASM",
+    "ATA",
+    "ATF",
+    "ATG",
+    "BHR",
+    "BLM",
+    "BVT",
+    "COK",
+    "CXR"
+   ]
+  },
+  {
+   "label": "aonyx species",
+   "level": "genus",
+   "n_allowed": 60,
+   "n_allowed_without_any_species": 42,
+   "examples": [
+    "AGO",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "ERI",
+    "ETH"
+   ]
+  },
+  {
+   "label": "accipitriformes order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 41,
+   "examples": [
+    "ALA",
+    "ASM",
+    "ATA",
+    "ATF",
+    "BMU",
+    "BVT",
+    "COK",
+    "COM",
+    "FJI",
+    "FLK",
+    "FRO",
+    "FSM"
+   ]
+  },
+  {
+   "label": "merops species",
+   "level": "genus",
+   "n_allowed": 126,
+   "n_allowed_without_any_species": 41,
+   "examples": [
+    "BGD",
+    "BRN",
+    "BTN",
+    "CAF",
+    "CMR",
+    "COG",
+    "COM",
+    "DJI",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB"
+   ]
+  },
+  {
+   "label": "accipitridae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 41,
+   "examples": [
+    "ALA",
+    "ASM",
+    "ATA",
+    "ATF",
+    "BMU",
+    "BVT",
+    "COK",
+    "COM",
+    "FJI",
+    "FLK",
+    "FRO",
+    "FSM"
+   ]
+  },
+  {
+   "label": "francolinus species",
+   "level": "genus",
+   "n_allowed": 50,
+   "n_allowed_without_any_species": 41,
+   "examples": [
+    "AGO",
+    "ARE",
+    "AZE",
+    "BGD",
+    "BHR",
+    "BTN",
+    "COD",
+    "CYP",
+    "DJI",
+    "ETH",
+    "IND",
+    "IRN"
+   ]
+  },
+  {
+   "label": "quiscalus species",
+   "level": "genus",
+   "n_allowed": 55,
+   "n_allowed_without_any_species": 40,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ARG",
+    "ATG",
+    "BES",
+    "BHS",
+    "BLM",
+    "BMU",
+    "BOL",
+    "BRA",
+    "BRB",
+    "CHL"
+   ]
+  },
+  {
+   "label": "cacicus species",
+   "level": "genus",
+   "n_allowed": 55,
+   "n_allowed_without_any_species": 40,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ATG",
+    "BES",
+    "BHS",
+    "BLM",
+    "BLZ",
+    "BMU",
+    "BRB",
+    "CAN",
+    "CHL",
+    "CRI"
+   ]
+  },
+  {
+   "label": "certhiidae family",
+   "level": "family",
+   "n_allowed": 82,
+   "n_allowed_without_any_species": 40,
+   "examples": [
+    "AFG",
+    "ALA",
+    "ARM",
+    "AZE",
+    "BGD",
+    "BTN",
+    "CAN",
+    "CHN",
+    "EST",
+    "FIN",
+    "GBR",
+    "GTM"
+   ]
+  },
+  {
+   "label": "laridae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 39,
+   "examples": [
+    "AFG",
+    "AGO",
+    "ATA",
+    "ATF",
+    "BMU",
+    "BOL",
+    "BTN",
+    "BVT",
+    "BWA",
+    "CAF",
+    "CCK",
+    "CMR"
+   ]
+  },
+  {
+   "label": "capricornis species",
+   "level": "genus",
+   "n_allowed": 52,
+   "n_allowed_without_any_species": 39,
+   "examples": [
+    "AFG",
+    "ARE",
+    "ARM",
+    "AZE",
+    "BHR",
+    "BRN",
+    "CYP",
+    "GEO",
+    "HKG",
+    "IRN",
+    "IRQ",
+    "ISR"
+   ]
+  },
+  {
+   "label": "icterus species",
+   "level": "genus",
+   "n_allowed": 55,
+   "n_allowed_without_any_species": 37,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ATG",
+    "BES",
+    "BHS",
+    "BLM",
+    "BMU",
+    "BRB",
+    "CHL",
+    "CUB",
+    "CUW",
+    "CYM"
+   ]
+  },
+  {
+   "label": "falco species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 36,
+   "examples": [
+    "ALA",
+    "ASM",
+    "ATA",
+    "BMU",
+    "BVT",
+    "COK",
+    "FRO",
+    "GUM",
+    "HMD",
+    "IOT",
+    "ISL",
+    "KIR"
+   ]
+  },
+  {
+   "label": "falcon",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 35,
+   "examples": [
+    "ALA",
+    "ASM",
+    "BMU",
+    "BVT",
+    "COK",
+    "FRO",
+    "GUM",
+    "HMD",
+    "IOT",
+    "ISL",
+    "KIR",
+    "KWT"
+   ]
+  },
+  {
+   "label": "falconidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 35,
+   "examples": [
+    "ALA",
+    "ASM",
+    "BMU",
+    "BVT",
+    "COK",
+    "FRO",
+    "GUM",
+    "HMD",
+    "IOT",
+    "ISL",
+    "KIR",
+    "KWT"
+   ]
+  },
+  {
+   "label": "meles species",
+   "level": "genus",
+   "n_allowed": 102,
+   "n_allowed_without_any_species": 35,
+   "examples": [
+    "ARE",
+    "BGD",
+    "BHR",
+    "BRN",
+    "BTN",
+    "CYP",
+    "FRO",
+    "HKG",
+    "IDN",
+    "IND",
+    "IRQ",
+    "ISL"
+   ]
+  },
+  {
+   "label": "muntjac species",
+   "level": "genus",
+   "n_allowed": 52,
+   "n_allowed_without_any_species": 33,
+   "examples": [
+    "AFG",
+    "ARE",
+    "ARM",
+    "AZE",
+    "BHR",
+    "CYP",
+    "GEO",
+    "IRN",
+    "IRQ",
+    "ISR",
+    "JOR",
+    "JPN"
+   ]
+  },
+  {
+   "label": "gliridae family",
+   "level": "family",
+   "n_allowed": 110,
+   "n_allowed_without_any_species": 32,
+   "examples": [
+    "BEN",
+    "BFA",
+    "CAF",
+    "CIV",
+    "COG",
+    "DNK",
+    "DZA",
+    "EGY",
+    "ESH",
+    "GAB",
+    "GBR",
+    "GHA"
+   ]
+  },
+  {
+   "label": "zenaida species",
+   "level": "genus",
+   "n_allowed": 52,
+   "n_allowed_without_any_species": 32,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ARG",
+    "ATG",
+    "BES",
+    "BLM",
+    "BOL",
+    "BRA",
+    "BRB",
+    "CHL",
+    "CUW",
+    "DMA"
+   ]
+  },
+  {
+   "label": "columbidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 30,
+   "examples": [
+    "ASM",
+    "ATA",
+    "BMU",
+    "BVT",
+    "CCK",
+    "COK",
+    "CXR",
+    "FRO",
+    "FSM",
+    "GRL",
+    "GUM",
+    "HMD"
+   ]
+  },
+  {
+   "label": "columbiformes order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 30,
+   "examples": [
+    "ASM",
+    "ATA",
+    "BMU",
+    "BVT",
+    "CCK",
+    "COK",
+    "CXR",
+    "FRO",
+    "FSM",
+    "GRL",
+    "GUM",
+    "HMD"
+   ]
+  },
+  {
+   "label": "patagioenas species",
+   "level": "genus",
+   "n_allowed": 51,
+   "n_allowed_without_any_species": 28,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ATG",
+    "BES",
+    "BHS",
+    "BLM",
+    "BRB",
+    "CHL",
+    "CUB",
+    "CUW",
+    "CYM",
+    "DMA"
+   ]
+  },
+  {
+   "label": "tyrannus species",
+   "level": "genus",
+   "n_allowed": 51,
+   "n_allowed_without_any_species": 26,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ATG",
+    "BES",
+    "BHS",
+    "BLM",
+    "BRB",
+    "CUB",
+    "CUW",
+    "CYM",
+    "DMA",
+    "DOM"
+   ]
+  },
+  {
+   "label": "mimidae family",
+   "level": "family",
+   "n_allowed": 50,
+   "n_allowed_without_any_species": 23,
+   "examples": [
+    "AIA",
+    "ATG",
+    "BES",
+    "BLM",
+    "CHL",
+    "DMA",
+    "ECU",
+    "GLP",
+    "GRD",
+    "GUF",
+    "GUY",
+    "KNA"
+   ]
+  },
+  {
+   "label": "rallidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 21,
+   "examples": [
+    "ATA",
+    "BVT",
+    "CXR",
+    "DJI",
+    "ERI",
+    "ESH",
+    "FRO",
+    "GRL",
+    "HMD",
+    "IOT",
+    "ISL",
+    "MCO"
+   ]
+  },
+  {
+   "label": "vulpes species",
+   "level": "genus",
+   "n_allowed": 126,
+   "n_allowed_without_any_species": 21,
+   "examples": [
+    "BEN",
+    "BFA",
+    "CAF",
+    "CMR",
+    "DJI",
+    "ERI",
+    "ETH",
+    "GHA",
+    "GMB",
+    "GRL",
+    "ISL",
+    "MLI"
+   ]
+  },
+  {
+   "label": "empidonax species",
+   "level": "genus",
+   "n_allowed": 22,
+   "n_allowed_without_any_species": 18,
+   "examples": [
+    "ABW",
+    "ARG",
+    "BES",
+    "BLZ",
+    "BOL",
+    "BRA",
+    "COL",
+    "CRI",
+    "CUW",
+    "ECU",
+    "HND",
+    "NIC"
+   ]
+  },
+  {
+   "label": "gruiformes order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 18,
+   "examples": [
+    "ATA",
+    "BVT",
+    "CXR",
+    "ESH",
+    "FRO",
+    "HMD",
+    "IOT",
+    "ISL",
+    "MCO",
+    "MDV",
+    "MHL",
+    "NRU"
+   ]
+  },
+  {
+   "label": "charadriiformes order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 17,
+   "examples": [
+    "ATA",
+    "ATF",
+    "BVT",
+    "CCK",
+    "COG",
+    "COM",
+    "CPV",
+    "CXR",
+    "FLK",
+    "GAB",
+    "HMD",
+    "IOT"
+   ]
+  },
+  {
+   "label": "poecile species",
+   "level": "genus",
+   "n_allowed": 67,
+   "n_allowed_without_any_species": 16,
+   "examples": [
+    "AND",
+    "ARM",
+    "AZE",
+    "BEN",
+    "GEO",
+    "IMN",
+    "IRN",
+    "IRQ",
+    "ISR",
+    "KOR",
+    "KWT",
+    "LBN"
+   ]
+  },
+  {
+   "label": "streptopelia species",
+   "level": "genus",
+   "n_allowed": 147,
+   "n_allowed_without_any_species": 16,
+   "examples": [
+    "GAB",
+    "GNQ",
+    "GUM",
+    "IDN",
+    "JPN",
+    "KHM",
+    "LAO",
+    "LBR",
+    "MAC",
+    "MNP",
+    "MYS",
+    "PHL"
+   ]
+  },
+  {
+   "label": "icteridae family",
+   "level": "family",
+   "n_allowed": 55,
+   "n_allowed_without_any_species": 15,
+   "examples": [
+    "ABW",
+    "AIA",
+    "ATG",
+    "BES",
+    "BLM",
+    "BMU",
+    "CUW",
+    "CYM",
+    "FLK",
+    "GLP",
+    "KNA",
+    "MAF"
+   ]
+  },
+  {
+   "label": "passeriformes order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 15,
+   "examples": [
+    "ASM",
+    "ATF",
+    "BVT",
+    "CXR",
+    "HMD",
+    "KIR",
+    "MHL",
+    "NIU",
+    "NRU",
+    "PCN",
+    "SGS",
+    "TKL"
+   ]
+  },
+  {
+   "label": "cinclodes species",
+   "level": "genus",
+   "n_allowed": 22,
+   "n_allowed_without_any_species": 15,
+   "examples": [
+    "BLZ",
+    "BRA",
+    "CRI",
+    "ECU",
+    "FLK",
+    "GTM",
+    "GUF",
+    "GUY",
+    "HND",
+    "MEX",
+    "NIC",
+    "PAN"
+   ]
+  },
+  {
+   "label": "lagopus species",
+   "level": "genus",
+   "n_allowed": 33,
+   "n_allowed_without_any_species": 15,
+   "examples": [
+    "AND",
+    "AUT",
+    "CHE",
+    "DEU",
+    "ESP",
+    "FRA",
+    "GRL",
+    "HRV",
+    "HUN",
+    "ISL",
+    "ITA",
+    "JPN"
+   ]
+  },
+  {
+   "label": "sturnella species",
+   "level": "genus",
+   "n_allowed": 17,
+   "n_allowed_without_any_species": 14,
+   "examples": [
+    "BLZ",
+    "BRA",
+    "COL",
+    "CRI",
+    "CUB",
+    "GTM",
+    "GUF",
+    "GUY",
+    "HND",
+    "NIC",
+    "PAN",
+    "SLV"
+   ]
+  },
+  {
+   "label": "pangolin family",
+   "level": "family",
+   "n_allowed": 58,
+   "n_allowed_without_any_species": 14,
+   "examples": [
+    "BTN",
+    "BWA",
+    "ETH",
+    "HKG",
+    "LSO",
+    "MAC",
+    "MOZ",
+    "MWI",
+    "NAM",
+    "SDN",
+    "SWZ",
+    "TWN"
+   ]
+  },
+  {
+   "label": "ringtail possum family",
+   "level": "family",
+   "n_allowed": 13,
+   "n_allowed_without_any_species": 12,
+   "examples": [
+    "BOL",
+    "BRA",
+    "COL",
+    "CRI",
+    "ECU",
+    "HND",
+    "IDN",
+    "NIC",
+    "PAN",
+    "PER",
+    "PNG",
+    "VEN"
+   ]
+  },
+  {
+   "label": "heteromyidae family",
+   "level": "family",
+   "n_allowed": 14,
+   "n_allowed_without_any_species": 11,
+   "examples": [
+    "BLZ",
+    "COL",
+    "CRI",
+    "ECU",
+    "GTM",
+    "HND",
+    "NIC",
+    "PAN",
+    "SLV",
+    "TTO",
+    "VEN"
+   ]
+  },
+  {
+   "label": "gallirex species",
+   "level": "genus",
+   "n_allowed": 15,
+   "n_allowed_without_any_species": 10,
+   "examples": [
+    "BWA",
+    "DEU",
+    "ISR",
+    "KEN",
+    "MOZ",
+    "MWI",
+    "SWZ",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+   ]
+  },
+  {
+   "label": "hylobatidae family",
+   "level": "family",
+   "n_allowed": 12,
+   "n_allowed_without_any_species": 9,
+   "examples": [
+    "BGD",
+    "BRN",
+    "CHN",
+    "IND",
+    "KHM",
+    "LAO",
+    "MMR",
+    "USA",
+    "VNM"
+   ]
+  },
+  {
+   "label": "galago species",
+   "level": "genus",
+   "n_allowed": 39,
+   "n_allowed_without_any_species": 9,
+   "examples": [
+    "AGO",
+    "BWA",
+    "MOZ",
+    "MWI",
+    "NAM",
+    "SWZ",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+   ]
+  },
+  {
+   "label": "baboon species",
+   "level": "genus",
+   "n_allowed": 43,
+   "n_allowed_without_any_species": 8,
+   "examples": [
+    "DJI",
+    "GMB",
+    "GNB",
+    "MRT",
+    "SAU",
+    "SEN",
+    "USA",
+    "YEM"
+   ]
+  },
+  {
+   "label": "rabbit and hare family",
+   "level": "family",
+   "n_allowed": 164,
+   "n_allowed_without_any_species": 7,
+   "examples": [
+    "DJI",
+    "GRL",
+    "HKG",
+    "KOR",
+    "MAC",
+    "SOM",
+    "TWN"
+   ]
+  },
+  {
+   "label": "marmosops species",
+   "level": "genus",
+   "n_allowed": 12,
+   "n_allowed_without_any_species": 7,
+   "examples": [
+    "CRI",
+    "GUF",
+    "GUY",
+    "PAN",
+    "SUR",
+    "TTO",
+    "VEN"
+   ]
+  },
+  {
+   "label": "lepus species",
+   "level": "genus",
+   "n_allowed": 140,
+   "n_allowed_without_any_species": 7,
+   "examples": [
+    "DJI",
+    "GRL",
+    "HKG",
+    "KOR",
+    "MAC",
+    "SOM",
+    "TWN"
+   ]
+  },
+  {
+   "label": "tylomys species",
+   "level": "genus",
+   "n_allowed": 11,
+   "n_allowed_without_any_species": 7,
+   "examples": [
+    "BLZ",
+    "ECU",
+    "GTM",
+    "HND",
+    "MEX",
+    "NIC",
+    "SLV"
+   ]
+  },
+  {
+   "label": "geopelia species",
+   "level": "genus",
+   "n_allowed": 11,
+   "n_allowed_without_any_species": 7,
+   "examples": [
+    "MMR",
+    "MYS",
+    "PYF",
+    "SGP",
+    "SHN",
+    "THA",
+    "TLS"
+   ]
+  },
+  {
+   "label": "rhinoceros family",
+   "level": "family",
+   "n_allowed": 25,
+   "n_allowed_without_any_species": 6,
+   "examples": [
+    "BGD",
+    "BTN",
+    "CHN",
+    "IND",
+    "NPL",
+    "USA"
+   ]
+  },
+  {
+   "label": "reedbuck species",
+   "level": "genus",
+   "n_allowed": 38,
+   "n_allowed_without_any_species": 6,
+   "examples": [
+    "AGO",
+    "COG",
+    "GAB",
+    "MWI",
+    "NAM",
+    "ZMB"
+   ]
+  },
+  {
+   "label": "psophiidae family",
+   "level": "family",
+   "n_allowed": 14,
+   "n_allowed_without_any_species": 5,
+   "examples": [
+    "ARG",
+    "CHL",
+    "FLK",
+    "PRY",
+    "URY"
+   ]
+  },
+  {
+   "label": "odontophorus species",
+   "level": "genus",
+   "n_allowed": 18,
+   "n_allowed_without_any_species": 5,
+   "examples": [
+    "BLZ",
+    "GTM",
+    "HND",
+    "MEX",
+    "NIC"
+   ]
+  },
+  {
+   "label": "psophia species",
+   "level": "genus",
+   "n_allowed": 14,
+   "n_allowed_without_any_species": 5,
+   "examples": [
+    "ARG",
+    "CHL",
+    "FLK",
+    "PRY",
+    "URY"
+   ]
+  },
+  {
+   "label": "psarocolius species",
+   "level": "genus",
+   "n_allowed": 19,
+   "n_allowed_without_any_species": 5,
+   "examples": [
+    "BLZ",
+    "GTM",
+    "HND",
+    "MEX",
+    "NIC"
+   ]
+  },
+  {
+   "label": "mus species",
+   "level": "genus",
+   "n_allowed": 147,
+   "n_allowed_without_any_species": 5,
+   "examples": [
+    "BFA",
+    "IDN",
+    "NER",
+    "SDN",
+    "SOM"
+   ]
+  },
+  {
+   "label": "macaque species",
+   "level": "genus",
+   "n_allowed": 27,
+   "n_allowed_without_any_species": 5,
+   "examples": [
+    "DZA",
+    "ESP",
+    "JPN",
+    "LKA",
+    "MAR"
+   ]
+  },
+  {
+   "label": "leptotila species",
+   "level": "genus",
+   "n_allowed": 29,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "BHS",
+    "CYM",
+    "GRD",
+    "JAM"
+   ]
+  },
+  {
+   "label": "monodelphis species",
+   "level": "genus",
+   "n_allowed": 13,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "ECU",
+    "PAN",
+    "PRY",
+    "URY"
+   ]
+  },
+  {
+   "label": "petaurista species",
+   "level": "genus",
+   "n_allowed": 18,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "BGD",
+    "BTN",
+    "JPN",
+    "NPL"
+   ]
+  },
+  {
+   "label": "proechimys species",
+   "level": "genus",
+   "n_allowed": 17,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "BES",
+    "CUW",
+    "PRY",
+    "TTO"
+   ]
+  },
+  {
+   "label": "marmota species",
+   "level": "genus",
+   "n_allowed": 26,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "KAZ",
+    "KGZ",
+    "UKR",
+    "UZB"
+   ]
+  },
+  {
+   "label": "enicurus species",
+   "level": "genus",
+   "n_allowed": 22,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "AFG",
+    "PAK",
+    "TJK",
+    "USA"
+   ]
+  },
+  {
+   "label": "passerina species",
+   "level": "genus",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "COL",
+    "JAM",
+    "VGB",
+    "VIR"
+   ]
+  },
+  {
+   "label": "microsciurus species",
+   "level": "genus",
+   "n_allowed": 9,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "CRI",
+    "NIC",
+    "PAN",
+    "VEN"
+   ]
+  },
+  {
+   "label": "pangolin species",
+   "level": "genus",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "BTN",
+    "HKG",
+    "MAC",
+    "TWN"
+   ]
+  },
+  {
+   "label": "geotrygon species",
+   "level": "genus",
+   "n_allowed": 37,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "BHS",
+    "KNA",
+    "MSR",
+    "TCA"
+   ]
+  },
+  {
+   "label": "buteogallus species",
+   "level": "genus",
+   "n_allowed": 30,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "DEU",
+    "GRD",
+    "LCA",
+    "ZAF"
+   ]
+  },
+  {
+   "label": "dik-dik species",
+   "level": "genus",
+   "n_allowed": 9,
+   "n_allowed_without_any_species": 4,
+   "examples": [
+    "DJI",
+    "ERI",
+    "SDN",
+    "YEM"
+   ]
+  },
+  {
+   "label": "junco species",
+   "level": "genus",
+   "n_allowed": 6,
+   "n_allowed_without_any_species": 3,
+   "examples": [
+    "CRI",
+    "GTM",
+    "PAN"
+   ]
+  },
+  {
+   "label": "ortalis species",
+   "level": "genus",
+   "n_allowed": 23,
+   "n_allowed_without_any_species": 3,
+   "examples": [
+    "PAN",
+    "TTO",
+    "VCT"
+   ]
+  },
+  {
+   "label": "formicarius species",
+   "level": "genus",
+   "n_allowed": 17,
+   "n_allowed_without_any_species": 3,
+   "examples": [
+    "BLZ",
+    "GTM",
+    "MEX"
+   ]
+  },
+  {
+   "label": "agelaius species",
+   "level": "genus",
+   "n_allowed": 12,
+   "n_allowed_without_any_species": 3,
+   "examples": [
+    "CUB",
+    "HTI",
+    "PRI"
+   ]
+  },
+  {
+   "label": "alouatta species",
+   "level": "genus",
+   "n_allowed": 22,
+   "n_allowed_without_any_species": 3,
+   "examples": [
+    "BLZ",
+    "CHL",
+    "FLK"
+   ]
+  },
+  {
+   "label": "myrmoborus species",
+   "level": "genus",
+   "n_allowed": 9,
+   "n_allowed_without_any_species": 3,
+   "examples": [
+    "GUF",
+    "GUY",
+    "SUR"
+   ]
+  },
+  {
+   "label": "pipile species",
+   "level": "genus",
+   "n_allowed": 14,
+   "n_allowed_without_any_species": 3,
+   "examples": [
+    "ARG",
+    "DEU",
+    "MEX"
+   ]
+  },
+  {
+   "label": "sminthopsis species",
+   "level": "genus",
+   "n_allowed": 4,
+   "n_allowed_without_any_species": 3,
+   "examples": [
+    "IDN",
+    "MEX",
+    "PNG"
+   ]
+  },
+  {
+   "label": "cervus species",
+   "level": "genus",
+   "n_allowed": 69,
+   "n_allowed_without_any_species": 3,
+   "examples": [
+    "AFG",
+    "TJK",
+    "TKM"
+   ]
+  },
+  {
+   "label": "cebus species",
+   "level": "genus",
+   "n_allowed": 12,
+   "n_allowed_without_any_species": 2,
+   "examples": [
+    "BOL",
+    "TTO"
+   ]
+  },
+  {
+   "label": "cardinalis species",
+   "level": "genus",
+   "n_allowed": 8,
+   "n_allowed_without_any_species": 2,
+   "examples": [
+    "COL",
+    "VEN"
+   ]
+  },
+  {
+   "label": "genetta species",
+   "level": "genus",
+   "n_allowed": 58,
+   "n_allowed_without_any_species": 2,
+   "examples": [
+    "LBR",
+    "SLE"
+   ]
+  },
+  {
+   "label": "scrubwren species",
+   "level": "genus",
+   "n_allowed": 3,
+   "n_allowed_without_any_species": 2,
+   "examples": [
+    "IDN",
+    "PNG"
+   ]
+  },
+  {
+   "label": "cercartetus species",
+   "level": "genus",
+   "n_allowed": 3,
+   "n_allowed_without_any_species": 2,
+   "examples": [
+    "IDN",
+    "PNG"
+   ]
+  },
+  {
+   "label": "malurus species",
+   "level": "genus",
+   "n_allowed": 3,
+   "n_allowed_without_any_species": 2,
+   "examples": [
+    "IDN",
+    "PNG"
+   ]
+  },
+  {
+   "label": "nothura species",
+   "level": "genus",
+   "n_allowed": 6,
+   "n_allowed_without_any_species": 2,
+   "examples": [
+    "BOL",
+    "PER"
+   ]
+  },
+  {
+   "label": "dacelo species",
+   "level": "genus",
+   "n_allowed": 4,
+   "n_allowed_without_any_species": 2,
+   "examples": [
+    "IDN",
+    "PNG"
+   ]
+  },
+  {
+   "label": "aphelocoma species",
+   "level": "genus",
+   "n_allowed": 5,
+   "n_allowed_without_any_species": 2,
+   "examples": [
+    "GTM",
+    "HND"
+   ]
+  },
+  {
+   "label": "saimiri species",
+   "level": "genus",
+   "n_allowed": 12,
+   "n_allowed_without_any_species": 2,
+   "examples": [
+    "CRI",
+    "PAN"
+   ]
+  },
+  {
+   "label": "acanthiza species",
+   "level": "genus",
+   "n_allowed": 3,
+   "n_allowed_without_any_species": 2,
+   "examples": [
+    "IDN",
+    "PNG"
+   ]
+  },
+  {
+   "label": "camelus species",
+   "level": "genus",
+   "n_allowed": 51,
+   "n_allowed_without_any_species": 1,
+   "examples": [
+    "MNG"
+   ]
+  },
+  {
+   "label": "chlamyphoridae family",
+   "level": "family",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 1,
+   "examples": [
+    "CHL"
+   ]
+  },
+  {
+   "label": "cavia species",
+   "level": "genus",
+   "n_allowed": 13,
+   "n_allowed_without_any_species": 1,
+   "examples": [
+    "ECU"
+   ]
+  },
+  {
+   "label": "furnariidae family",
+   "level": "family",
+   "n_allowed": 22,
+   "n_allowed_without_any_species": 1,
+   "examples": [
+    "BLZ"
+   ]
+  },
+  {
+   "label": "camelidae family",
+   "level": "family",
+   "n_allowed": 57,
+   "n_allowed_without_any_species": 1,
+   "examples": [
+    "MNG"
+   ]
+  },
+  {
+   "label": "cavy family",
+   "level": "family",
+   "n_allowed": 15,
+   "n_allowed_without_any_species": 1,
+   "examples": [
+    "USA"
+   ]
+  },
+  {
+   "label": "martes species",
+   "level": "genus",
+   "n_allowed": 93,
+   "n_allowed_without_any_species": 1,
+   "examples": [
+    "JPN"
+   ]
+  },
+  {
+   "label": "thylogale species",
+   "level": "genus",
+   "n_allowed": 4,
+   "n_allowed_without_any_species": 1,
+   "examples": [
+    "NZL"
+   ]
+  },
+  {
+   "label": "cingulata order",
+   "level": "order",
+   "n_allowed": 24,
+   "n_allowed_without_any_species": 1,
+   "examples": [
+    "CHL"
+   ]
+  },
+  {
+   "label": "columbina species",
+   "level": "genus",
+   "n_allowed": 50,
+   "n_allowed_without_any_species": 1,
+   "examples": [
+    "CHL"
+   ]
+  },
+  {
+   "label": "galliformes order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "cricetomys species",
+   "level": "genus",
+   "n_allowed": 29,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "cerdocyon species",
+   "level": "genus",
+   "n_allowed": 11,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "dasypus species",
+   "level": "genus",
+   "n_allowed": 23,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "potoroidae family",
+   "level": "family",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "menura species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "butorides species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "civet genet family",
+   "level": "family",
+   "n_allowed": 81,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "new world porcupine family",
+   "level": "family",
+   "n_allowed": 23,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "trichosurus species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "rattus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "neomorphus species",
+   "level": "genus",
+   "n_allowed": 10,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "canis species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "tapiridae family",
+   "level": "family",
+   "n_allowed": 24,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "eira species",
+   "level": "genus",
+   "n_allowed": 24,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "monasa species",
+   "level": "genus",
+   "n_allowed": 13,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "myoprocta species",
+   "level": "genus",
+   "n_allowed": 9,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "capra species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "sialia species",
+   "level": "genus",
+   "n_allowed": 8,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "myrmecophaga species",
+   "level": "genus",
+   "n_allowed": 19,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "priodontes species",
+   "level": "genus",
+   "n_allowed": 11,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "phainopepla species",
+   "level": "genus",
+   "n_allowed": 2,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "kangaroo family",
+   "level": "family",
+   "n_allowed": 4,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "leopardus species",
+   "level": "genus",
+   "n_allowed": 26,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "artiodactyla order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "anseriformes order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "chamaeza species",
+   "level": "genus",
+   "n_allowed": 9,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "petaurus species",
+   "level": "genus",
+   "n_allowed": 3,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "mouse-deer family",
+   "level": "family",
+   "n_allowed": 29,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "conepatus species",
+   "level": "genus",
+   "n_allowed": 22,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "hystrix species",
+   "level": "genus",
+   "n_allowed": 92,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "coendou species",
+   "level": "genus",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "penelope species",
+   "level": "genus",
+   "n_allowed": 20,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "isoodon species",
+   "level": "genus",
+   "n_allowed": 3,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "eliurus species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "myocastoridae family",
+   "level": "family",
+   "n_allowed": 8,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "tupaia species",
+   "level": "genus",
+   "n_allowed": 14,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "dipodomys species",
+   "level": "genus",
+   "n_allowed": 3,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "equus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "mazama species",
+   "level": "genus",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "pecari species",
+   "level": "genus",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "bubalus species",
+   "level": "genus",
+   "n_allowed": 35,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "tinamus species",
+   "level": "genus",
+   "n_allowed": 18,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "hydrochoerus species",
+   "level": "genus",
+   "n_allowed": 13,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "psophodes species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "wallabia species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "menuridae family",
+   "level": "family",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "dasyproctidae family",
+   "level": "family",
+   "n_allowed": 20,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "rodent",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "tigrisoma species",
+   "level": "genus",
+   "n_allowed": 22,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "ozotoceros species",
+   "level": "genus",
+   "n_allowed": 5,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "atherurus species",
+   "level": "genus",
+   "n_allowed": 35,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "meleagris species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "rhizomys species",
+   "level": "genus",
+   "n_allowed": 14,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "gallus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "sturnus species",
+   "level": "genus",
+   "n_allowed": 103,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "cuniculidae family",
+   "level": "family",
+   "n_allowed": 20,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "anteater family",
+   "level": "family",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "dasyprocta species",
+   "level": "genus",
+   "n_allowed": 20,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "presbytis species",
+   "level": "genus",
+   "n_allowed": 6,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "tamandua species",
+   "level": "genus",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "petrodromus species",
+   "level": "genus",
+   "n_allowed": 16,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "armadillo family",
+   "level": "family",
+   "n_allowed": 23,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "ovis species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "sylvilagus species",
+   "level": "genus",
+   "n_allowed": 25,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "cynomys species",
+   "level": "genus",
+   "n_allowed": 3,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "pilosa order",
+   "level": "order",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "phasianus species",
+   "level": "genus",
+   "n_allowed": 73,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "nasua species",
+   "level": "genus",
+   "n_allowed": 22,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "aramides species",
+   "level": "genus",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "suidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "rhynchotus species",
+   "level": "genus",
+   "n_allowed": 7,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "muridae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "pteronura species",
+   "level": "genus",
+   "n_allowed": 11,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "potorous species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "antechinus species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "strepera species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "cochlearius species",
+   "level": "genus",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "phasianidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "chevrotain species",
+   "level": "genus",
+   "n_allowed": 11,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "hyaenidae family",
+   "level": "family",
+   "n_allowed": 77,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "nothocrax species",
+   "level": "genus",
+   "n_allowed": 5,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "giraffidae family",
+   "level": "family",
+   "n_allowed": 24,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "skunk family",
+   "level": "family",
+   "n_allowed": 28,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "bos species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "felis species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "bison species",
+   "level": "genus",
+   "n_allowed": 17,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "sus species",
+   "level": "genus",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "glaucomys species",
+   "level": "genus",
+   "n_allowed": 7,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "lama species",
+   "level": "genus",
+   "n_allowed": 6,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "antilocapridae family",
+   "level": "family",
+   "n_allowed": 3,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "catharus species",
+   "level": "genus",
+   "n_allowed": 51,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "caluromys species",
+   "level": "genus",
+   "n_allowed": 20,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "atelocynus species",
+   "level": "genus",
+   "n_allowed": 5,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "canine family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "equidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "tapirus species",
+   "level": "genus",
+   "n_allowed": 24,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "guineafowl family",
+   "level": "family",
+   "n_allowed": 59,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "neotoma species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "callipepla species",
+   "level": "genus",
+   "n_allowed": 9,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "carnivorous mammal",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "tupaiidae family",
+   "level": "family",
+   "n_allowed": 14,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "urocyon species",
+   "level": "genus",
+   "n_allowed": 12,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "tenrec species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "callithrix species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "procyon species",
+   "level": "genus",
+   "n_allowed": 31,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "perissodactyla order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "artiodactyla order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "didelphis species",
+   "level": "genus",
+   "n_allowed": 24,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "crotophaga species",
+   "level": "genus",
+   "n_allowed": 42,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "peccary family",
+   "level": "family",
+   "n_allowed": 21,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "setifer species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "bovidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "nesomys species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "cuniculus species",
+   "level": "genus",
+   "n_allowed": 20,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "mephitis species",
+   "level": "genus",
+   "n_allowed": 9,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "mesembrinibis species",
+   "level": "genus",
+   "n_allowed": 15,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "echidna family",
+   "level": "family",
+   "n_allowed": 3,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "lynx species",
+   "level": "genus",
+   "n_allowed": 53,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "cat family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "ardeidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "macropus species",
+   "level": "genus",
+   "n_allowed": 4,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "neotamias species",
+   "level": "genus",
+   "n_allowed": 3,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "old world porcupine family",
+   "level": "family",
+   "n_allowed": 93,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "ferret badger species",
+   "level": "genus",
+   "n_allowed": 16,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "cathartes species",
+   "level": "genus",
+   "n_allowed": 32,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "odocoileus species",
+   "level": "genus",
+   "n_allowed": 24,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "primate",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "anatidae family",
+   "level": "family",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "sciurus species",
+   "level": "genus",
+   "n_allowed": 89,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "panthera species",
+   "level": "genus",
+   "n_allowed": 113,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "mitu species",
+   "level": "genus",
+   "n_allowed": 7,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "philander species",
+   "level": "genus",
+   "n_allowed": 20,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "micrastur species",
+   "level": "genus",
+   "n_allowed": 19,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "pelecaniformes order",
+   "level": "order",
+   "n_allowed": 249,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "giraffa species",
+   "level": "genus",
+   "n_allowed": 24,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "puma species",
+   "level": "genus",
+   "n_allowed": 26,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "phaps species",
+   "level": "genus",
+   "n_allowed": 1,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "tamias species",
+   "level": "genus",
+   "n_allowed": 2,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "cabassous species",
+   "level": "genus",
+   "n_allowed": 20,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  },
+  {
+   "label": "aburria species",
+   "level": "genus",
+   "n_allowed": 5,
+   "n_allowed_without_any_species": 0,
+   "examples": []
+  }
+ ],
+ "alien_pairs_species_removed": 1244,
+ "alien_pairs_where_genus_also_removed": 664,
+ "alien_pairs_where_family_also_removed": 161,
+ "alien_pairs_genus_and_family_both_removed_or_genus_absent": 161,
+ "examples_family_removed": [
+  "ALB|myocastor coypus",
+  "ARE|acryllium vulturinum",
+  "ARE|numida meleagris",
+  "ARE|procavia capensis",
+  "ARE|struthio camelus",
+  "ARM|myocastor coypus",
+  "ATG|urva javanica",
+  "AUS|numida meleagris",
+  "AUT|myocastor coypus",
+  "AZE|myocastor coypus",
+  "BEL|gymnorhina tibicen",
+  "BEL|hydrochoerus hydrochaeris",
+  "BEL|mephitis mephitis",
+  "BEL|myocastor coypus",
+  "BEL|numida meleagris",
+  "BEL|quiscalus major",
+  "BEL|quiscalus quiscula",
+  "BGR|myocastor coypus",
+  "BHS|urva auropunctata",
+  "BHS|urva javanica",
+  "BRB|lepus europaeus",
+  "BRB|urva javanica",
+  "BWA|myocastor coypus",
+  "CHE|myocastor coypus",
+  "CHL|castor canadensis",
+  "CHN|cacatua sulphurea",
+  "CHN|myocastor coypus",
+  "COL|anthropoides paradiseus",
+  "COL|cacatua galerita",
+  "COL|dromaius novaehollandiae",
+  "COL|lama glama",
+  "COL|macropus rufogriseus",
+  "COL|numida meleagris",
+  "COL|nymphicus hollandicus",
+  "COL|poephila acuticauda",
+  "COL|struthio camelus",
+  "COL|urva javanica",
+  "COM|viverricula indica",
+  "CPV|oryctolagus cuniculus",
+  "CRI|urva javanica"
+ ]
+}

@@ -1,0 +1,40 @@
+python 3.13.12 | Windows
+== step 1: rebuilding the audit from audit/inputs/
+  ran bpc_griis_geofence_v2.py     exit 0
+  ran bpc_geofence_higher.py       exit 0
+  ran build_pair_table.py          exit 0
+  ran gf7_versions.py              exit 0
+  griis_geofence_audit_v2.json       identical (all values)
+  geofence_higher_audit.json         identical (all values)
+  gf7_versions_out.json              identical (all values)
+  gbif_match_table.csv               identical (913 rows)
+  alien_pairs_country_species.csv    identical (2128 rows)
+  audit_by_country.csv               identical (174 rows)
+== step 2: manuscript values from audit/alien_pairs_country_species.csv
+  quantity                                                                     | manuscript                         | recomputed                         | match
+  Methods 2.2: pairs / species / countries                                     | 2,128 / 314 / 174                  | 2,128 / 314 / 174                  | yes
+  Results 3.1: suppressed / allowed pairs                                      | 1,244 / 884                        | 1,244 / 884                        | yes
+  Results 3.1: share suppressed, all pairs (%)                                 | 58.5                               | 58.5                               | yes
+  Results 3.1: share suppressed, mammal / bird pairs (%)                       | 56 / 62                            | 56 / 62                            | yes
+  Results 3.1: share suppressed, pairs flagged invasive (%)                    | 55.5                               | 55.5                               | yes
+  Results 3.1: share suppressed, without domestic and pet-origin species (%)   | 65.9                               | 65.9                               | yes
+  Results 3.1: species suppressed in every country where alien                 | 167                                | 167                                | yes
+  Results 3.1: Belgium, suppressed of pairs                                    | 88 of 105                          | 88 of 105                          | yes
+  Results 3.1: Japan, suppressed of pairs                                      | 29 of 39                           | 29 of 39                           | yes
+  Results 3.1: countries with >= 5 pairs / of these, suppressed > allowed      | 113 / 73                           | 113 / 73                           | yes
+  Results 3.1: muskrat, suppressed of alien countries                          | 44 of 44                           | 44 of 44                           | yes
+  Results 3.1: American mink, suppressed of alien countries                    | 35 of 35                           | 35 of 35                           | yes
+  Results 3.1: coypu, suppressed of alien countries                            | 50 of 52                           | 50 of 52                           | yes
+  Results 3.1: raccoon, suppressed of alien countries                          | 22 of 27                           | 22 of 27                           | yes
+  Results 3.1: raccoon dog, suppressed of alien countries                      | 23 of 30                           | 23 of 30                           | yes
+  Results 3.1: raccoon allowed in                                              | BLZ DEU ESP ITA POL                | BLZ DEU ESP ITA POL                | yes
+  Results 3.1: suppressed pairs whose family label is also not allowed         | 161 of 1,244                       | 161 of 1,244                       | yes
+  ESM, geofence versions: share suppressed (%), 2025-08-30, 2025-12-08, 2026-06-02, 2026-06-05, 2026-06-06, 2026-11-05, 2026-11-15 | 60.4, 60.4, 60.4, 57.3, 58.5, 58.5, 58.6 | 60.4, 60.4, 60.4, 57.3, 58.5, 58.5, 58.6 | yes
+  Online Resource 2: values by country (174 rows x 4 values) equal to audit_by_country.csv | all rows equal                     | all rows equal                     | yes
+  Online Resource 2: totals pairs / allowed / suppressed                       | 2,128 / 884 / 1,244                | 2,128 / 884 / 1,244                | yes
+  stored audit JSON: by_country and by_species equal to the table              | equal                              | equal                              | yes
+== step 3: higher-taxon labels from audit/outputs/geofence_higher_audit.json
+  ESM, higher taxa: distinct labels / allowed in all 249 countries             | 356 / 148                          | 356 / 148                          | yes
+  ESM, higher taxa: country allowances / without any species allowed (%)       | 44,455 / 23,242 (52%)              | 44,455 / 23,242 (52%)              | yes
+  ESM, higher taxa: label lines incl. the duplicate / allowed everywhere / allowances | 357 / 149 / 44,704                 | 357 / 149 / 44,704                 | yes
+== summary: 24 of 24 manuscript values reproduced; rebuild identical

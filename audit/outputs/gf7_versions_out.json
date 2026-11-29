@@ -1,0 +1,786 @@
+{
+ "versions": {
+  "2025-08-30": {
+   "suppressed_binomial": 1286,
+   "share_binomial": 60.43,
+   "suppressed_key": 1153,
+   "share_key": 54.18,
+   "pairs_key_absent": 240
+  },
+  "2025-12-08": {
+   "suppressed_binomial": 1285,
+   "share_binomial": 60.39,
+   "suppressed_key": 1285,
+   "share_key": 60.39,
+   "pairs_key_absent": 0
+  },
+  "2026-06-02": {
+   "suppressed_binomial": 1285,
+   "share_binomial": 60.39,
+   "suppressed_key": 1285,
+   "share_key": 60.39,
+   "pairs_key_absent": 0
+  },
+  "2026-06-05": {
+   "suppressed_binomial": 1219,
+   "share_binomial": 57.28,
+   "suppressed_key": 1219,
+   "share_key": 57.28,
+   "pairs_key_absent": 0
+  },
+  "2026-06-06": {
+   "suppressed_binomial": 1244,
+   "share_binomial": 58.46,
+   "suppressed_key": 1244,
+   "share_key": 58.46,
+   "pairs_key_absent": 0
+  },
+  "2026-11-05": {
+   "suppressed_binomial": 1244,
+   "share_binomial": 58.46,
+   "suppressed_key": 1244,
+   "share_key": 58.46,
+   "pairs_key_absent": 0
+  },
+  "2026-11-15": {
+   "suppressed_binomial": 1246,
+   "share_binomial": 58.55,
+   "suppressed_key": 1246,
+   "share_key": 58.55,
+   "pairs_key_absent": 0
+  }
+ },
+ "newly_allowed": [],
+ "newly_suppressed": [
+  [
+   "NZL",
+   "macropus eugenii"
+  ],
+  [
+   "NZL",
+   "macropus parma"
+  ]
+ ],
+ "fixes": {
+  "fixes_main_20261109": {
+   "lines": 18566,
+   "allow": 294,
+   "block": 18272,
+   "allow_excl_global": 45,
+   "by_country": {
+    "USA": 30,
+    "COL": 1,
+    "CAN": 14
+   }
+  },
+  "fixes_9fe909f81b": {
+   "lines": 18814,
+   "allow": 294,
+   "block": 18520,
+   "allow_excl_global": 45,
+   "by_country": {
+    "USA": 30,
+    "COL": 1,
+    "CAN": 14
+   }
+  }
+ },
+ "by_country_new": {
+  "AFG": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "AGO": {
+   "allowed": 4,
+   "blocked": 0
+  },
+  "ALB": {
+   "allowed": 4,
+   "blocked": 2
+  },
+  "ARE": {
+   "allowed": 8,
+   "blocked": 29
+  },
+  "ARG": {
+   "allowed": 14,
+   "blocked": 22
+  },
+  "ARM": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "ATG": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "AUS": {
+   "allowed": 46,
+   "blocked": 7
+  },
+  "AUT": {
+   "allowed": 9,
+   "blocked": 18
+  },
+  "AZE": {
+   "allowed": 0,
+   "blocked": 4
+  },
+  "BDI": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "BEL": {
+   "allowed": 17,
+   "blocked": 88
+  },
+  "BEN": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "BGR": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "BHR": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "BHS": {
+   "allowed": 12,
+   "blocked": 7
+  },
+  "BIH": {
+   "allowed": 6,
+   "blocked": 4
+  },
+  "BLR": {
+   "allowed": 4,
+   "blocked": 8
+  },
+  "BLZ": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "BOL": {
+   "allowed": 6,
+   "blocked": 10
+  },
+  "BRA": {
+   "allowed": 15,
+   "blocked": 7
+  },
+  "BRB": {
+   "allowed": 3,
+   "blocked": 9
+  },
+  "BRN": {
+   "allowed": 1,
+   "blocked": 2
+  },
+  "BTN": {
+   "allowed": 4,
+   "blocked": 2
+  },
+  "BWA": {
+   "allowed": 3,
+   "blocked": 2
+  },
+  "CAN": {
+   "allowed": 16,
+   "blocked": 2
+  },
+  "CHE": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "CHL": {
+   "allowed": 13,
+   "blocked": 11
+  },
+  "CHN": {
+   "allowed": 5,
+   "blocked": 8
+  },
+  "CIV": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "CMR": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "COD": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "COK": {
+   "allowed": 4,
+   "blocked": 5
+  },
+  "COL": {
+   "allowed": 14,
+   "blocked": 39
+  },
+  "COM": {
+   "allowed": 1,
+   "blocked": 6
+  },
+  "CPV": {
+   "allowed": 4,
+   "blocked": 5
+  },
+  "CRI": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "CUB": {
+   "allowed": 7,
+   "blocked": 20
+  },
+  "CYP": {
+   "allowed": 5,
+   "blocked": 9
+  },
+  "CZE": {
+   "allowed": 6,
+   "blocked": 17
+  },
+  "DEU": {
+   "allowed": 9,
+   "blocked": 26
+  },
+  "DJI": {
+   "allowed": 1,
+   "blocked": 2
+  },
+  "DMA": {
+   "allowed": 4,
+   "blocked": 7
+  },
+  "DNK": {
+   "allowed": 11,
+   "blocked": 26
+  },
+  "DOM": {
+   "allowed": 7,
+   "blocked": 8
+  },
+  "DZA": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "ECU": {
+   "allowed": 11,
+   "blocked": 37
+  },
+  "EGY": {
+   "allowed": 9,
+   "blocked": 3
+  },
+  "ESP": {
+   "allowed": 9,
+   "blocked": 12
+  },
+  "EST": {
+   "allowed": 8,
+   "blocked": 7
+  },
+  "ETH": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "FIN": {
+   "allowed": 1,
+   "blocked": 7
+  },
+  "FJI": {
+   "allowed": 4,
+   "blocked": 6
+  },
+  "FRA": {
+   "allowed": 14,
+   "blocked": 25
+  },
+  "FSM": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "GAB": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "GBR": {
+   "allowed": 20,
+   "blocked": 110
+  },
+  "GEO": {
+   "allowed": 0,
+   "blocked": 6
+  },
+  "GMB": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "GNB": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "GNQ": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "GRC": {
+   "allowed": 6,
+   "blocked": 4
+  },
+  "GRD": {
+   "allowed": 8,
+   "blocked": 8
+  },
+  "GTM": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "GUY": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "HRV": {
+   "allowed": 6,
+   "blocked": 8
+  },
+  "HTI": {
+   "allowed": 7,
+   "blocked": 6
+  },
+  "HUN": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "IDN": {
+   "allowed": 10,
+   "blocked": 6
+  },
+  "IND": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "IRL": {
+   "allowed": 10,
+   "blocked": 14
+  },
+  "IRN": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "IRQ": {
+   "allowed": 5,
+   "blocked": 2
+  },
+  "ISL": {
+   "allowed": 1,
+   "blocked": 8
+  },
+  "ISR": {
+   "allowed": 8,
+   "blocked": 5
+  },
+  "ITA": {
+   "allowed": 13,
+   "blocked": 20
+  },
+  "JAM": {
+   "allowed": 6,
+   "blocked": 9
+  },
+  "JOR": {
+   "allowed": 4,
+   "blocked": 2
+  },
+  "JPN": {
+   "allowed": 10,
+   "blocked": 29
+  },
+  "KAZ": {
+   "allowed": 0,
+   "blocked": 3
+  },
+  "KEN": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "KHM": {
+   "allowed": 3,
+   "blocked": 0
+  },
+  "KIR": {
+   "allowed": 1,
+   "blocked": 9
+  },
+  "KNA": {
+   "allowed": 6,
+   "blocked": 6
+  },
+  "KOR": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "KWT": {
+   "allowed": 5,
+   "blocked": 0
+  },
+  "LAO": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "LBR": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "LBY": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "LCA": {
+   "allowed": 6,
+   "blocked": 8
+  },
+  "LIE": {
+   "allowed": 1,
+   "blocked": 4
+  },
+  "LKA": {
+   "allowed": 8,
+   "blocked": 1
+  },
+  "LSO": {
+   "allowed": 3,
+   "blocked": 2
+  },
+  "LTU": {
+   "allowed": 8,
+   "blocked": 6
+  },
+  "LUX": {
+   "allowed": 3,
+   "blocked": 5
+  },
+  "LVA": {
+   "allowed": 7,
+   "blocked": 9
+  },
+  "MAR": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "MCO": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "MDA": {
+   "allowed": 4,
+   "blocked": 3
+  },
+  "MDG": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "MDV": {
+   "allowed": 0,
+   "blocked": 6
+  },
+  "MEX": {
+   "allowed": 11,
+   "blocked": 13
+  },
+  "MHL": {
+   "allowed": 3,
+   "blocked": 9
+  },
+  "MKD": {
+   "allowed": 5,
+   "blocked": 3
+  },
+  "MMR": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "MNE": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "MNG": {
+   "allowed": 2,
+   "blocked": 2
+  },
+  "MOZ": {
+   "allowed": 4,
+   "blocked": 0
+  },
+  "MUS": {
+   "allowed": 3,
+   "blocked": 11
+  },
+  "MWI": {
+   "allowed": 2,
+   "blocked": 0
+  },
+  "MYS": {
+   "allowed": 4,
+   "blocked": 1
+  },
+  "NAM": {
+   "allowed": 9,
+   "blocked": 1
+  },
+  "NER": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "NIC": {
+   "allowed": 2,
+   "blocked": 0
+  },
+  "NIU": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "NLD": {
+   "allowed": 9,
+   "blocked": 22
+  },
+  "NOR": {
+   "allowed": 5,
+   "blocked": 3
+  },
+  "NPL": {
+   "allowed": 5,
+   "blocked": 5
+  },
+  "NRU": {
+   "allowed": 0,
+   "blocked": 5
+  },
+  "NZL": {
+   "allowed": 32,
+   "blocked": 19
+  },
+  "OMN": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "PAN": {
+   "allowed": 2,
+   "blocked": 0
+  },
+  "PER": {
+   "allowed": 13,
+   "blocked": 10
+  },
+  "PHL": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "PLW": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "PNG": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "POL": {
+   "allowed": 12,
+   "blocked": 33
+  },
+  "PRK": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "PRT": {
+   "allowed": 9,
+   "blocked": 9
+  },
+  "PRY": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "PSE": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "QAT": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "ROU": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "RUS": {
+   "allowed": 32,
+   "blocked": 8
+  },
+  "RWA": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "SAU": {
+   "allowed": 8,
+   "blocked": 2
+  },
+  "SDN": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "SEN": {
+   "allowed": 3,
+   "blocked": 0
+  },
+  "SGP": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "SLB": {
+   "allowed": 3,
+   "blocked": 3
+  },
+  "SLE": {
+   "allowed": 1,
+   "blocked": 0
+  },
+  "SLV": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "SMR": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "SOM": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "SRB": {
+   "allowed": 3,
+   "blocked": 5
+  },
+  "SSD": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "STP": {
+   "allowed": 7,
+   "blocked": 6
+  },
+  "SVN": {
+   "allowed": 9,
+   "blocked": 22
+  },
+  "SWE": {
+   "allowed": 7,
+   "blocked": 35
+  },
+  "SWZ": {
+   "allowed": 3,
+   "blocked": 1
+  },
+  "SYC": {
+   "allowed": 5,
+   "blocked": 9
+  },
+  "TGO": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "THA": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "TJK": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "TKM": {
+   "allowed": 0,
+   "blocked": 2
+  },
+  "TON": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "TTO": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "TUN": {
+   "allowed": 0,
+   "blocked": 1
+  },
+  "TUR": {
+   "allowed": 1,
+   "blocked": 2
+  },
+  "TUV": {
+   "allowed": 1,
+   "blocked": 5
+  },
+  "TZA": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "UGA": {
+   "allowed": 1,
+   "blocked": 1
+  },
+  "UKR": {
+   "allowed": 6,
+   "blocked": 6
+  },
+  "URY": {
+   "allowed": 2,
+   "blocked": 6
+  },
+  "USA": {
+   "allowed": 30,
+   "blocked": 9
+  },
+  "VCT": {
+   "allowed": 3,
+   "blocked": 4
+  },
+  "VEN": {
+   "allowed": 5,
+   "blocked": 6
+  },
+  "VNM": {
+   "allowed": 4,
+   "blocked": 3
+  },
+  "VUT": {
+   "allowed": 9,
+   "blocked": 7
+  },
+  "WSM": {
+   "allowed": 2,
+   "blocked": 4
+  },
+  "YEM": {
+   "allowed": 2,
+   "blocked": 3
+  },
+  "ZAF": {
+   "allowed": 20,
+   "blocked": 23
+  },
+  "ZMB": {
+   "allowed": 2,
+   "blocked": 1
+  },
+  "ZWE": {
+   "allowed": 2,
+   "blocked": 1
+  }
+ }
+}

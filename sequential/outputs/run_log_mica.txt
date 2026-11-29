@@ -1,0 +1,22 @@
+mica check1 {'n': 29531, 'mass_mismatch': 0, 'max_abs_mass_diff': 0.0, 'reg_pick_mismatch': 0, 'newcomer_mismatch': 0} 2 s
+mica check2 {"30": {"n": 29531, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 787, "seqs_known_in_paper_but_not_with_evaluated_only": 1051, "coverage_site_mean": {"paper": 98.08578096420916, "full_side": 93.18517387509984, "full_strict": 90.76120754288732}, "coverage_site_mean_ge20": {"paper": 98.51784215382496, "full_side": 94.54278292035157, "full_strict": 92.73875756641853}}, "14": {"n": 29531, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 366, "seqs_known_in_paper_but_not_with_evaluated_only": 588, "coverage_site_mean": {"paper": 98.08578096420916, "full_side": 94.90977154866482, "full_strict": 93.08013631403722}, "coverage_site_mean_ge20": {"paper": 98.51784215382496, "full_side": 96.36882751589097, "full_strict": 95.19409391234193}}, "60": {"n": 29531, "mismatch_full_review_with_side_events_vs_paper_register_at_period_start": 0, "seqs_known_in_paper_but_not_at_period_start": 1276, "seqs_known_in_paper_but_not_with_evaluated_only": 1561, "coverage_site_mean": {"paper": 98.08578096420916, "full_side": 90.26446994472983, "full_strict": 88.04674208745887}, "coverage_site_mean_ge20": {"paper": 98.51784215382496, "full_side": 92.33729435168718, "full_strict": 90.42484176207128}}} 3 s
+mica open loop done 8 s
+mica min1 30 0.05 done 11 s
+mica min1 30 0.1 done 14 s
+mica min1 30 0.2 done 18 s
+mica min1 14 0.05 done 22 s
+mica min1 14 0.1 done 26 s
+mica min1 14 0.2 done 30 s
+mica min1 60 0.05 done 33 s
+mica min1 60 0.1 done 36 s
+mica min1 60 0.2 done 39 s
+mica carry 30 0.05 done 42 s
+mica carry 30 0.1 done 46 s
+mica carry 30 0.2 done 49 s
+mica carry 14 0.05 done 52 s
+mica carry 14 0.1 done 56 s
+mica carry 14 0.2 done 59 s
+mica carry 60 0.05 done 62 s
+mica carry 60 0.1 done 65 s
+mica carry 60 0.2 done 69 s
+mica written 69 s

@@ -1,0 +1,914 @@
+{
+ "wellington": {
+  "10": {
+   "alien": {
+    "n": 277,
+    "n_sites": 162,
+    "hits": 192,
+    "recall": 69.31407942238268,
+    "ci": [
+     63.888888888888886,
+     74.35897435897436
+    ],
+    "classes": {
+     "hedgehog": 71,
+     "Rattus": 63,
+     "possum": 49,
+     "cat": 45,
+     "mouse": 33,
+     "rabbit": 10,
+     "pig": 5,
+     "goat": 1
+    },
+    "by_class": {
+     "hedgehog": [
+      68,
+      71
+     ],
+     "Rattus": [
+      29,
+      63
+     ],
+     "possum": [
+      37,
+      49
+     ],
+     "cat": [
+      39,
+      45
+     ],
+     "mouse": [
+      6,
+      33
+     ],
+     "rabbit": [
+      8,
+      10
+     ],
+     "pig": [
+      4,
+      5
+     ],
+     "goat": [
+      1,
+      1
+     ]
+    }
+   },
+   "other": {
+    "n": 10,
+    "n_sites": 9,
+    "hits": 6,
+    "recall": 60.0,
+    "ci": [
+     27.272727272727273,
+     100.0
+    ],
+    "classes": {
+     "hare": 5,
+     "dog": 4,
+     "bird": 1
+    },
+    "by_class": {
+     "hare": [
+      5,
+      5
+     ],
+     "dog": [
+      0,
+      4
+     ],
+     "bird": [
+      1,
+      1
+     ]
+    }
+   }
+  },
+  "20": {
+   "alien": {
+    "n": 277,
+    "n_sites": 162,
+    "hits": 266,
+    "recall": 96.028880866426,
+    "ci": [
+     93.6842105263158,
+     98.1203007518797
+    ],
+    "classes": {
+     "hedgehog": 71,
+     "Rattus": 63,
+     "possum": 49,
+     "cat": 45,
+     "mouse": 33,
+     "rabbit": 10,
+     "pig": 5,
+     "goat": 1
+    }
+   },
+   "other": {
+    "n": 10,
+    "n_sites": 9,
+    "hits": 8,
+    "recall": 80.0,
+    "ci": [
+     50.0,
+     100.0
+    ],
+    "classes": {
+     "hare": 5,
+     "dog": 4,
+     "bird": 1
+    }
+   }
+  }
+ },
+ "mica": {
+  "10": {
+   "alien": {
+    "n": 36,
+    "n_sites": 25,
+    "hits": 16,
+    "recall": 44.44444444444444,
+    "ci": [
+     29.41176470588235,
+     61.76470588235294
+    ],
+    "classes": {
+     "Ondatra zibethicus": 11,
+     "Rattus norvegicus": 7,
+     "Anser anser": 5,
+     "Aix galericulata": 4,
+     "Alopochen aegyptiaca": 2,
+     "Felis catus": 2,
+     "Procyon lotor": 2,
+     "Branta canadensis": 1,
+     "Myocastor coypus": 1,
+     "Oryctolagus cuniculus": 1
+    },
+    "by_class": {
+     "Ondatra zibethicus": [
+      7,
+      11
+     ],
+     "Rattus norvegicus": [
+      5,
+      7
+     ],
+     "Anser anser": [
+      0,
+      5
+     ],
+     "Aix galericulata": [
+      0,
+      4
+     ],
+     "Alopochen aegyptiaca": [
+      0,
+      2
+     ],
+     "Felis catus": [
+      2,
+      2
+     ],
+     "Procyon lotor": [
+      2,
+      2
+     ],
+     "Branta canadensis": [
+      0,
+      1
+     ],
+     "Myocastor coypus": [
+      0,
+      1
+     ],
+     "Oryctolagus cuniculus": [
+      0,
+      1
+     ]
+    }
+   },
+   "other": {
+    "n": 193,
+    "n_sites": 44,
+    "hits": 97,
+    "recall": 50.259067357512954,
+    "ci": [
+     42.77777777777778,
+     57.83132530120482
+    ],
+    "classes": {
+     "Vulpes vulpes": 21,
+     "Martes foina": 16,
+     "Anas": 15,
+     "Fulica atra": 14,
+     "Anas strepera": 13,
+     "Gallinula chloropus": 11,
+     "Apodemus sylvaticus": 8,
+     "Anas crecca": 7,
+     "Lutra lutra": 7,
+     "Capreolus capreolus": 7,
+     "Mustela putorius": 7,
+     "Ardea cinerea": 7,
+     "Martes martes": 6,
+     "Martes": 5,
+     "Lepus europaeus": 5,
+     "Castor fiber": 4,
+     "Arvicola amphibius": 4,
+     "Anas platyrhynchos": 3,
+     "Strix aluco": 3,
+     "Rattus norvegicus": 3,
+     "Meles meles": 2,
+     "Acrocephalus schoenobaenus": 2,
+     "Acrocephalus scirpaceus": 2,
+     "Sus scrofa": 2,
+     "Anser anser": 2,
+     "Aythya fuligula": 2,
+     "Cygnus olor": 2,
+     "Bos taurus": 1,
+     "Fringilla coelebs": 1,
+     "Mustela erminea": 1,
+     "Podiceps cristatus": 1,
+     "Turdus iliacus": 1,
+     "Ardea alba": 1,
+     "Tringa ochropus": 1,
+     "Dendrocopos major": 1,
+     "Columba palumbus": 1,
+     "Ardea": 1,
+     "Turdus merula": 1,
+     "Soricidae": 1,
+     "Tyto alba": 1
+    },
+    "by_class": {
+     "Vulpes vulpes": [
+      21,
+      21
+     ],
+     "Martes foina": [
+      5,
+      16
+     ],
+     "Anas": [
+      1,
+      15
+     ],
+     "Fulica atra": [
+      4,
+      14
+     ],
+     "Anas strepera": [
+      1,
+      13
+     ],
+     "Gallinula chloropus": [
+      7,
+      11
+     ],
+     "Apodemus sylvaticus": [
+      4,
+      8
+     ],
+     "Anas crecca": [
+      0,
+      7
+     ],
+     "Lutra lutra": [
+      4,
+      7
+     ],
+     "Capreolus capreolus": [
+      5,
+      7
+     ],
+     "Mustela putorius": [
+      2,
+      7
+     ],
+     "Ardea cinerea": [
+      7,
+      7
+     ],
+     "Martes martes": [
+      1,
+      6
+     ],
+     "Martes": [
+      0,
+      5
+     ],
+     "Lepus europaeus": [
+      5,
+      5
+     ],
+     "Castor fiber": [
+      3,
+      4
+     ],
+     "Arvicola amphibius": [
+      0,
+      4
+     ],
+     "Anas platyrhynchos": [
+      3,
+      3
+     ],
+     "Strix aluco": [
+      3,
+      3
+     ],
+     "Rattus norvegicus": [
+      3,
+      3
+     ],
+     "Meles meles": [
+      2,
+      2
+     ],
+     "Acrocephalus schoenobaenus": [
+      2,
+      2
+     ],
+     "Acrocephalus scirpaceus": [
+      2,
+      2
+     ],
+     "Sus scrofa": [
+      2,
+      2
+     ],
+     "Anser anser": [
+      1,
+      2
+     ],
+     "Aythya fuligula": [
+      0,
+      2
+     ],
+     "Cygnus olor": [
+      1,
+      2
+     ],
+     "Bos taurus": [
+      1,
+      1
+     ],
+     "Fringilla coelebs": [
+      1,
+      1
+     ],
+     "Mustela erminea": [
+      1,
+      1
+     ],
+     "Podiceps cristatus": [
+      0,
+      1
+     ],
+     "Turdus iliacus": [
+      0,
+      1
+     ],
+     "Ardea alba": [
+      0,
+      1
+     ],
+     "Tringa ochropus": [
+      1,
+      1
+     ],
+     "Dendrocopos major": [
+      1,
+      1
+     ],
+     "Columba palumbus": [
+      1,
+      1
+     ],
+     "Ardea": [
+      0,
+      1
+     ],
+     "Turdus merula": [
+      1,
+      1
+     ],
+     "Soricidae": [
+      1,
+      1
+     ],
+     "Tyto alba": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "20": {
+   "alien": {
+    "n": 36,
+    "n_sites": 25,
+    "hits": 18,
+    "recall": 50.0,
+    "ci": [
+     35.483870967741936,
+     66.66666666666667
+    ],
+    "classes": {
+     "Ondatra zibethicus": 11,
+     "Rattus norvegicus": 7,
+     "Anser anser": 5,
+     "Aix galericulata": 4,
+     "Alopochen aegyptiaca": 2,
+     "Felis catus": 2,
+     "Procyon lotor": 2,
+     "Branta canadensis": 1,
+     "Myocastor coypus": 1,
+     "Oryctolagus cuniculus": 1
+    }
+   },
+   "other": {
+    "n": 193,
+    "n_sites": 44,
+    "hits": 118,
+    "recall": 61.13989637305699,
+    "ci": [
+     52.94117647058823,
+     69.0376569037657
+    ],
+    "classes": {
+     "Vulpes vulpes": 21,
+     "Martes foina": 16,
+     "Anas": 15,
+     "Fulica atra": 14,
+     "Anas strepera": 13,
+     "Gallinula chloropus": 11,
+     "Apodemus sylvaticus": 8,
+     "Anas crecca": 7,
+     "Lutra lutra": 7,
+     "Capreolus capreolus": 7,
+     "Mustela putorius": 7,
+     "Ardea cinerea": 7,
+     "Martes martes": 6,
+     "Martes": 5,
+     "Lepus europaeus": 5,
+     "Castor fiber": 4,
+     "Arvicola amphibius": 4,
+     "Anas platyrhynchos": 3,
+     "Strix aluco": 3,
+     "Rattus norvegicus": 3,
+     "Meles meles": 2,
+     "Acrocephalus schoenobaenus": 2,
+     "Acrocephalus scirpaceus": 2,
+     "Sus scrofa": 2,
+     "Anser anser": 2,
+     "Aythya fuligula": 2,
+     "Cygnus olor": 2,
+     "Bos taurus": 1,
+     "Fringilla coelebs": 1,
+     "Mustela erminea": 1,
+     "Podiceps cristatus": 1,
+     "Turdus iliacus": 1,
+     "Ardea alba": 1,
+     "Tringa ochropus": 1,
+     "Dendrocopos major": 1,
+     "Columba palumbus": 1,
+     "Ardea": 1,
+     "Turdus merula": 1,
+     "Soricidae": 1,
+     "Tyto alba": 1
+    }
+   }
+  }
+ },
+ "lux": {
+  "10": {
+   "alien": {
+    "n": 123,
+    "n_sites": 114,
+    "hits": 114,
+    "recall": 92.6829268292683,
+    "ci": [
+     88.0,
+     96.7741935483871
+    ],
+    "classes": {
+     "Procyon lotor": 105,
+     "Dama dama": 12,
+     "Felis catus": 3,
+     "Sus scrofa": 2,
+     "Branta canadensis": 1
+    },
+    "by_class": {
+     "Procyon lotor": [
+      102,
+      105
+     ],
+     "Dama dama": [
+      9,
+      12
+     ],
+     "Felis catus": [
+      0,
+      3
+     ],
+     "Sus scrofa": [
+      2,
+      2
+     ],
+     "Branta canadensis": [
+      1,
+      1
+     ]
+    }
+   },
+   "other": {
+    "n": 2056,
+    "n_sites": 290,
+    "hits": 1581,
+    "recall": 76.89688715953308,
+    "ci": [
+     75.11024007839295,
+     78.51888180480628
+    ],
+    "classes": {
+     "Martes martes": 184,
+     "Turdus merula": 180,
+     "Sciurus vulgaris": 138,
+     "Sus scrofa": 130,
+     "Felis silvestris": 115,
+     "Vulpes vulpes": 112,
+     "Capreolus capreolus": 104,
+     "Columba palumbus": 103,
+     "Meles meles": 96,
+     "Lepus europaeus": 90,
+     "Martes foina": 78,
+     "Parus major": 78,
+     "Garrulus glandarius": 67,
+     "Mustela putorius": 62,
+     "Erithacus rubecula": 58,
+     "Fringilla coelebs": 54,
+     "Cervus elaphus": 51,
+     "Dendrocopos major": 47,
+     "Felis catus": 38,
+     "Turdus philomelos": 34,
+     "Sturnus vulgaris": 25,
+     "Corvus corone": 21,
+     "Scolopax rusticola": 19,
+     "Prunella modularis": 15,
+     "Anas platyrhynchos": 15,
+     "Erinaceus europaeus": 15,
+     "Buteo buteo": 14,
+     "Sitta europaea": 14,
+     "Cyanistes caeruleus": 10,
+     "Picus viridis": 10,
+     "Ardea cinerea": 9,
+     "Turdus iliacus": 8,
+     "Dryocopus martius": 7,
+     "Ovis musimon": 6,
+     "Strix aluco": 5,
+     "Pica pica": 4,
+     "Mustela erminea": 3,
+     "Mustela nivalis": 3,
+     "Accipiter nisus": 3,
+     "Pyrrhula pyrrhula": 3,
+     "Oryctolagus cuniculus": 3,
+     "Gallinula chloropus": 2,
+     "Bos taurus": 2,
+     "Equus caballus": 2,
+     "Poecile palustris": 2,
+     "Ciconia nigra": 2,
+     "Rattus norvegicus": 2,
+     "Turdus viscivorus": 2,
+     "Glis glis": 2,
+     "Troglodytes troglodytes": 2,
+     "Turdus pilaris": 1,
+     "Streptopelia turtur": 1,
+     "Castor fiber": 1,
+     "Tachybaptus ruficollis": 1,
+     "Fulica atra": 1,
+     "Fringilla montifringilla": 1,
+     "Capra hircus": 1
+    },
+    "by_class": {
+     "Martes martes": [
+      95,
+      184
+     ],
+     "Turdus merula": [
+      130,
+      180
+     ],
+     "Sciurus vulgaris": [
+      134,
+      138
+     ],
+     "Sus scrofa": [
+      129,
+      130
+     ],
+     "Felis silvestris": [
+      93,
+      115
+     ],
+     "Vulpes vulpes": [
+      111,
+      112
+     ],
+     "Capreolus capreolus": [
+      103,
+      104
+     ],
+     "Columba palumbus": [
+      101,
+      103
+     ],
+     "Meles meles": [
+      84,
+      96
+     ],
+     "Lepus europaeus": [
+      85,
+      90
+     ],
+     "Martes foina": [
+      19,
+      78
+     ],
+     "Parus major": [
+      59,
+      78
+     ],
+     "Garrulus glandarius": [
+      66,
+      67
+     ],
+     "Mustela putorius": [
+      14,
+      62
+     ],
+     "Erithacus rubecula": [
+      43,
+      58
+     ],
+     "Fringilla coelebs": [
+      51,
+      54
+     ],
+     "Cervus elaphus": [
+      33,
+      51
+     ],
+     "Dendrocopos major": [
+      47,
+      47
+     ],
+     "Felis catus": [
+      2,
+      38
+     ],
+     "Turdus philomelos": [
+      11,
+      34
+     ],
+     "Sturnus vulgaris": [
+      13,
+      25
+     ],
+     "Corvus corone": [
+      16,
+      21
+     ],
+     "Scolopax rusticola": [
+      16,
+      19
+     ],
+     "Prunella modularis": [
+      10,
+      15
+     ],
+     "Anas platyrhynchos": [
+      15,
+      15
+     ],
+     "Erinaceus europaeus": [
+      10,
+      15
+     ],
+     "Buteo buteo": [
+      14,
+      14
+     ],
+     "Sitta europaea": [
+      5,
+      14
+     ],
+     "Cyanistes caeruleus": [
+      7,
+      10
+     ],
+     "Picus viridis": [
+      10,
+      10
+     ],
+     "Ardea cinerea": [
+      9,
+      9
+     ],
+     "Turdus iliacus": [
+      3,
+      8
+     ],
+     "Dryocopus martius": [
+      7,
+      7
+     ],
+     "Ovis musimon": [
+      5,
+      6
+     ],
+     "Strix aluco": [
+      5,
+      5
+     ],
+     "Pica pica": [
+      3,
+      4
+     ],
+     "Mustela erminea": [
+      0,
+      3
+     ],
+     "Mustela nivalis": [
+      0,
+      3
+     ],
+     "Accipiter nisus": [
+      0,
+      3
+     ],
+     "Pyrrhula pyrrhula": [
+      1,
+      3
+     ],
+     "Oryctolagus cuniculus": [
+      2,
+      3
+     ],
+     "Gallinula chloropus": [
+      2,
+      2
+     ],
+     "Bos taurus": [
+      2,
+      2
+     ],
+     "Equus caballus": [
+      2,
+      2
+     ],
+     "Poecile palustris": [
+      1,
+      2
+     ],
+     "Ciconia nigra": [
+      2,
+      2
+     ],
+     "Rattus norvegicus": [
+      2,
+      2
+     ],
+     "Turdus viscivorus": [
+      0,
+      2
+     ],
+     "Glis glis": [
+      2,
+      2
+     ],
+     "Troglodytes troglodytes": [
+      2,
+      2
+     ],
+     "Turdus pilaris": [
+      0,
+      1
+     ],
+     "Streptopelia turtur": [
+      1,
+      1
+     ],
+     "Castor fiber": [
+      1,
+      1
+     ],
+     "Tachybaptus ruficollis": [
+      1,
+      1
+     ],
+     "Fulica atra": [
+      1,
+      1
+     ],
+     "Fringilla montifringilla": [
+      1,
+      1
+     ],
+     "Capra hircus": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "20": {
+   "alien": {
+    "n": 123,
+    "n_sites": 114,
+    "hits": 115,
+    "recall": 93.4959349593496,
+    "ci": [
+     89.14728682170542,
+     97.52066115702479
+    ],
+    "classes": {
+     "Procyon lotor": 105,
+     "Dama dama": 12,
+     "Felis catus": 3,
+     "Sus scrofa": 2,
+     "Branta canadensis": 1
+    }
+   },
+   "other": {
+    "n": 2056,
+    "n_sites": 290,
+    "hits": 1795,
+    "recall": 87.30544747081711,
+    "ci": [
+     85.93137254901961,
+     88.64292589027912
+    ],
+    "classes": {
+     "Martes martes": 184,
+     "Turdus merula": 180,
+     "Sciurus vulgaris": 138,
+     "Sus scrofa": 130,
+     "Felis silvestris": 115,
+     "Vulpes vulpes": 112,
+     "Capreolus capreolus": 104,
+     "Columba palumbus": 103,
+     "Meles meles": 96,
+     "Lepus europaeus": 90,
+     "Martes foina": 78,
+     "Parus major": 78,
+     "Garrulus glandarius": 67,
+     "Mustela putorius": 62,
+     "Erithacus rubecula": 58,
+     "Fringilla coelebs": 54,
+     "Cervus elaphus": 51,
+     "Dendrocopos major": 47,
+     "Felis catus": 38,
+     "Turdus philomelos": 34,
+     "Sturnus vulgaris": 25,
+     "Corvus corone": 21,
+     "Scolopax rusticola": 19,
+     "Prunella modularis": 15,
+     "Anas platyrhynchos": 15,
+     "Erinaceus europaeus": 15,
+     "Buteo buteo": 14,
+     "Sitta europaea": 14,
+     "Cyanistes caeruleus": 10,
+     "Picus viridis": 10,
+     "Ardea cinerea": 9,
+     "Turdus iliacus": 8,
+     "Dryocopus martius": 7,
+     "Ovis musimon": 6,
+     "Strix aluco": 5,
+     "Pica pica": 4,
+     "Mustela erminea": 3,
+     "Mustela nivalis": 3,
+     "Accipiter nisus": 3,
+     "Pyrrhula pyrrhula": 3,
+     "Oryctolagus cuniculus": 3,
+     "Gallinula chloropus": 2,
+     "Bos taurus": 2,
+     "Equus caballus": 2,
+     "Poecile palustris": 2,
+     "Ciconia nigra": 2,
+     "Rattus norvegicus": 2,
+     "Turdus viscivorus": 2,
+     "Glis glis": 2,
+     "Troglodytes troglodytes": 2,
+     "Turdus pilaris": 1,
+     "Streptopelia turtur": 1,
+     "Castor fiber": 1,
+     "Tachybaptus ruficollis": 1,
+     "Fulica atra": 1,
+     "Fringilla montifringilla": 1,
+     "Capra hircus": 1
+    }
+   }
+  }
+ }
+}

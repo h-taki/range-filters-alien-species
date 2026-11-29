@@ -1,0 +1,5433 @@
+{
+ "nkhotakota": {
+  "name": "nkhotakota",
+  "n_units": 4410,
+  "n_eval": 4284,
+  "info": {
+   "nk_units_time_missing": 0,
+   "nk_units_time_ambiguous": 0,
+   "nk_units_time_moved": 1903,
+   "nk_burn_decision_differs": 0
+  },
+  "counts": {
+   "n_eval": 4284,
+   "known": 3991,
+   "unreg": 293,
+   "sites": 68,
+   "sites_known": 67,
+   "sites_unreg": 66,
+   "unreg_species_rank": 239,
+   "sites_unreg_species_rank": 63,
+   "unreg_kinds": {
+    "species": 239,
+    "genus": 28,
+    "family": 16,
+    "class": 10
+   },
+   "unreg_distinct_site_class": 293,
+   "site_countries": {
+    "MWI": 68
+   },
+   "tod": {
+    "night": 2125,
+    "day": 2159
+   }
+  },
+  "known": {
+   "n": 3991,
+   "none": {
+    "higher_rollup": 23.753445251816586,
+    "wrong_species": 23.95389626659985,
+    "species": 30.618892508143325,
+    "wrong_higher": 7.742420446003508,
+    "blank_unknown": 1.0523678276121273,
+    "lineage_rollup": 12.878977699824606
+   },
+   "none_counts": {
+    "higher_rollup": 948,
+    "wrong_species": 956,
+    "species": 1222,
+    "wrong_higher": 309,
+    "blank_unknown": 42,
+    "lineage_rollup": 514
+   },
+   "geo": {
+    "higher_rollup": 23.978952643447755,
+    "lineage_rollup": 26.083688298672016,
+    "species": 27.261338010523676,
+    "wrong_higher": 18.291155098972688,
+    "wrong_species": 3.332498120771736,
+    "blank_unknown": 1.0523678276121273
+   },
+   "geo_counts": {
+    "higher_rollup": 957,
+    "lineage_rollup": 1041,
+    "species": 1088,
+    "wrong_higher": 730,
+    "wrong_species": 133,
+    "blank_unknown": 42
+   },
+   "site_max": {
+    "species": 74.24204460035078,
+    "reassigned": 25.757955399649212
+   },
+   "site_max_counts": {
+    "species": 2963,
+    "reassigned": 1028
+   },
+   "reg_max": {
+    "species": 77.52442996742671,
+    "reassigned": 22.475570032573287
+   },
+   "reg_max_counts": {
+    "species": 3094,
+    "reassigned": 897
+   },
+   "reg_anc": {
+    "higher_rollup": 39.43873715860687,
+    "lineage_rollup": 24.981207717364068,
+    "species": 30.618892508143325,
+    "blank_unknown": 1.0523678276121273,
+    "wrong_higher": 3.232272613380105,
+    "wrong_species": 0.6765221748935104
+   },
+   "reg_anc_counts": {
+    "higher_rollup": 1574,
+    "lineage_rollup": 997,
+    "species": 1222,
+    "blank_unknown": 42,
+    "wrong_higher": 129,
+    "wrong_species": 27
+   }
+  },
+  "newcomer": {
+   "n": 293,
+   "none": {
+    "wrong_higher": 8.532423208191126,
+    "lineage_rollup": 13.310580204778159,
+    "wrong_species": 16.040955631399317,
+    "species": 25.597269624573375,
+    "higher_rollup": 35.153583617747444,
+    "blank_unknown": 1.3651877133105803
+   },
+   "none_counts": {
+    "wrong_higher": 25,
+    "lineage_rollup": 39,
+    "wrong_species": 47,
+    "species": 75,
+    "higher_rollup": 103,
+    "blank_unknown": 4
+   },
+   "geo": {
+    "wrong_higher": 13.310580204778159,
+    "lineage_rollup": 18.43003412969283,
+    "wrong_species": 6.143344709897611,
+    "species": 25.25597269624573,
+    "higher_rollup": 35.49488054607509,
+    "blank_unknown": 1.3651877133105803
+   },
+   "geo_counts": {
+    "wrong_higher": 39,
+    "lineage_rollup": 54,
+    "wrong_species": 18,
+    "species": 74,
+    "higher_rollup": 104,
+    "blank_unknown": 4
+   },
+   "site_max": {
+    "reassigned": 28.327645051194537,
+    "species": 71.67235494880546
+   },
+   "site_max_counts": {
+    "reassigned": 83,
+    "species": 210
+   },
+   "reg_max": {
+    "reassigned": 100.0
+   },
+   "reg_max_counts": {
+    "reassigned": 293
+   },
+   "reg_anc": {
+    "wrong_higher": 5.802047781569966,
+    "lineage_rollup": 17.747440273037544,
+    "wrong_species": 2.7303754266211606,
+    "higher_rollup": 72.01365187713311,
+    "blank_unknown": 1.3651877133105803,
+    "species": 0.3412969283276451
+   },
+   "reg_anc_counts": {
+    "wrong_higher": 17,
+    "lineage_rollup": 52,
+    "wrong_species": 8,
+    "higher_rollup": 211,
+    "blank_unknown": 4,
+    "species": 1
+   }
+  },
+  "known_correct": {
+   "none": 30.618892508143325,
+   "geo": 27.261338010523676,
+   "register": 77.52442996742671,
+   "site_list": 74.24204460035078,
+   "majority": 14.733149586569782
+  },
+  "reg_minus_geo": {
+   "mean": 50.263091956903025,
+   "ci": [
+    46.6311856654964,
+    53.83594313266041
+   ]
+  },
+  "absorb": {
+   "n": 293,
+   "pairs": [
+    [
+     "genet -> african_civet",
+     8
+    ],
+    [
+     "southern_reedbuck -> cape_bushbuck",
+     8
+    ],
+    [
+     "southern_ground_hornbill -> bird",
+     8
+    ],
+    [
+     "serval -> genet",
+     7
+    ],
+    [
+     "common_eland -> sable",
+     7
+    ],
+    [
+     "roan -> sable",
+     6
+    ],
+    [
+     "scrub_hare -> bird",
+     6
+    ],
+    [
+     "plains_zebra -> bird",
+     6
+    ],
+    [
+     "african_civet -> bushpig",
+     5
+    ],
+    [
+     "african_civet -> genet",
+     5
+    ],
+    [
+     "common_eland -> cape_bushbuck",
+     5
+    ],
+    [
+     "greater_kudu -> cape_bushbuck",
+     5
+    ],
+    [
+     "cape_buffalo -> bird",
+     4
+    ],
+    [
+     "mongoose -> bird",
+     4
+    ],
+    [
+     "mongoose -> genet",
+     4
+    ],
+    [
+     "impala -> common_waterbuck",
+     4
+    ],
+    [
+     "southern_ground_hornbill -> genet",
+     4
+    ],
+    [
+     "klipspringer -> common_duiker",
+     4
+    ],
+    [
+     "honey_badger -> mongoose",
+     3
+    ],
+    [
+     "serval -> bird",
+     3
+    ],
+    [
+     "aardvark -> mongoose",
+     3
+    ],
+    [
+     "honey_badger -> cape_porcupine",
+     3
+    ],
+    [
+     "aardvark -> bushpig",
+     3
+    ],
+    [
+     "bird -> human",
+     3
+    ],
+    [
+     "southern_ground_hornbill -> mongoose",
+     3
+    ]
+   ],
+   "closeness_counts": {
+    "other": 219,
+    "family": 57,
+    "genus": 17
+   },
+   "split": {
+    "other": 147,
+    "species_to_species": 144,
+    "coarse": 2
+   },
+   "species_to_species_pairs": [
+    [
+     "southern_reedbuck -> cape_bushbuck",
+     8
+    ],
+    [
+     "common_eland -> sable",
+     7
+    ],
+    [
+     "roan -> sable",
+     6
+    ],
+    [
+     "african_civet -> bushpig",
+     5
+    ],
+    [
+     "common_eland -> cape_bushbuck",
+     5
+    ],
+    [
+     "greater_kudu -> cape_bushbuck",
+     5
+    ],
+    [
+     "impala -> common_waterbuck",
+     4
+    ],
+    [
+     "klipspringer -> common_duiker",
+     4
+    ],
+    [
+     "honey_badger -> cape_porcupine",
+     3
+    ],
+    [
+     "aardvark -> bushpig",
+     3
+    ],
+    [
+     "cape_buffalo -> human",
+     3
+    ],
+    [
+     "roan -> cape_bushbuck",
+     2
+    ],
+    [
+     "leopard -> human",
+     2
+    ],
+    [
+     "serval -> common_duiker",
+     2
+    ],
+    [
+     "african_civet -> cape_porcupine",
+     2
+    ],
+    [
+     "cape_buffalo -> common_eland",
+     2
+    ],
+    [
+     "cape_buffalo -> plains_zebra",
+     2
+    ],
+    [
+     "southern_reedbuck -> greater_kudu",
+     2
+    ],
+    [
+     "honey_badger -> bushpig",
+     2
+    ],
+    [
+     "domestic_dog -> human",
+     2
+    ]
+   ]
+  },
+  "focus": {
+   "yellow_baboon": {
+    "MWI": {
+     "n": 135,
+     "none_species": 0,
+     "geo_species": 0,
+     "geo_cat": {
+      "lineage_rollup": 126,
+      "higher_rollup": 5,
+      "wrong_higher": 4
+     },
+     "geo_out": [
+      [
+       "cercopithecidae family",
+       106
+      ],
+      [
+       "baboon species",
+       20
+      ],
+      [
+       "animal",
+       3
+      ],
+      [
+       "canis species",
+       3
+      ],
+      [
+       "mammal",
+       2
+      ]
+     ],
+     "none_out": [
+      [
+       "kinda baboon",
+       85
+      ],
+      [
+       "baboon species",
+       20
+      ],
+      [
+       "cercopithecidae family",
+       8
+      ],
+      [
+       "macaque species",
+       5
+      ]
+     ],
+     "known": 135,
+     "reg_correct_known": 132
+    },
+    "ALL": {
+     "n": 135,
+     "none_species": 0,
+     "geo_species": 0,
+     "geo_cat": {
+      "lineage_rollup": 126,
+      "higher_rollup": 5,
+      "wrong_higher": 4
+     },
+     "geo_out": [
+      [
+       "cercopithecidae family",
+       106
+      ],
+      [
+       "baboon species",
+       20
+      ],
+      [
+       "animal",
+       3
+      ],
+      [
+       "canis species",
+       3
+      ],
+      [
+       "mammal",
+       2
+      ]
+     ],
+     "none_out": [
+      [
+       "kinda baboon",
+       85
+      ],
+      [
+       "baboon species",
+       20
+      ],
+      [
+       "cercopithecidae family",
+       8
+      ],
+      [
+       "macaque species",
+       5
+      ]
+     ],
+     "known": 135,
+     "reg_correct_known": 132
+    }
+   },
+   "bushpig": {
+    "MWI": {
+     "n": 257,
+     "none_species": 70,
+     "geo_species": 70,
+     "geo_cat": {
+      "higher_rollup": 34,
+      "lineage_rollup": 138,
+      "blank_unknown": 3,
+      "species": 70,
+      "wrong_higher": 9,
+      "wrong_species": 3
+     },
+     "geo_out": [
+      [
+       "suidae family",
+       137
+      ],
+      [
+       "bushpig",
+       70
+      ],
+      [
+       "mammal",
+       18
+      ],
+      [
+       "animal",
+       9
+      ],
+      [
+       "artiodactyla order",
+       7
+      ]
+     ],
+     "none_out": [
+      [
+       "wild boar",
+       115
+      ],
+      [
+       "bushpig",
+       70
+      ],
+      [
+       "suidae family",
+       22
+      ],
+      [
+       "mammal",
+       18
+      ]
+     ],
+     "known": 257,
+     "reg_correct_known": 205
+    },
+    "ALL": {
+     "n": 257,
+     "none_species": 70,
+     "geo_species": 70,
+     "geo_cat": {
+      "higher_rollup": 34,
+      "lineage_rollup": 138,
+      "blank_unknown": 3,
+      "species": 70,
+      "wrong_higher": 9,
+      "wrong_species": 3
+     },
+     "geo_out": [
+      [
+       "suidae family",
+       137
+      ],
+      [
+       "bushpig",
+       70
+      ],
+      [
+       "mammal",
+       18
+      ],
+      [
+       "animal",
+       9
+      ],
+      [
+       "artiodactyla order",
+       7
+      ]
+     ],
+     "none_out": [
+      [
+       "wild boar",
+       115
+      ],
+      [
+       "bushpig",
+       70
+      ],
+      [
+       "suidae family",
+       22
+      ],
+      [
+       "mammal",
+       18
+      ]
+     ],
+     "known": 257,
+     "reg_correct_known": 205
+    }
+   },
+   "greater_kudu": {
+    "MWI": {
+     "n": 253,
+     "none_species": 76,
+     "geo_species": 76,
+     "geo_cat": {
+      "wrong_higher": 108,
+      "higher_rollup": 50,
+      "lineage_rollup": 12,
+      "wrong_species": 7,
+      "species": 76
+     },
+     "geo_out": [
+      [
+       "cervidae family",
+       106
+      ],
+      [
+       "greater kudu",
+       76
+      ],
+      [
+       "artiodactyla order",
+       33
+      ],
+      [
+       "animal",
+       12
+      ],
+      [
+       "bovidae family",
+       11
+      ]
+     ],
+     "none_out": [
+      [
+       "greater kudu",
+       76
+      ],
+      [
+       "white-tailed deer",
+       39
+      ],
+      [
+       "artiodactyla order",
+       33
+      ],
+      [
+       "cervidae family",
+       23
+      ]
+     ],
+     "known": 243,
+     "reg_correct_known": 157
+    },
+    "ALL": {
+     "n": 253,
+     "none_species": 76,
+     "geo_species": 76,
+     "geo_cat": {
+      "wrong_higher": 108,
+      "higher_rollup": 50,
+      "lineage_rollup": 12,
+      "wrong_species": 7,
+      "species": 76
+     },
+     "geo_out": [
+      [
+       "cervidae family",
+       106
+      ],
+      [
+       "greater kudu",
+       76
+      ],
+      [
+       "artiodactyla order",
+       33
+      ],
+      [
+       "animal",
+       12
+      ],
+      [
+       "bovidae family",
+       11
+      ]
+     ],
+     "none_out": [
+      [
+       "greater kudu",
+       76
+      ],
+      [
+       "white-tailed deer",
+       39
+      ],
+      [
+       "artiodactyla order",
+       33
+      ],
+      [
+       "cervidae family",
+       23
+      ]
+     ],
+     "known": 243,
+     "reg_correct_known": 157
+    }
+   }
+  },
+  "strat_vs_classifier_eval": {
+   "10": {
+    "n_sites": 47,
+    "n_sites_with_new": 47,
+    "checks_total": 408,
+    "m0_false": 1.5319148936170213,
+    "m0_new": 48.900850218368824,
+    "m3_new": 40.08093845146577,
+    "diff": {
+     "mean": -8.819911766903072,
+     "ci": [
+      -13.666710888742376,
+      -3.962457681564132
+     ]
+    },
+    "n_sites_strat_below_clf": 32
+   },
+   "20": {
+    "n_sites": 47,
+    "n_sites_with_new": 47,
+    "checks_total": 816,
+    "m0_false": 1.5319148936170213,
+    "m0_new": 48.900850218368824,
+    "m3_new": 62.53457737122681,
+    "diff": {
+     "mean": 13.633727152857972,
+     "ci": [
+      8.688282813613572,
+      18.433368751520348
+     ]
+    },
+    "n_sites_strat_below_clf": 11
+   }
+  },
+  "mclass": {
+   "n_multi_match_rows": 47,
+   "n_false_name_rows": 36
+  },
+  "alerts_posthoc": {
+   "2": {
+    "recall_species_rank": 15.062761506276152
+   },
+   "5": {
+    "recall_species_rank": 25.94142259414226
+   },
+   "10": {
+    "recall_species_rank": 41.00418410041841,
+    "recall_species_rank_ci_posthoc_stream": [
+     33.85142481116961,
+     48.869031917699814
+    ]
+   },
+   "20": {
+    "recall_species_rank": 61.50627615062761
+   },
+   "30": {
+    "recall_species_rank": 74.89539748953975
+   }
+  },
+  "strat_vs_classifier_species_rank": {
+   "10": {
+    "n_sites": 47,
+    "m0_new": 48.98494531473254,
+    "m3_new": 40.3247335997336,
+    "diff": {
+     "mean": -8.66021171499895,
+     "ci": [
+      -13.660527405514111,
+      -3.7433823844595127
+     ]
+    }
+   },
+   "20": {
+    "n_sites": 47,
+    "m0_new": 48.98494531473254,
+    "m3_new": 62.70279968258693,
+    "diff": {
+     "mean": 13.717854367854365,
+     "ci": [
+      9.074732195995493,
+      18.861430601018363
+     ]
+    }
+   }
+  },
+  "review": {
+   "main": {
+    "2": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 90,
+     "checks_sites_with_new": 90,
+     "classifier": 48.900850218368824,
+     "stratified": 11.602752343573103,
+     "random": 10.459547548492608,
+     "strat_minus_random": {
+      "mean": 1.1432047950804944,
+      "ci": [
+       0.524033447184672,
+       1.793514635432451
+      ],
+      "sites_better": 26,
+      "sites_equal": 9,
+      "sites_worse": 12
+     },
+     "strat_minus_classifier": {
+      "mean": -37.29809787479572,
+      "ci": [
+       -42.41084166010561,
+       -32.16208762596888
+      ]
+     }
+    },
+    "5": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 205,
+     "checks_sites_with_new": 205,
+     "classifier": 48.900850218368824,
+     "stratified": 23.587322214011827,
+     "random": 19.872667972374845,
+     "strat_minus_random": {
+      "mean": 3.714654241636983,
+      "ci": [
+       2.262539031891923,
+       5.201718276271005
+      ],
+      "sites_better": 36,
+      "sites_equal": 2,
+      "sites_worse": 9
+     },
+     "strat_minus_classifier": {
+      "mean": -25.313528004357,
+      "ci": [
+       -30.22005366209829,
+       -20.438468981536847
+      ]
+     }
+    },
+    "10": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 408,
+     "checks_sites_with_new": 408,
+     "classifier": 48.900850218368824,
+     "stratified": 40.08093845146577,
+     "random": 31.704561043623038,
+     "strat_minus_random": {
+      "mean": 8.37637740784273,
+      "ci": [
+       5.9738015482310995,
+       10.989967841367324
+      ],
+      "sites_better": 41,
+      "sites_equal": 0,
+      "sites_worse": 6
+     },
+     "strat_minus_classifier": {
+      "mean": -8.819911766903072,
+      "ci": [
+       -13.827867174813896,
+       -3.803732632661311
+      ]
+     }
+    },
+    "20": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 816,
+     "checks_sites_with_new": 816,
+     "classifier": 48.900850218368824,
+     "stratified": 62.53457737122681,
+     "random": 49.53786403654824,
+     "strat_minus_random": {
+      "mean": 12.996713334678558,
+      "ci": [
+       9.79452044584974,
+       16.23375335940582
+      ],
+      "sites_better": 44,
+      "sites_equal": 0,
+      "sites_worse": 3
+     },
+     "strat_minus_classifier": {
+      "mean": 13.633727152857972,
+      "ci": [
+       8.810516444856367,
+       18.633143000145708
+      ]
+     }
+    },
+    "30": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 1224,
+     "checks_sites_with_new": 1224,
+     "classifier": 48.900850218368824,
+     "stratified": 74.94973401211791,
+     "random": 61.23309770870867,
+     "strat_minus_random": {
+      "mean": 13.71663630340924,
+      "ci": [
+       10.840990143629217,
+       16.59327549636941
+      ],
+      "sites_better": 44,
+      "sites_equal": 0,
+      "sites_worse": 3
+     },
+     "strat_minus_classifier": {
+      "mean": 26.048883793749084,
+      "ci": [
+       21.72559711552235,
+       30.65803960780782
+      ]
+     }
+    }
+   },
+   "species_rank": {
+    "2": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 90,
+     "checks_sites_with_new": 90,
+     "classifier": 48.98494531473254,
+     "stratified": 11.51730763326508,
+     "random": 10.69971482418291,
+     "strat_minus_random": {
+      "mean": 0.8175928090821707,
+      "ci": [
+       -0.008177692579288827,
+       1.7098364460598499
+      ],
+      "sites_better": 26,
+      "sites_equal": 2,
+      "sites_worse": 19
+     },
+     "strat_minus_classifier": {
+      "mean": -37.46763768146747,
+      "ci": [
+       -42.750099111881035,
+       -32.09532147226297
+      ]
+     }
+    },
+    "5": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 205,
+     "checks_sites_with_new": 205,
+     "classifier": 48.98494531473254,
+     "stratified": 23.592931123250278,
+     "random": 20.553503116269074,
+     "strat_minus_random": {
+      "mean": 3.039428006981199,
+      "ci": [
+       1.563623188277444,
+       4.605508466120167
+      ],
+      "sites_better": 32,
+      "sites_equal": 1,
+      "sites_worse": 14
+     },
+     "strat_minus_classifier": {
+      "mean": -25.39201419148227,
+      "ci": [
+       -30.657569205321867,
+       -20.17945725816737
+      ]
+     }
+    },
+    "10": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 408,
+     "checks_sites_with_new": 408,
+     "classifier": 48.98494531473254,
+     "stratified": 40.3247335997336,
+     "random": 32.46444188199507,
+     "strat_minus_random": {
+      "mean": 7.860291717738526,
+      "ci": [
+       5.400169552669551,
+       10.451860713163903
+      ],
+      "sites_better": 39,
+      "sites_equal": 0,
+      "sites_worse": 8
+     },
+     "strat_minus_classifier": {
+      "mean": -8.66021171499895,
+      "ci": [
+       -13.692276315587486,
+       -3.7760687229437275
+      ]
+     }
+    },
+    "20": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 816,
+     "checks_sites_with_new": 816,
+     "classifier": 48.98494531473254,
+     "stratified": 62.70279968258693,
+     "random": 50.70700623253814,
+     "strat_minus_random": {
+      "mean": 11.995793450048769,
+      "ci": [
+       8.655714794956818,
+       15.210462998880555
+      ],
+      "sites_better": 40,
+      "sites_equal": 0,
+      "sites_worse": 7
+     },
+     "strat_minus_classifier": {
+      "mean": 13.717854367854365,
+      "ci": [
+       8.896981306223326,
+       18.629441324042386
+      ]
+     }
+    },
+    "30": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 1224,
+     "checks_sites_with_new": 1224,
+     "classifier": 48.98494531473254,
+     "stratified": 75.30328235594193,
+     "random": 62.02473413111711,
+     "strat_minus_random": {
+      "mean": 13.27854822482482,
+      "ci": [
+       10.1846283178996,
+       16.607138573601336
+      ],
+      "sites_better": 43,
+      "sites_equal": 0,
+      "sites_worse": 4
+     },
+     "strat_minus_classifier": {
+      "mean": 26.31833704120938,
+      "ci": [
+       22.199042615186233,
+       30.85780456541095
+      ]
+     }
+    }
+   }
+  },
+  "alerts": {
+   "curve": {
+    "2": {
+     "n_alerts": 86,
+     "recall": 17.4061433447099,
+     "known_correct": 78.1508393886244,
+     "known_minus_geo": 50.88950137810073,
+     "boundary_tie": false
+    },
+    "5": {
+     "n_alerts": 214,
+     "recall": 29.01023890784983,
+     "known_correct": 79.62916562265096,
+     "known_minus_geo": 52.367827612127286,
+     "boundary_tie": false
+    },
+    "10": {
+     "n_alerts": 428,
+     "recall": 45.051194539249146,
+     "known_correct": 81.93435229265849,
+     "known_minus_geo": 54.6730142821348,
+     "boundary_tie": false,
+     "known_minus_geo_ci": [
+      51.38745821910391,
+      58.01344314685672
+     ]
+    },
+    "20": {
+     "n_alerts": 857,
+     "recall": 66.89419795221842,
+     "known_correct": 86.5196692558256,
+     "known_minus_geo": 59.25833124530193,
+     "boundary_tie": false
+    },
+    "30": {
+     "n_alerts": 1285,
+     "recall": 79.18088737201366,
+     "known_correct": 90.3282385367076,
+     "known_minus_geo": 63.066900526183915,
+     "boundary_tie": false
+    }
+   },
+   "recall_ci": {
+    "main": {
+     "n": 293,
+     "n_sites": 66,
+     "2": {
+      "n_alerts": 86,
+      "recall": 17.4061433447099,
+      "ci": [
+       12.944182046123792,
+       22.615348343042683
+      ]
+     },
+     "5": {
+      "n_alerts": 214,
+      "recall": 29.01023890784983,
+      "ci": [
+       23.528924814959097,
+       35.31598513011153
+      ]
+     },
+     "10": {
+      "n_alerts": 428,
+      "recall": 45.051194539249146,
+      "ci": [
+       38.434085755514324,
+       52.33715900479918
+      ]
+     },
+     "20": {
+      "n_alerts": 857,
+      "recall": 66.89419795221842,
+      "ci": [
+       61.368706662646964,
+       72.91151792524789
+      ]
+     },
+     "30": {
+      "n_alerts": 1285,
+      "recall": 79.18088737201366,
+      "ci": [
+       74.84467166686198,
+       83.82380583812473
+      ]
+     }
+    },
+    "species_rank": {
+     "n": 239,
+     "n_sites": 63,
+     "2": {
+      "n_alerts": 86,
+      "recall": 15.062761506276152,
+      "ci": [
+       10.504201680672269,
+       20.33898305084746
+      ]
+     },
+     "5": {
+      "n_alerts": 214,
+      "recall": 25.94142259414226,
+      "ci": [
+       20.24780841168401,
+       32.08371913580247
+      ]
+     },
+     "10": {
+      "n_alerts": 428,
+      "recall": 41.00418410041841,
+      "ci": [
+       33.85142481116961,
+       48.869031917699814
+      ]
+     },
+     "20": {
+      "n_alerts": 857,
+      "recall": 61.50627615062761,
+      "ci": [
+       54.76078167115903,
+       68.59504132231406
+      ]
+     },
+     "30": {
+      "n_alerts": 1285,
+      "recall": 74.89539748953975,
+      "ci": [
+       69.19839506172839,
+       80.48805788887765
+      ]
+     }
+    }
+   }
+  },
+  "reg_minus_none": {
+   "mean": 46.90553745928339,
+   "ci": [
+    43.99174505824062,
+    50.1414596949891
+   ]
+  },
+  "reg_minus_site_list": {
+   "mean": 3.2823853670759204,
+   "ci": [
+    2.185429215927976,
+    4.489413949195745
+   ]
+  },
+  "reg_minus_majority": {
+   "mean": 62.79128038085693,
+   "ci": [
+    56.41952930651208,
+    68.11372592334314
+   ]
+  },
+  "reg_minus_geo_fresh_seed": {
+   "mean": 50.263091956903025,
+   "ci": [
+    46.6311856654964,
+    53.83594313266041
+   ]
+  },
+  "none_minus_geo": {
+   "mean": 3.357554497619644,
+   "ci": [
+    1.7595574112306,
+    5.200207654096986
+   ]
+  },
+  "register": {
+   "median_register": 17.0,
+   "median_site_list": 21.0,
+   "share_one_class": 0.0,
+   "n_one_class": 0,
+   "ge6": {
+    "n": 3958,
+    "register": 77.38756947953512,
+    "geo": 27.235977766548764,
+    "gain": 50.15159171298635
+   }
+  },
+  "site_list_extra_errors": {
+   "n": 136,
+   "to_genus_family": 10,
+   "by_kind": {
+    "class": 59,
+    "species": 67,
+    "family": 8,
+    "genus": 2
+   },
+   "top": [
+    [
+     "southern_ground_hornbill",
+     "bird",
+     20,
+     "class"
+    ],
+    [
+     "helmeted_guineafowl",
+     "bird",
+     17,
+     "class"
+    ],
+    [
+     "southern_reedbuck",
+     "common_duiker",
+     15,
+     "species"
+    ],
+    [
+     "sable",
+     "plains_zebra",
+     9,
+     "species"
+    ],
+    [
+     "aardvark",
+     "mongoose",
+     7,
+     "family"
+    ],
+    [
+     "common_duiker",
+     "scrub_hare",
+     7,
+     "species"
+    ],
+    [
+     "galago",
+     "bird",
+     5,
+     "class"
+    ],
+    [
+     "cape_bushbuck",
+     "common_duiker",
+     3,
+     "species"
+    ]
+   ]
+  },
+  "ties": {
+   "share_tied": 0.3734827264239029,
+   "n_tied": 16,
+   "n_mass_zero": 0,
+   "random_orders": {
+    "2": {
+     "recall_min": 17.4061433447099,
+     "recall_max": 17.4061433447099,
+     "units_tied_at_boundary": 1
+    },
+    "5": {
+     "recall_min": 29.01023890784983,
+     "recall_max": 29.01023890784983,
+     "units_tied_at_boundary": 1
+    },
+    "10": {
+     "recall_min": 45.051194539249146,
+     "recall_max": 45.051194539249146,
+     "units_tied_at_boundary": 1
+    },
+    "20": {
+     "recall_min": 66.89419795221842,
+     "recall_max": 66.89419795221842,
+     "units_tied_at_boundary": 1
+    },
+    "30": {
+     "recall_min": 79.18088737201366,
+     "recall_max": 79.18088737201366,
+     "units_tied_at_boundary": 1
+    }
+   }
+  },
+  "thresholds": {
+   "register_gain_ge10": true,
+   "alert_recall_ge40": true,
+   "alert_full_rule": true,
+   "alert_recall_ge40_species_rank": true
+  }
+ },
+ "wellington": {
+  "name": "wellington",
+  "n_units": 15140,
+  "n_eval": 13194,
+  "info": {
+   "nk_burn_decision_differs": 0
+  },
+  "counts": {
+   "n_eval": 13194,
+   "known": 12907,
+   "unreg": 287,
+   "sites": 204,
+   "sites_known": 198,
+   "sites_unreg": 164,
+   "unreg_species_rank": 222,
+   "sites_unreg_species_rank": 151,
+   "unreg_kinds": {
+    "species": 222,
+    "genus": 64,
+    "class": 1
+   },
+   "unreg_distinct_site_class": 282,
+   "site_countries": {
+    "NZL": 204
+   },
+   "tod": {
+    "night": 13194
+   }
+  },
+  "known": {
+   "n": 12907,
+   "none": {
+    "species": 74.34725342837221,
+    "lineage_rollup": 10.823584101650267,
+    "higher_rollup": 5.322693112264663,
+    "wrong_higher": 9.328271480591926,
+    "wrong_species": 0.17819787712094212
+   },
+   "none_counts": {
+    "species": 9596,
+    "lineage_rollup": 1397,
+    "higher_rollup": 687,
+    "wrong_higher": 1204,
+    "wrong_species": 23
+   },
+   "geo": {
+    "species": 74.33950569458433,
+    "lineage_rollup": 7.492058572867437,
+    "higher_rollup": 8.739443712714031,
+    "wrong_higher": 9.258541876501123,
+    "wrong_species": 0.1704501433330751
+   },
+   "geo_counts": {
+    "species": 9595,
+    "lineage_rollup": 967,
+    "higher_rollup": 1128,
+    "wrong_higher": 1195,
+    "wrong_species": 22
+   },
+   "site_max": {
+    "species": 90.62524211668087,
+    "reassigned": 9.374757883319129
+   },
+   "site_max_counts": {
+    "species": 11697,
+    "reassigned": 1210
+   },
+   "reg_max": {
+    "species": 90.98163787092275,
+    "reassigned": 9.018362129077245
+   },
+   "reg_max_counts": {
+    "species": 11743,
+    "reassigned": 1164
+   },
+   "reg_anc": {
+    "species": 74.34725342837221,
+    "lineage_rollup": 10.84682730301387,
+    "higher_rollup": 14.186100565584567,
+    "wrong_higher": 0.5423413651506934,
+    "wrong_species": 0.07747733787867049
+   },
+   "reg_anc_counts": {
+    "species": 9596,
+    "lineage_rollup": 1400,
+    "higher_rollup": 1831,
+    "wrong_higher": 70,
+    "wrong_species": 10
+   }
+  },
+  "newcomer": {
+   "n": 287,
+   "none": {
+    "higher_rollup": 12.543554006968641,
+    "species": 52.613240418118465,
+    "wrong_higher": 21.951219512195124,
+    "lineage_rollup": 12.195121951219512,
+    "wrong_species": 0.6968641114982579
+   },
+   "none_counts": {
+    "higher_rollup": 36,
+    "species": 151,
+    "wrong_higher": 63,
+    "lineage_rollup": 35,
+    "wrong_species": 2
+   },
+   "geo": {
+    "higher_rollup": 17.421602787456447,
+    "species": 52.613240418118465,
+    "wrong_higher": 21.602787456445995,
+    "lineage_rollup": 7.665505226480835,
+    "wrong_species": 0.6968641114982579
+   },
+   "geo_counts": {
+    "higher_rollup": 50,
+    "species": 151,
+    "wrong_higher": 62,
+    "lineage_rollup": 22,
+    "wrong_species": 2
+   },
+   "site_max": {
+    "species": 81.18466898954703,
+    "reassigned": 18.81533101045296
+   },
+   "site_max_counts": {
+    "species": 233,
+    "reassigned": 54
+   },
+   "reg_max": {
+    "reassigned": 100.0
+   },
+   "reg_max_counts": {
+    "reassigned": 287
+   },
+   "reg_anc": {
+    "higher_rollup": 87.8048780487805,
+    "lineage_rollup": 7.665505226480835,
+    "wrong_higher": 3.8327526132404177,
+    "wrong_species": 0.6968641114982579
+   },
+   "reg_anc_counts": {
+    "higher_rollup": 252,
+    "lineage_rollup": 22,
+    "wrong_higher": 11,
+    "wrong_species": 2
+   }
+  },
+  "known_correct": {
+   "none": 74.34725342837221,
+   "geo": 74.33950569458433,
+   "register": 90.98163787092275,
+   "site_list": 90.62524211668087,
+   "majority": 30.572557526923376
+  },
+  "reg_minus_geo": {
+   "mean": 16.64213217633842,
+   "ci": [
+    12.178818004541919,
+    22.825859295894663
+   ]
+  },
+  "absorb": {
+   "n": 287,
+   "pairs": [
+    [
+     "hedgehog -> bird",
+     48
+    ],
+    [
+     "cat -> bird",
+     38
+    ],
+    [
+     "possum -> cat",
+     32
+    ],
+    [
+     "Rattus -> bird",
+     29
+    ],
+    [
+     "mouse -> Rattus",
+     18
+    ],
+    [
+     "Rattus -> hedgehog",
+     17
+    ],
+    [
+     "Rattus -> mouse",
+     16
+    ],
+    [
+     "possum -> bird",
+     12
+    ],
+    [
+     "hedgehog -> Rattus",
+     11
+    ],
+    [
+     "mouse -> bird",
+     9
+    ],
+    [
+     "hedgehog -> mouse",
+     7
+    ],
+    [
+     "mouse -> hedgehog",
+     6
+    ],
+    [
+     "cat -> Rattus",
+     4
+    ],
+    [
+     "pig -> bird",
+     3
+    ],
+    [
+     "rabbit -> hare",
+     3
+    ],
+    [
+     "hedgehog -> cat",
+     3
+    ],
+    [
+     "dog -> cat",
+     3
+    ],
+    [
+     "rabbit -> bird",
+     3
+    ],
+    [
+     "hare -> rabbit",
+     2
+    ],
+    [
+     "possum -> Rattus",
+     2
+    ],
+    [
+     "hare -> bird",
+     2
+    ],
+    [
+     "rabbit -> cat",
+     2
+    ],
+    [
+     "possum -> hedgehog",
+     2
+    ],
+    [
+     "cat -> mustelid",
+     1
+    ],
+    [
+     "dog -> pig",
+     1
+    ]
+   ],
+   "closeness_counts": {
+    "other": 248,
+    "family": 39
+   },
+   "split": {
+    "other": 219,
+    "species_to_species": 68
+   },
+   "species_to_species_pairs": [
+    [
+     "possum -> cat",
+     32
+    ],
+    [
+     "hedgehog -> mouse",
+     7
+    ],
+    [
+     "mouse -> hedgehog",
+     6
+    ],
+    [
+     "rabbit -> hare",
+     3
+    ],
+    [
+     "hedgehog -> cat",
+     3
+    ],
+    [
+     "dog -> cat",
+     3
+    ],
+    [
+     "hare -> rabbit",
+     2
+    ],
+    [
+     "rabbit -> cat",
+     2
+    ],
+    [
+     "possum -> hedgehog",
+     2
+    ],
+    [
+     "dog -> pig",
+     1
+    ],
+    [
+     "cat -> pig",
+     1
+    ],
+    [
+     "rabbit -> hedgehog",
+     1
+    ],
+    [
+     "hedgehog -> hare",
+     1
+    ],
+    [
+     "hare -> cat",
+     1
+    ],
+    [
+     "hedgehog -> rabbit",
+     1
+    ],
+    [
+     "cat -> hedgehog",
+     1
+    ],
+    [
+     "pig -> cat",
+     1
+    ]
+   ]
+  },
+  "focus": {
+   "possum": {
+    "NZL": {
+     "n": 1258,
+     "none_species": 0,
+     "geo_species": 0,
+     "geo_cat": {
+      "higher_rollup": 76,
+      "wrong_higher": 1178,
+      "wrong_species": 4
+     },
+     "geo_out": [
+      [
+       "didelphimorphia order",
+       1178
+      ],
+      [
+       "mammal",
+       58
+      ],
+      [
+       "animal",
+       18
+      ],
+      [
+       "domestic cat",
+       4
+      ]
+     ],
+     "none_out": [
+      [
+       "didelphimorphia order",
+       1178
+      ],
+      [
+       "mammal",
+       58
+      ],
+      [
+       "animal",
+       18
+      ],
+      [
+       "domestic cat",
+       4
+      ]
+     ],
+     "known": 1209,
+     "reg_correct_known": 448
+    },
+    "ALL": {
+     "n": 1258,
+     "none_species": 0,
+     "geo_species": 0,
+     "geo_cat": {
+      "higher_rollup": 76,
+      "wrong_higher": 1178,
+      "wrong_species": 4
+     },
+     "geo_out": [
+      [
+       "didelphimorphia order",
+       1178
+      ],
+      [
+       "mammal",
+       58
+      ],
+      [
+       "animal",
+       18
+      ],
+      [
+       "domestic cat",
+       4
+      ]
+     ],
+     "none_out": [
+      [
+       "didelphimorphia order",
+       1178
+      ],
+      [
+       "mammal",
+       58
+      ],
+      [
+       "animal",
+       18
+      ],
+      [
+       "domestic cat",
+       4
+      ]
+     ],
+     "known": 1209,
+     "reg_correct_known": 448
+    }
+   },
+   "rabbit": {
+    "NZL": {
+     "n": 468,
+     "none_species": 1,
+     "geo_species": 0,
+     "geo_cat": {
+      "higher_rollup": 466,
+      "wrong_higher": 1,
+      "wrong_species": 1
+     },
+     "geo_out": [
+      [
+       "lagomorpha order",
+       440
+      ],
+      [
+       "animal",
+       13
+      ],
+      [
+       "mammal",
+       13
+      ],
+      [
+       "bird",
+       1
+      ],
+      [
+       "western european hedgehog",
+       1
+      ]
+     ],
+     "none_out": [
+      [
+       "rabbit and hare family",
+       438
+      ],
+      [
+       "animal",
+       13
+      ],
+      [
+       "mammal",
+       13
+      ],
+      [
+       "bird",
+       1
+      ]
+     ],
+     "known": 458,
+     "reg_correct_known": 264
+    },
+    "ALL": {
+     "n": 468,
+     "none_species": 1,
+     "geo_species": 0,
+     "geo_cat": {
+      "higher_rollup": 466,
+      "wrong_higher": 1,
+      "wrong_species": 1
+     },
+     "geo_out": [
+      [
+       "lagomorpha order",
+       440
+      ],
+      [
+       "animal",
+       13
+      ],
+      [
+       "mammal",
+       13
+      ],
+      [
+       "bird",
+       1
+      ],
+      [
+       "western european hedgehog",
+       1
+      ]
+     ],
+     "none_out": [
+      [
+       "rabbit and hare family",
+       438
+      ],
+      [
+       "animal",
+       13
+      ],
+      [
+       "mammal",
+       13
+      ],
+      [
+       "bird",
+       1
+      ]
+     ],
+     "known": 458,
+     "reg_correct_known": 264
+    }
+   },
+   "mouse": {
+    "NZL": {
+     "n": 910,
+     "none_species": 0,
+     "geo_species": 0,
+     "geo_cat": {
+      "lineage_rollup": 748,
+      "higher_rollup": 87,
+      "wrong_higher": 62,
+      "wrong_species": 13
+     },
+     "geo_out": [
+      [
+       "muridae family",
+       748
+      ],
+      [
+       "rattus species",
+       60
+      ],
+      [
+       "animal",
+       47
+      ],
+      [
+       "mammal",
+       27
+      ],
+      [
+       "rodent",
+       13
+      ]
+     ],
+     "none_out": [
+      [
+       "mus species",
+       544
+      ],
+      [
+       "muridae family",
+       204
+      ],
+      [
+       "rattus species",
+       60
+      ],
+      [
+       "animal",
+       47
+      ]
+     ],
+     "known": 877,
+     "reg_correct_known": 731
+    },
+    "ALL": {
+     "n": 910,
+     "none_species": 0,
+     "geo_species": 0,
+     "geo_cat": {
+      "lineage_rollup": 748,
+      "higher_rollup": 87,
+      "wrong_higher": 62,
+      "wrong_species": 13
+     },
+     "geo_out": [
+      [
+       "muridae family",
+       748
+      ],
+      [
+       "rattus species",
+       60
+      ],
+      [
+       "animal",
+       47
+      ],
+      [
+       "mammal",
+       27
+      ],
+      [
+       "rodent",
+       13
+      ]
+     ],
+     "none_out": [
+      [
+       "mus species",
+       544
+      ],
+      [
+       "muridae family",
+       204
+      ],
+      [
+       "rattus species",
+       60
+      ],
+      [
+       "animal",
+       47
+      ]
+     ],
+     "known": 877,
+     "reg_correct_known": 731
+    }
+   }
+  },
+  "strat_vs_classifier_eval": {
+   "10": {
+    "n_sites": 138,
+    "n_sites_with_new": 125,
+    "checks_total": 1272,
+    "m0_false": 0.014492753623188406,
+    "m0_new": 45.57333333333334,
+    "m3_new": 81.67839999999998,
+    "diff": {
+     "mean": 36.105066666666666,
+     "ci": [
+      29.795753333333337,
+      42.896426666666656
+     ]
+    },
+    "n_sites_strat_below_clf": 10
+   },
+   "20": {
+    "n_sites": 138,
+    "n_sites_with_new": 125,
+    "checks_total": 2534,
+    "m0_false": 0.014492753623188406,
+    "m0_new": 45.57333333333334,
+    "m3_new": 93.76986666666667,
+    "diff": {
+     "mean": 48.19653333333333,
+     "ci": [
+      41.34576666666667,
+      54.49481999999999
+     ]
+    },
+    "n_sites_strat_below_clf": 1
+   }
+  },
+  "mclass": {
+   "n_multi_match_rows": 0,
+   "n_false_name_rows": 0
+  },
+  "alerts_posthoc": {
+   "2": {
+    "recall_species_rank": 38.288288288288285,
+    "first_possum": {
+     "n": 49,
+     "n_sites": 49,
+     "hits": 10,
+     "recall": 20.408163265306122,
+     "ci": [
+      10.204081632653061,
+      32.6530612244898
+     ]
+    },
+    "first_rabbit": {
+     "n": 10,
+     "n_sites": 10,
+     "hits": 1,
+     "recall": 10.0,
+     "ci": [
+      0.0,
+      30.0
+     ]
+    },
+    "first_mouse": {
+     "n": 33,
+     "n_sites": 33,
+     "hits": 0,
+     "recall": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "5": {
+    "recall_species_rank": 54.95495495495496,
+    "first_possum": {
+     "n": 49,
+     "n_sites": 49,
+     "hits": 26,
+     "recall": 53.06122448979592,
+     "ci": [
+      38.775510204081634,
+      67.3469387755102
+     ]
+    },
+    "first_rabbit": {
+     "n": 10,
+     "n_sites": 10,
+     "hits": 2,
+     "recall": 20.0,
+     "ci": [
+      0.0,
+      50.0
+     ]
+    },
+    "first_mouse": {
+     "n": 33,
+     "n_sites": 33,
+     "hits": 1,
+     "recall": 3.0303030303030303,
+     "ci": [
+      0.0,
+      9.090909090909092
+     ]
+    }
+   },
+   "10": {
+    "recall_species_rank": 75.22522522522522,
+    "recall_species_rank_ci_posthoc_stream": [
+     69.5852534562212,
+     80.69452191698043
+    ],
+    "first_possum": {
+     "n": 49,
+     "n_sites": 49,
+     "hits": 37,
+     "recall": 75.51020408163265,
+     "ci": [
+      63.26530612244898,
+      87.75510204081633
+     ]
+    },
+    "first_rabbit": {
+     "n": 10,
+     "n_sites": 10,
+     "hits": 8,
+     "recall": 80.0,
+     "ci": [
+      50.0,
+      100.0
+     ]
+    },
+    "first_mouse": {
+     "n": 33,
+     "n_sites": 33,
+     "hits": 6,
+     "recall": 18.181818181818183,
+     "ci": [
+      6.0606060606060606,
+      33.33333333333333
+     ]
+    }
+   },
+   "20": {
+    "recall_species_rank": 94.14414414414415,
+    "first_possum": {
+     "n": 49,
+     "n_sites": 49,
+     "hits": 49,
+     "recall": 100.0,
+     "ci": [
+      100.0,
+      100.0
+     ]
+    },
+    "first_rabbit": {
+     "n": 10,
+     "n_sites": 10,
+     "hits": 10,
+     "recall": 100.0,
+     "ci": [
+      100.0,
+      100.0
+     ]
+    },
+    "first_mouse": {
+     "n": 33,
+     "n_sites": 33,
+     "hits": 22,
+     "recall": 66.66666666666666,
+     "ci": [
+      51.515151515151516,
+      81.81818181818183
+     ]
+    }
+   },
+   "30": {
+    "recall_species_rank": 99.09909909909909,
+    "first_possum": {
+     "n": 49,
+     "n_sites": 49,
+     "hits": 49,
+     "recall": 100.0,
+     "ci": [
+      100.0,
+      100.0
+     ]
+    },
+    "first_rabbit": {
+     "n": 10,
+     "n_sites": 10,
+     "hits": 10,
+     "recall": 100.0,
+     "ci": [
+      100.0,
+      100.0
+     ]
+    },
+    "first_mouse": {
+     "n": 33,
+     "n_sites": 33,
+     "hits": 31,
+     "recall": 93.93939393939394,
+     "ci": [
+      84.84848484848484,
+      100.0
+     ]
+    }
+   }
+  },
+  "strat_vs_classifier_species_rank": {
+   "10": {
+    "n_sites": 118,
+    "m0_new": 38.559322033898304,
+    "m3_new": 79.66384180790959,
+    "diff": {
+     "mean": 41.104519774011294,
+     "ci": [
+      33.762782485875704,
+      48.51140536723162
+     ]
+    }
+   },
+   "20": {
+    "n_sites": 118,
+    "m0_new": 38.559322033898304,
+    "m3_new": 92.40536723163842,
+    "diff": {
+     "mean": 53.84604519774011,
+     "ci": [
+      46.364830508474576,
+      60.66387711864407
+     ]
+    }
+   }
+  },
+  "review": {
+   "main": {
+    "2": {
+     "n_sites": 138,
+     "n_sites_with_new": 125,
+     "checks_total": 266,
+     "checks_sites_with_new": 247,
+     "classifier": 45.57333333333334,
+     "stratified": 32.185333333333325,
+     "random": 16.771200000000004,
+     "strat_minus_random": {
+      "mean": 15.41413333333333,
+      "ci": [
+       12.226873333333334,
+       18.697053333333333
+      ],
+      "sites_better": 103,
+      "sites_equal": 1,
+      "sites_worse": 21
+     },
+     "strat_minus_classifier": {
+      "mean": -13.388,
+      "ci": [
+       -19.328679999999995,
+       -7.083360000000001
+      ]
+     }
+    },
+    "5": {
+     "n_sites": 138,
+     "n_sites_with_new": 125,
+     "checks_total": 633,
+     "checks_sites_with_new": 585,
+     "classifier": 45.57333333333334,
+     "stratified": 58.11573333333334,
+     "random": 28.96666666666667,
+     "strat_minus_random": {
+      "mean": 29.149066666666663,
+      "ci": [
+       24.428513333333328,
+       33.756479999999996
+      ],
+      "sites_better": 114,
+      "sites_equal": 2,
+      "sites_worse": 9
+     },
+     "strat_minus_classifier": {
+      "mean": 12.542399999999997,
+      "ci": [
+       5.681320000000001,
+       19.363646666666664
+      ]
+     }
+    },
+    "10": {
+     "n_sites": 138,
+     "n_sites_with_new": 125,
+     "checks_total": 1272,
+     "checks_sites_with_new": 1175,
+     "classifier": 45.57333333333334,
+     "stratified": 81.67839999999998,
+     "random": 43.050399999999996,
+     "strat_minus_random": {
+      "mean": 38.62799999999999,
+      "ci": [
+       34.072799999999994,
+       43.051433333333335
+      ],
+      "sites_better": 120,
+      "sites_equal": 2,
+      "sites_worse": 3
+     },
+     "strat_minus_classifier": {
+      "mean": 36.105066666666666,
+      "ci": [
+       29.547846666666665,
+       42.71110666666666
+      ]
+     }
+    },
+    "20": {
+     "n_sites": 138,
+     "n_sites_with_new": 125,
+     "checks_total": 2534,
+     "checks_sites_with_new": 2339,
+     "classifier": 45.57333333333334,
+     "stratified": 93.76986666666667,
+     "random": 59.56053333333333,
+     "strat_minus_random": {
+      "mean": 34.20933333333333,
+      "ci": [
+       29.84865333333333,
+       38.32563999999999
+      ],
+      "sites_better": 114,
+      "sites_equal": 8,
+      "sites_worse": 3
+     },
+     "strat_minus_classifier": {
+      "mean": 48.19653333333333,
+      "ci": [
+       41.885313333333336,
+       54.63938666666667
+      ]
+     }
+    },
+    "30": {
+     "n_sites": 138,
+     "n_sites_with_new": 125,
+     "checks_total": 3801,
+     "checks_sites_with_new": 3512,
+     "classifier": 45.57333333333334,
+     "stratified": 96.84133333333334,
+     "random": 69.2976,
+     "strat_minus_random": {
+      "mean": 27.543733333333336,
+      "ci": [
+       23.71548,
+       31.28281999999999
+      ],
+      "sites_better": 111,
+      "sites_equal": 12,
+      "sites_worse": 2
+     },
+     "strat_minus_classifier": {
+      "mean": 51.268,
+      "ci": [
+       44.85393333333334,
+       57.592266666666646
+      ]
+     }
+    }
+   },
+   "species_rank": {
+    "2": {
+     "n_sites": 118,
+     "n_sites_with_new": 118,
+     "checks_total": 213,
+     "checks_sites_with_new": 213,
+     "classifier": 38.559322033898304,
+     "stratified": 28.048022598870055,
+     "random": 16.295197740112997,
+     "strat_minus_random": {
+      "mean": 11.752824858757064,
+      "ci": [
+       8.936193502824858,
+       14.594844632768364
+      ],
+      "sites_better": 94,
+      "sites_equal": 4,
+      "sites_worse": 20
+     },
+     "strat_minus_classifier": {
+      "mean": -10.51129943502825,
+      "ci": [
+       -17.58478107344633,
+       -3.5463629943502837
+      ]
+     }
+    },
+    "5": {
+     "n_sites": 118,
+     "n_sites_with_new": 118,
+     "checks_total": 501,
+     "checks_sites_with_new": 501,
+     "classifier": 38.559322033898304,
+     "stratified": 54.685028248587564,
+     "random": 26.51412429378531,
+     "strat_minus_random": {
+      "mean": 28.170903954802263,
+      "ci": [
+       23.364230225988702,
+       33.346221751412436
+      ],
+      "sites_better": 101,
+      "sites_equal": 6,
+      "sites_worse": 11
+     },
+     "strat_minus_classifier": {
+      "mean": 16.125706214689263,
+      "ci": [
+       8.102401129943503,
+       24.274646892655365
+      ]
+     }
+    },
+    "10": {
+     "n_sites": 118,
+     "n_sites_with_new": 118,
+     "checks_total": 1007,
+     "checks_sites_with_new": 1007,
+     "classifier": 38.559322033898304,
+     "stratified": 79.66384180790959,
+     "random": 42.29802259887005,
+     "strat_minus_random": {
+      "mean": 37.36581920903955,
+      "ci": [
+       32.98686440677966,
+       42.204943502824854
+      ],
+      "sites_better": 111,
+      "sites_equal": 4,
+      "sites_worse": 3
+     },
+     "strat_minus_classifier": {
+      "mean": 41.104519774011294,
+      "ci": [
+       33.57616525423729,
+       48.53418079096045
+      ]
+     }
+    },
+    "20": {
+     "n_sites": 118,
+     "n_sites_with_new": 118,
+     "checks_total": 2003,
+     "checks_sites_with_new": 2003,
+     "classifier": 38.559322033898304,
+     "stratified": 92.40536723163842,
+     "random": 58.80508474576271,
+     "strat_minus_random": {
+      "mean": 33.600282485875695,
+      "ci": [
+       29.24145480225988,
+       37.964795197740116
+      ],
+      "sites_better": 110,
+      "sites_equal": 6,
+      "sites_worse": 2
+     },
+     "strat_minus_classifier": {
+      "mean": 53.84604519774011,
+      "ci": [
+       46.66878531073446,
+       60.80939265536723
+      ]
+     }
+    },
+    "30": {
+     "n_sites": 118,
+     "n_sites_with_new": 118,
+     "checks_total": 3007,
+     "checks_sites_with_new": 3007,
+     "classifier": 38.559322033898304,
+     "stratified": 95.97881355932203,
+     "random": 70.23305084745762,
+     "strat_minus_random": {
+      "mean": 25.745762711864405,
+      "ci": [
+       21.94314971751412,
+       29.552436440677965
+      ],
+      "sites_better": 106,
+      "sites_equal": 10,
+      "sites_worse": 2
+     },
+     "strat_minus_classifier": {
+      "mean": 57.41949152542373,
+      "ci": [
+       50.30589689265537,
+       64.18093220338984
+      ]
+     }
+    }
+   }
+  },
+  "alerts": {
+   "curve": {
+    "2": {
+     "n_alerts": 264,
+     "recall": 30.313588850174217,
+     "known_correct": 91.60920430773999,
+     "known_minus_geo": 17.26969861315565,
+     "boundary_tie": false
+    },
+    "5": {
+     "n_alerts": 660,
+     "recall": 44.94773519163763,
+     "known_correct": 93.03478732470752,
+     "known_minus_geo": 18.69528163012319,
+     "boundary_tie": false
+    },
+    "10": {
+     "n_alerts": 1319,
+     "recall": 68.98954703832753,
+     "known_correct": 95.49856666924924,
+     "known_minus_geo": 21.15906097466491,
+     "boundary_tie": false,
+     "known_minus_geo_ci": [
+      15.62248356749113,
+      27.450665546341003
+     ]
+    },
+    "20": {
+     "n_alerts": 2639,
+     "recall": 95.47038327526133,
+     "known_correct": 98.82234446424421,
+     "known_minus_geo": 24.482838769659875,
+     "boundary_tie": false
+    },
+    "30": {
+     "n_alerts": 3958,
+     "recall": 99.30313588850174,
+     "known_correct": 99.3879290307585,
+     "known_minus_geo": 25.04842333617417,
+     "boundary_tie": false
+    }
+   },
+   "recall_ci": {
+    "main": {
+     "n": 287,
+     "n_sites": 164,
+     "2": {
+      "n_alerts": 264,
+      "recall": 30.313588850174217,
+      "ci": [
+       25.69420662100456,
+       35.17273307790549
+      ]
+     },
+     "5": {
+      "n_alerts": 660,
+      "recall": 44.94773519163763,
+      "ci": [
+       39.100280979264774,
+       51.0567152917505
+      ]
+     },
+     "10": {
+      "n_alerts": 1319,
+      "recall": 68.98954703832753,
+      "ci": [
+       63.69630043798341,
+       73.81888111888111
+      ]
+     },
+     "20": {
+      "n_alerts": 2639,
+      "recall": 95.47038327526133,
+      "ci": [
+       92.9525161856428,
+       97.61904761904762
+      ]
+     },
+     "30": {
+      "n_alerts": 3958,
+      "recall": 99.30313588850174,
+      "ci": [
+       98.1549815498155,
+       100.0
+      ]
+     }
+    },
+    "species_rank": {
+     "n": 222,
+     "n_sites": 151,
+     "2": {
+      "n_alerts": 264,
+      "recall": 38.288288288288285,
+      "ci": [
+       32.42009132420091,
+       44.29838441039307
+      ]
+     },
+     "5": {
+      "n_alerts": 660,
+      "recall": 54.95495495495496,
+      "ci": [
+       47.94520547945205,
+       61.374770079705684
+      ]
+     },
+     "10": {
+      "n_alerts": 1319,
+      "recall": 75.22522522522522,
+      "ci": [
+       69.297440849831,
+       80.54517753047163
+      ]
+     },
+     "20": {
+      "n_alerts": 2639,
+      "recall": 94.14414414414415,
+      "ci": [
+       91.07042761050609,
+       96.875
+      ]
+     },
+     "30": {
+      "n_alerts": 3958,
+      "recall": 99.09909909909909,
+      "ci": [
+       97.64150943396226,
+       100.0
+      ]
+     }
+    }
+   }
+  },
+  "reg_minus_none": {
+   "mean": 16.634384442550555,
+   "ci": [
+    12.17261808078775,
+    22.825859295894663
+   ]
+  },
+  "reg_minus_site_list": {
+   "mean": 0.35639575424188424,
+   "ci": [
+    0.19114258905521214,
+    0.5802467893985823
+   ]
+  },
+  "reg_minus_majority": {
+   "mean": 60.40908034399938,
+   "ci": [
+    53.96459072473684,
+    66.7570741354777
+   ]
+  },
+  "reg_minus_geo_fresh_seed": {
+   "mean": 16.64213217633842,
+   "ci": [
+    12.178818004541919,
+    22.825859295894663
+   ]
+  },
+  "none_minus_geo": {
+   "mean": 0.007747733787867049,
+   "ci": [
+    0.0,
+    0.02578068504344495
+   ]
+  },
+  "register": {
+   "median_register": 5.0,
+   "median_site_list": 6.0,
+   "share_one_class": 0.27891841636321374,
+   "n_one_class": 36,
+   "ge6": {
+    "n": 4389,
+    "register": 82.98017771701981,
+    "geo": 62.67942583732058,
+    "gain": 20.30075187969925
+   }
+  },
+  "site_list_extra_errors": {
+   "n": 46,
+   "to_genus_family": 14,
+   "by_kind": {
+    "species": 32,
+    "family": 7,
+    "genus": 7
+   },
+   "top": [
+    [
+     "rabbit",
+     "hare",
+     21,
+     "species"
+    ],
+    [
+     "possum",
+     "mustelid",
+     7,
+     "family"
+    ],
+    [
+     "mouse",
+     "Rattus",
+     6,
+     "genus"
+    ],
+    [
+     "possum",
+     "cat",
+     5,
+     "species"
+    ],
+    [
+     "Rattus",
+     "mouse",
+     4,
+     "species"
+    ],
+    [
+     "rabbit",
+     "cat",
+     2,
+     "species"
+    ],
+    [
+     "rabbit",
+     "Rattus",
+     1,
+     "genus"
+    ]
+   ]
+  },
+  "ties": {
+   "share_tied": 18.432620888282553,
+   "n_tied": 2432,
+   "n_mass_zero": 2,
+   "random_orders": {
+    "2": {
+     "recall_min": 30.313588850174217,
+     "recall_max": 30.313588850174217,
+     "units_tied_at_boundary": 1
+    },
+    "5": {
+     "recall_min": 44.94773519163763,
+     "recall_max": 44.94773519163763,
+     "units_tied_at_boundary": 1
+    },
+    "10": {
+     "recall_min": 68.98954703832753,
+     "recall_max": 68.98954703832753,
+     "units_tied_at_boundary": 1
+    },
+    "20": {
+     "recall_min": 95.47038327526133,
+     "recall_max": 95.47038327526133,
+     "units_tied_at_boundary": 1
+    },
+    "30": {
+     "recall_min": 99.30313588850174,
+     "recall_max": 99.30313588850174,
+     "units_tied_at_boundary": 1
+    }
+   }
+  },
+  "thresholds": {
+   "register_gain_ge10": true,
+   "alert_recall_ge40": true,
+   "alert_full_rule": true,
+   "alert_recall_ge40_species_rank": true
+  }
+ },
+ "mica": {
+  "name": "mica",
+  "n_units": 30958,
+  "n_eval": 29531,
+  "info": {
+   "units_all_labels": 43215,
+   "seqs_in_T": 100326,
+   "seqs_in_T_human": 74712,
+   "nk_burn_decision_differs": 0
+  },
+  "counts": {
+   "n_eval": 29531,
+   "known": 29302,
+   "unreg": 229,
+   "sites": 54,
+   "sites_known": 54,
+   "sites_unreg": 46,
+   "unreg_species_rank": 202,
+   "sites_unreg_species_rank": 45,
+   "unreg_kinds": {
+    "genus": 21,
+    "species": 202,
+    "none": 5,
+    "family": 1
+   },
+   "unreg_distinct_site_class": 227,
+   "site_countries": {
+    "BEL": 34,
+    "DEU": 8,
+    "NLD": 12
+   },
+   "tod": {
+    "night": 29531
+   }
+  },
+  "known": {
+   "n": 29302,
+   "none": {
+    "higher_rollup": 78.50999931745274,
+    "wrong_species": 6.924442017609719,
+    "lineage_rollup": 9.941300935089755,
+    "wrong_higher": 1.2046959251928198,
+    "species": 3.2625759333833866,
+    "blank_unknown": 0.15698587127158556
+   },
+   "none_counts": {
+    "higher_rollup": 23005,
+    "wrong_species": 2029,
+    "lineage_rollup": 2913,
+    "wrong_higher": 353,
+    "species": 956,
+    "blank_unknown": 46
+   },
+   "geo": {
+    "higher_rollup": 78.786430960344,
+    "wrong_higher": 1.6688280663435942,
+    "lineage_rollup": 12.483789502423043,
+    "species": 2.702887174936864,
+    "wrong_species": 4.201078424680909,
+    "blank_unknown": 0.15698587127158556
+   },
+   "geo_counts": {
+    "higher_rollup": 23086,
+    "wrong_higher": 489,
+    "lineage_rollup": 3658,
+    "species": 792,
+    "wrong_species": 1231,
+    "blank_unknown": 46
+   },
+   "site_max": {
+    "reassigned": 27.18585762064023,
+    "species": 72.81414237935977
+   },
+   "site_max_counts": {
+    "reassigned": 7966,
+    "species": 21336
+   },
+   "reg_max": {
+    "species": 81.06955156644598,
+    "reassigned": 18.930448433554023
+   },
+   "reg_max_counts": {
+    "species": 23755,
+    "reassigned": 5547
+   },
+   "reg_anc": {
+    "higher_rollup": 79.34270698245854,
+    "lineage_rollup": 15.22421677701181,
+    "wrong_higher": 1.6517643846836394,
+    "species": 3.2625759333833866,
+    "blank_unknown": 0.15698587127158556,
+    "wrong_species": 0.361750051191045
+   },
+   "reg_anc_counts": {
+    "higher_rollup": 23249,
+    "lineage_rollup": 4461,
+    "wrong_higher": 484,
+    "species": 956,
+    "blank_unknown": 46,
+    "wrong_species": 106
+   }
+  },
+  "newcomer": {
+   "n": 229,
+   "none": {
+    "higher_rollup": 69.43231441048034,
+    "lineage_rollup": 9.170305676855897,
+    "species": 13.537117903930133,
+    "wrong_species": 5.240174672489083,
+    "wrong_higher": 2.6200873362445414
+   },
+   "none_counts": {
+    "higher_rollup": 159,
+    "lineage_rollup": 21,
+    "species": 31,
+    "wrong_species": 12,
+    "wrong_higher": 6
+   },
+   "geo": {
+    "higher_rollup": 70.3056768558952,
+    "lineage_rollup": 12.663755458515283,
+    "species": 12.22707423580786,
+    "wrong_species": 1.7467248908296942,
+    "wrong_higher": 3.056768558951965
+   },
+   "geo_counts": {
+    "higher_rollup": 161,
+    "lineage_rollup": 29,
+    "species": 28,
+    "wrong_species": 4,
+    "wrong_higher": 7
+   },
+   "site_max": {
+    "reassigned": 58.515283842794766,
+    "species": 41.48471615720524
+   },
+   "site_max_counts": {
+    "reassigned": 134,
+    "species": 95
+   },
+   "reg_max": {
+    "reassigned": 100.0
+   },
+   "reg_max_counts": {
+    "reassigned": 229
+   },
+   "reg_anc": {
+    "higher_rollup": 85.58951965065502,
+    "lineage_rollup": 9.606986899563319,
+    "wrong_species": 0.43668122270742354,
+    "wrong_higher": 3.9301310043668125,
+    "species": 0.43668122270742354
+   },
+   "reg_anc_counts": {
+    "higher_rollup": 196,
+    "lineage_rollup": 22,
+    "wrong_species": 1,
+    "wrong_higher": 9,
+    "species": 1
+   }
+  },
+  "known_correct": {
+   "none": 3.2625759333833866,
+   "geo": 2.702887174936864,
+   "register": 81.06955156644598,
+   "site_list": 72.81414237935977,
+   "majority": 63.098082042181424
+  },
+  "reg_minus_geo": {
+   "mean": 78.3666643915091,
+   "ci": [
+    73.29696747382938,
+    82.97103383227007
+   ]
+  },
+  "absorb": {
+   "n": 229,
+   "pairs": [
+    [
+     "Anas -> Anas platyrhynchos",
+     14
+    ],
+    [
+     "Anas strepera -> Anas platyrhynchos",
+     11
+    ],
+    [
+     "Gallinula chloropus -> Anas platyrhynchos",
+     9
+    ],
+    [
+     "Fulica atra -> Anas platyrhynchos",
+     9
+    ],
+    [
+     "Ondatra zibethicus -> Rattus norvegicus",
+     8
+    ],
+    [
+     "Apodemus sylvaticus -> Rattus norvegicus",
+     8
+    ],
+    [
+     "Vulpes vulpes -> Rattus norvegicus",
+     6
+    ],
+    [
+     "Anas crecca -> Anas platyrhynchos",
+     5
+    ],
+    [
+     "Martes foina -> Vulpes vulpes",
+     5
+    ],
+    [
+     "Ardea cinerea -> Anas platyrhynchos",
+     5
+    ],
+    [
+     "Anser anser -> Anas platyrhynchos",
+     5
+    ],
+    [
+     "Rattus norvegicus -> Ondatra zibethicus",
+     4
+    ],
+    [
+     "Capreolus capreolus -> Vulpes vulpes",
+     4
+    ],
+    [
+     "Mustela putorius -> Martes foina",
+     4
+    ],
+    [
+     "Arvicola amphibius -> Rattus norvegicus",
+     4
+    ],
+    [
+     "Martes martes -> Martes foina",
+     4
+    ],
+    [
+     "Martes foina -> Mustela putorius",
+     3
+    ],
+    [
+     "Rattus norvegicus -> Anas platyrhynchos",
+     3
+    ],
+    [
+     "Lepus europaeus -> Vulpes vulpes",
+     3
+    ],
+    [
+     "Lutra lutra -> Rattus norvegicus",
+     3
+    ],
+    [
+     "Fulica atra -> Gallinula chloropus",
+     2
+    ],
+    [
+     "Aix galericulata -> Anas platyrhynchos",
+     2
+    ],
+    [
+     "Meles meles -> Rattus norvegicus",
+     2
+    ],
+    [
+     "Anas platyrhynchos -> Rattus norvegicus",
+     2
+    ],
+    [
+     "Vulpes vulpes -> Canis lupus familiaris",
+     2
+    ]
+   ],
+   "closeness_counts": {
+    "genus": 45,
+    "family": 44,
+    "other": 140
+   },
+   "split": {
+    "coarse": 17,
+    "species_to_species": 191,
+    "other": 21
+   },
+   "species_to_species_pairs": [
+    [
+     "Anas strepera -> Anas platyrhynchos",
+     11
+    ],
+    [
+     "Gallinula chloropus -> Anas platyrhynchos",
+     9
+    ],
+    [
+     "Fulica atra -> Anas platyrhynchos",
+     9
+    ],
+    [
+     "Ondatra zibethicus -> Rattus norvegicus",
+     8
+    ],
+    [
+     "Apodemus sylvaticus -> Rattus norvegicus",
+     8
+    ],
+    [
+     "Vulpes vulpes -> Rattus norvegicus",
+     6
+    ],
+    [
+     "Anas crecca -> Anas platyrhynchos",
+     5
+    ],
+    [
+     "Martes foina -> Vulpes vulpes",
+     5
+    ],
+    [
+     "Ardea cinerea -> Anas platyrhynchos",
+     5
+    ],
+    [
+     "Anser anser -> Anas platyrhynchos",
+     5
+    ],
+    [
+     "Rattus norvegicus -> Ondatra zibethicus",
+     4
+    ],
+    [
+     "Capreolus capreolus -> Vulpes vulpes",
+     4
+    ],
+    [
+     "Mustela putorius -> Martes foina",
+     4
+    ],
+    [
+     "Martes martes -> Martes foina",
+     4
+    ],
+    [
+     "Martes foina -> Mustela putorius",
+     3
+    ],
+    [
+     "Rattus norvegicus -> Anas platyrhynchos",
+     3
+    ],
+    [
+     "Lepus europaeus -> Vulpes vulpes",
+     3
+    ],
+    [
+     "Lutra lutra -> Rattus norvegicus",
+     3
+    ],
+    [
+     "Fulica atra -> Gallinula chloropus",
+     2
+    ],
+    [
+     "Aix galericulata -> Anas platyrhynchos",
+     2
+    ]
+   ]
+  },
+  "focus": {
+   "Ondatra zibethicus": {
+    "BEL": {
+     "n": 1100,
+     "none_species": 64,
+     "geo_species": 0,
+     "geo_cat": {
+      "higher_rollup": 955,
+      "wrong_higher": 31,
+      "wrong_species": 33,
+      "lineage_rollup": 64,
+      "blank_unknown": 17
+     },
+     "geo_out": [
+      [
+       "animal",
+       520
+      ],
+      [
+       "rodent",
+       333
+      ],
+      [
+       "mammal",
+       102
+      ],
+      [
+       "cricetidae family",
+       64
+      ],
+      [
+       "domestic cattle",
+       27
+      ]
+     ],
+     "none_out": [
+      [
+       "animal",
+       520
+      ],
+      [
+       "rodent",
+       297
+      ],
+      [
+       "mammal",
+       102
+      ],
+      [
+       "muskrat",
+       64
+      ]
+     ],
+     "known": 1093,
+     "reg_correct_known": 773
+    },
+    "DEU": {
+     "n": 1353,
+     "none_species": 93,
+     "geo_species": 0,
+     "geo_cat": {
+      "higher_rollup": 1091,
+      "lineage_rollup": 97,
+      "wrong_species": 111,
+      "wrong_higher": 53,
+      "blank_unknown": 1
+     },
+     "geo_out": [
+      [
+       "animal",
+       499
+      ],
+      [
+       "rodent",
+       369
+      ],
+      [
+       "mammal",
+       223
+      ],
+      [
+       "cricetidae family",
+       97
+      ],
+      [
+       "nutria",
+       65
+      ]
+     ],
+     "none_out": [
+      [
+       "animal",
+       499
+      ],
+      [
+       "rodent",
+       369
+      ],
+      [
+       "mammal",
+       223
+      ],
+      [
+       "muskrat",
+       93
+      ]
+     ],
+     "known": 1352,
+     "reg_correct_known": 601
+    },
+    "NLD": {
+     "n": 12,
+     "none_species": 0,
+     "geo_species": 0,
+     "geo_cat": {
+      "higher_rollup": 12
+     },
+     "geo_out": [
+      [
+       "animal",
+       5
+      ],
+      [
+       "rodent",
+       4
+      ],
+      [
+       "mammal",
+       3
+      ]
+     ],
+     "none_out": [
+      [
+       "animal",
+       5
+      ],
+      [
+       "rodent",
+       4
+      ],
+      [
+       "mammal",
+       3
+      ]
+     ],
+     "known": 9,
+     "reg_correct_known": 4
+    },
+    "ALL": {
+     "n": 2465,
+     "none_species": 157,
+     "geo_species": 0,
+     "geo_cat": {
+      "higher_rollup": 2058,
+      "wrong_higher": 84,
+      "wrong_species": 144,
+      "lineage_rollup": 161,
+      "blank_unknown": 18
+     },
+     "geo_out": [
+      [
+       "animal",
+       1024
+      ],
+      [
+       "rodent",
+       706
+      ],
+      [
+       "mammal",
+       328
+      ],
+      [
+       "cricetidae family",
+       161
+      ],
+      [
+       "nutria",
+       65
+      ]
+     ],
+     "none_out": [
+      [
+       "animal",
+       1024
+      ],
+      [
+       "rodent",
+       670
+      ],
+      [
+       "mammal",
+       328
+      ],
+      [
+       "muskrat",
+       157
+      ]
+     ],
+     "known": 2454,
+     "reg_correct_known": 1378
+    }
+   },
+   "Myocastor coypus": {
+    "BEL": {
+     "n": 8,
+     "none_species": 3,
+     "geo_species": 0,
+     "geo_cat": {
+      "higher_rollup": 8
+     },
+     "geo_out": [
+      [
+       "rodent",
+       7
+      ],
+      [
+       "mammal",
+       1
+      ]
+     ],
+     "none_out": [
+      [
+       "rodent",
+       4
+      ],
+      [
+       "nutria",
+       3
+      ],
+      [
+       "mammal",
+       1
+      ]
+     ],
+     "known": 7,
+     "reg_correct_known": 7
+    },
+    "DEU": {
+     "n": 726,
+     "none_species": 234,
+     "geo_species": 234,
+     "geo_cat": {
+      "species": 234,
+      "higher_rollup": 459,
+      "wrong_higher": 22,
+      "wrong_species": 11
+     },
+     "geo_out": [
+      [
+       "nutria",
+       234
+      ],
+      [
+       "rodent",
+       168
+      ],
+      [
+       "mammal",
+       160
+      ],
+      [
+       "animal",
+       131
+      ],
+      [
+       "domestic cattle",
+       9
+      ]
+     ],
+     "none_out": [
+      [
+       "nutria",
+       234
+      ],
+      [
+       "rodent",
+       167
+      ],
+      [
+       "mammal",
+       160
+      ],
+      [
+       "animal",
+       131
+      ]
+     ],
+     "known": 726,
+     "reg_correct_known": 597
+    },
+    "ALL": {
+     "n": 734,
+     "none_species": 237,
+     "geo_species": 234,
+     "geo_cat": {
+      "higher_rollup": 467,
+      "species": 234,
+      "wrong_higher": 22,
+      "wrong_species": 11
+     },
+     "geo_out": [
+      [
+       "nutria",
+       234
+      ],
+      [
+       "rodent",
+       175
+      ],
+      [
+       "mammal",
+       161
+      ],
+      [
+       "animal",
+       131
+      ],
+      [
+       "domestic cattle",
+       9
+      ]
+     ],
+     "none_out": [
+      [
+       "nutria",
+       237
+      ],
+      [
+       "rodent",
+       171
+      ],
+      [
+       "mammal",
+       161
+      ],
+      [
+       "animal",
+       131
+      ]
+     ],
+     "known": 733,
+     "reg_correct_known": 604
+    }
+   },
+   "Procyon lotor": {
+    "BEL": {
+     "n": 7,
+     "none_species": 7,
+     "geo_species": 0,
+     "geo_cat": {
+      "lineage_rollup": 7
+     },
+     "geo_out": [
+      [
+       "procyonidae family",
+       7
+      ]
+     ],
+     "none_out": [
+      [
+       "northern raccoon",
+       7
+      ]
+     ],
+     "known": 5,
+     "reg_correct_known": 5
+    },
+    "ALL": {
+     "n": 7,
+     "none_species": 7,
+     "geo_species": 0,
+     "geo_cat": {
+      "lineage_rollup": 7
+     },
+     "geo_out": [
+      [
+       "procyonidae family",
+       7
+      ]
+     ],
+     "none_out": [
+      [
+       "northern raccoon",
+       7
+      ]
+     ],
+     "known": 5,
+     "reg_correct_known": 5
+    }
+   }
+  },
+  "strat_vs_classifier_eval": {
+   "10": {
+    "n_sites": 51,
+    "n_sites_with_new": 48,
+    "checks_total": 2951,
+    "m0_false": 2.4313725490196076,
+    "m0_new": 20.39717423524724,
+    "m3_new": 57.21748261563627,
+    "diff": {
+     "mean": 36.82030838038903,
+     "ci": [
+      30.706638234077754,
+      42.5755985388193
+     ]
+    },
+    "n_sites_strat_below_clf": 1
+   },
+   "20": {
+    "n_sites": 51,
+    "n_sites_with_new": 48,
+    "checks_total": 5899,
+    "m0_false": 2.4313725490196076,
+    "m0_new": 20.39717423524724,
+    "m3_new": 70.05447328700193,
+    "diff": {
+     "mean": 49.65729905175469,
+     "ci": [
+      43.73484864607093,
+      55.9549367704055
+     ]
+    },
+    "n_sites_strat_below_clf": 0
+   }
+  },
+  "mclass": {
+   "n_multi_match_rows": 235,
+   "n_false_name_rows": 977
+  },
+  "alerts_posthoc": {
+   "2": {
+    "recall_species_rank": 24.752475247524753,
+    "first_Ondatra zibethicus": {
+     "n": 11,
+     "n_sites": 11,
+     "hits": 3,
+     "recall": 27.27272727272727,
+     "ci": [
+      0.0,
+      54.54545454545454
+     ]
+    },
+    "first_Myocastor coypus": {
+     "n": 1,
+     "n_sites": 1,
+     "hits": 0,
+     "recall": 0.0,
+     "ci": null
+    }
+   },
+   "5": {
+    "recall_species_rank": 41.089108910891085,
+    "first_Ondatra zibethicus": {
+     "n": 11,
+     "n_sites": 11,
+     "hits": 4,
+     "recall": 36.36363636363637,
+     "ci": [
+      9.090909090909092,
+      63.63636363636363
+     ]
+    },
+    "first_Myocastor coypus": {
+     "n": 1,
+     "n_sites": 1,
+     "hits": 0,
+     "recall": 0.0,
+     "ci": null
+    }
+   },
+   "10": {
+    "recall_species_rank": 54.95049504950495,
+    "recall_species_rank_ci_posthoc_stream": [
+     46.50997465006062,
+     63.077540106951865
+    ],
+    "first_Ondatra zibethicus": {
+     "n": 11,
+     "n_sites": 11,
+     "hits": 7,
+     "recall": 63.63636363636363,
+     "ci": [
+      36.36363636363637,
+      90.9090909090909
+     ]
+    },
+    "first_Myocastor coypus": {
+     "n": 1,
+     "n_sites": 1,
+     "hits": 0,
+     "recall": 0.0,
+     "ci": null
+    }
+   },
+   "20": {
+    "recall_species_rank": 63.86138613861386,
+    "first_Ondatra zibethicus": {
+     "n": 11,
+     "n_sites": 11,
+     "hits": 7,
+     "recall": 63.63636363636363,
+     "ci": [
+      36.36363636363637,
+      90.9090909090909
+     ]
+    },
+    "first_Myocastor coypus": {
+     "n": 1,
+     "n_sites": 1,
+     "hits": 0,
+     "recall": 0.0,
+     "ci": null
+    }
+   },
+   "30": {
+    "recall_species_rank": 75.24752475247524,
+    "first_Ondatra zibethicus": {
+     "n": 11,
+     "n_sites": 11,
+     "hits": 7,
+     "recall": 63.63636363636363,
+     "ci": [
+      36.36363636363637,
+      90.9090909090909
+     ]
+    },
+    "first_Myocastor coypus": {
+     "n": 1,
+     "n_sites": 1,
+     "hits": 0,
+     "recall": 0.0,
+     "ci": null
+    }
+   }
+  },
+  "strat_vs_classifier_species_rank": {
+   "10": {
+    "n_sites": 47,
+    "m0_new": 18.225683890577507,
+    "m3_new": 61.140398155823696,
+    "diff": {
+     "mean": 42.914714265246175,
+     "ci": [
+      36.87010895428448,
+      49.15590050709731
+     ]
+    }
+   },
+   "20": {
+    "n_sites": 47,
+    "m0_new": 18.225683890577507,
+    "m3_new": 73.26473473335176,
+    "diff": {
+     "mean": 55.03905084277425,
+     "ci": [
+      48.67052230128028,
+      61.021731390654246
+     ]
+    }
+   }
+  },
+  "review": {
+   "main": {
+    "2": {
+     "n_sites": 51,
+     "n_sites_with_new": 48,
+     "checks_total": 588,
+     "checks_sites_with_new": 551,
+     "classifier": 20.39717423524724,
+     "stratified": 32.65299342038519,
+     "random": 21.023386995283218,
+     "strat_minus_random": {
+      "mean": 11.629606425101969,
+      "ci": [
+       8.346803599969718,
+       14.967424487975478
+      ],
+      "sites_better": 40,
+      "sites_equal": 1,
+      "sites_worse": 7
+     },
+     "strat_minus_classifier": {
+      "mean": 12.255819185137943,
+      "ci": [
+       6.438240031074416,
+       18.62501032188744
+      ]
+     }
+    },
+    "5": {
+     "n_sites": 51,
+     "n_sites_with_new": 48,
+     "checks_total": 1476,
+     "checks_sites_with_new": 1382,
+     "classifier": 20.39717423524724,
+     "stratified": 45.911791492479104,
+     "random": 32.13305359122422,
+     "strat_minus_random": {
+      "mean": 13.778737901254878,
+      "ci": [
+       10.447244234751132,
+       17.27943797359968
+      ],
+      "sites_better": 39,
+      "sites_equal": 4,
+      "sites_worse": 5
+     },
+     "strat_minus_classifier": {
+      "mean": 25.51461725723186,
+      "ci": [
+       19.771565499730688,
+       31.637472799029588
+      ]
+     }
+    },
+    "10": {
+     "n_sites": 51,
+     "n_sites_with_new": 48,
+     "checks_total": 2951,
+     "checks_sites_with_new": 2763,
+     "classifier": 20.39717423524724,
+     "stratified": 57.21748261563627,
+     "random": 43.581820228716445,
+     "strat_minus_random": {
+      "mean": 13.635662386919813,
+      "ci": [
+       10.428248644051115,
+       17.038304302723077
+      ],
+      "sites_better": 40,
+      "sites_equal": 2,
+      "sites_worse": 6
+     },
+     "strat_minus_classifier": {
+      "mean": 36.82030838038903,
+      "ci": [
+       31.133777567824943,
+       42.813570003491876
+      ]
+     }
+    },
+    "20": {
+     "n_sites": 51,
+     "n_sites_with_new": 48,
+     "checks_total": 5899,
+     "checks_sites_with_new": 5522,
+     "classifier": 20.39717423524724,
+     "stratified": 70.05447328700193,
+     "random": 57.62104238452391,
+     "strat_minus_random": {
+      "mean": 12.433430902478015,
+      "ci": [
+       9.497618554450444,
+       15.502818079014888
+      ],
+      "sites_better": 42,
+      "sites_equal": 3,
+      "sites_worse": 3
+     },
+     "strat_minus_classifier": {
+      "mean": 49.65729905175469,
+      "ci": [
+       43.800943555305956,
+       55.75182464526215
+      ]
+     }
+    },
+    "30": {
+     "n_sites": 51,
+     "n_sites_with_new": 48,
+     "checks_total": 8852,
+     "checks_sites_with_new": 8286,
+     "classifier": 20.39717423524724,
+     "stratified": 79.268389259062,
+     "random": 66.76567325552364,
+     "strat_minus_random": {
+      "mean": 12.502716003538373,
+      "ci": [
+       9.013855335088888,
+       16.455294166116527
+      ],
+      "sites_better": 40,
+      "sites_equal": 2,
+      "sites_worse": 6
+     },
+     "strat_minus_classifier": {
+      "mean": 58.87121502381477,
+      "ci": [
+       52.834752330202384,
+       65.11648963913275
+      ]
+     }
+    }
+   },
+   "species_rank": {
+    "2": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 549,
+     "checks_sites_with_new": 549,
+     "classifier": 18.225683890577507,
+     "stratified": 35.96780878695772,
+     "random": 21.94170146244615,
+     "strat_minus_random": {
+      "mean": 14.026107324511578,
+      "ci": [
+       10.301591625474606,
+       17.985033638052254
+      ],
+      "sites_better": 38,
+      "sites_equal": 3,
+      "sites_worse": 6
+     },
+     "strat_minus_classifier": {
+      "mean": 17.74212489638021,
+      "ci": [
+       11.341366668201774,
+       24.55182839028584
+      ]
+     }
+    },
+    "5": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 1378,
+     "checks_sites_with_new": 1378,
+     "classifier": 18.225683890577507,
+     "stratified": 49.55485733730414,
+     "random": 33.37591722698106,
+     "strat_minus_random": {
+      "mean": 16.178940110323087,
+      "ci": [
+       12.357288315014376,
+       20.04017540526849
+      ],
+      "sites_better": 40,
+      "sites_equal": 2,
+      "sites_worse": 5
+     },
+     "strat_minus_classifier": {
+      "mean": 31.329173446726642,
+      "ci": [
+       25.126712278560685,
+       37.53705397439439
+      ]
+     }
+    },
+    "10": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 2755,
+     "checks_sites_with_new": 2755,
+     "classifier": 18.225683890577507,
+     "stratified": 61.140398155823696,
+     "random": 43.893429226407946,
+     "strat_minus_random": {
+      "mean": 17.246968929415736,
+      "ci": [
+       13.64329725829726,
+       20.83730216296705
+      ],
+      "sites_better": 42,
+      "sites_equal": 2,
+      "sites_worse": 3
+     },
+     "strat_minus_classifier": {
+      "mean": 42.914714265246175,
+      "ci": [
+       36.76097847778699,
+       49.344755514875196
+      ]
+     }
+    },
+    "20": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 5506,
+     "checks_sites_with_new": 5506,
+     "classifier": 18.225683890577507,
+     "stratified": 73.26473473335176,
+     "random": 57.503531004062914,
+     "strat_minus_random": {
+      "mean": 15.761203729288834,
+      "ci": [
+       12.037600818212521,
+       19.42638112380133
+      ],
+      "sites_better": 41,
+      "sites_equal": 2,
+      "sites_worse": 4
+     },
+     "strat_minus_classifier": {
+      "mean": 55.03905084277425,
+      "ci": [
+       48.767079437996976,
+       61.164766663596446
+      ]
+     }
+    },
+    "30": {
+     "n_sites": 47,
+     "n_sites_with_new": 47,
+     "checks_total": 8262,
+     "checks_sites_with_new": 8262,
+     "classifier": 18.225683890577507,
+     "stratified": 80.71503228843653,
+     "random": 67.1766443564316,
+     "strat_minus_random": {
+      "mean": 13.538387932004955,
+      "ci": [
+       10.496600465137702,
+       16.828622701175888
+      ],
+      "sites_better": 42,
+      "sites_equal": 3,
+      "sites_worse": 2
+     },
+     "strat_minus_classifier": {
+      "mean": 62.48934839785905,
+      "ci": [
+       55.97905268490374,
+       68.59891448681343
+      ]
+     }
+    }
+   }
+  },
+  "alerts": {
+   "curve": {
+    "2": {
+     "n_alerts": 591,
+     "recall": 21.83406113537118,
+     "known_correct": 82.33226400928264,
+     "known_minus_geo": 79.62937683434578,
+     "boundary_tie": false
+    },
+    "5": {
+     "n_alerts": 1477,
+     "recall": 37.117903930131,
+     "known_correct": 83.98744113029827,
+     "known_minus_geo": 81.2845539553614,
+     "boundary_tie": false
+    },
+    "10": {
+     "n_alerts": 2953,
+     "recall": 49.34497816593886,
+     "known_correct": 85.7245239232817,
+     "known_minus_geo": 83.02163674834482,
+     "boundary_tie": false,
+     "known_minus_geo_ci": [
+      78.89439619743347,
+      86.65830235546181
+     ]
+    },
+    "20": {
+     "n_alerts": 5906,
+     "recall": 59.388646288209614,
+     "known_correct": 88.56392055149819,
+     "known_minus_geo": 85.86103337656132,
+     "boundary_tie": false
+    },
+    "30": {
+     "n_alerts": 8859,
+     "recall": 70.3056768558952,
+     "known_correct": 90.80267558528428,
+     "known_minus_geo": 88.09978841034741,
+     "boundary_tie": false
+    }
+   },
+   "recall_ci": {
+    "main": {
+     "n": 229,
+     "n_sites": 46,
+     "2": {
+      "n_alerts": 591,
+      "recall": 21.83406113537118,
+      "ci": [
+       16.50893215576074,
+       26.9771043424573
+      ]
+     },
+     "5": {
+      "n_alerts": 1477,
+      "recall": 37.117903930131,
+      "ci": [
+       31.30769145590645,
+       42.7906976744186
+      ]
+     },
+     "10": {
+      "n_alerts": 2953,
+      "recall": 49.34497816593886,
+      "ci": [
+       41.627196333078686,
+       57.081033190213304
+      ]
+     },
+     "20": {
+      "n_alerts": 5906,
+      "recall": 59.388646288209614,
+      "ci": [
+       51.61290322580645,
+       67.13138888888888
+      ]
+     },
+     "30": {
+      "n_alerts": 8859,
+      "recall": 70.3056768558952,
+      "ci": [
+       63.18177063522252,
+       76.92307692307693
+      ]
+     }
+    },
+    "species_rank": {
+     "n": 202,
+     "n_sites": 45,
+     "2": {
+      "n_alerts": 591,
+      "recall": 24.752475247524753,
+      "ci": [
+       19.148607827685844,
+       30.34848081023454
+      ]
+     },
+     "5": {
+      "n_alerts": 1477,
+      "recall": 41.089108910891085,
+      "ci": [
+       34.47938530734633,
+       48.023014290461944
+      ]
+     },
+     "10": {
+      "n_alerts": 2953,
+      "recall": 54.95049504950495,
+      "ci": [
+       46.47043969102793,
+       63.20824084350721
+      ]
+     },
+     "20": {
+      "n_alerts": 5906,
+      "recall": 63.86138613861386,
+      "ci": [
+       55.50453228567665,
+       72.27934225583361
+      ]
+     },
+     "30": {
+      "n_alerts": 8859,
+      "recall": 75.24752475247524,
+      "ci": [
+       68.52791878172589,
+       81.77579993663868
+      ]
+     }
+    }
+   }
+  },
+  "reg_minus_none": {
+   "mean": 77.80697563306259,
+   "ci": [
+    72.54405121099848,
+    82.57180158572363
+   ]
+  },
+  "reg_minus_site_list": {
+   "mean": 8.255409187086206,
+   "ci": [
+    4.359691538527633,
+    13.304876726621728
+   ]
+  },
+  "reg_minus_majority": {
+   "mean": 17.971469524264556,
+   "ci": [
+    10.372423159899064,
+    26.19813464469355
+   ]
+  },
+  "reg_minus_geo_fresh_seed": {
+   "mean": 78.3666643915091,
+   "ci": [
+    73.29696747382938,
+    82.97103383227007
+   ]
+  },
+  "none_minus_geo": {
+   "mean": 0.5596887584465224,
+   "ci": [
+    0.2877634078637213,
+    0.8802088848356341
+   ]
+  },
+  "register": {
+   "median_register": 9.0,
+   "median_site_list": 14.0,
+   "share_one_class": 0.34468636953109,
+   "n_one_class": 101,
+   "ge6": {
+    "n": 22797,
+    "register": 77.88744132999956,
+    "geo": 3.206562266964952,
+    "gain": 74.68087906303461
+   }
+  },
+  "site_list_extra_errors": {
+   "n": 2458,
+   "to_genus_family": 1428,
+   "by_kind": {
+    "genus": 1428,
+    "species": 494,
+    "class": 536
+   },
+   "top": [
+    [
+     "Anas platyrhynchos",
+     "Anas",
+     1298,
+     "genus"
+    ],
+    [
+     "Anas platyrhynchos",
+     "Aves",
+     306,
+     "class"
+    ],
+    [
+     "Ardea cinerea",
+     "Aves",
+     202,
+     "class"
+    ],
+    [
+     "Ondatra zibethicus",
+     "Castor fiber",
+     71,
+     "species"
+    ],
+    [
+     "Ondatra zibethicus",
+     "Vulpes vulpes",
+     48,
+     "species"
+    ],
+    [
+     "Rattus norvegicus",
+     "Ondatra zibethicus",
+     47,
+     "species"
+    ],
+    [
+     "Anas platyrhynchos",
+     "Anas strepera",
+     37,
+     "species"
+    ],
+    [
+     "Lutra lutra",
+     "Castor fiber",
+     33,
+     "species"
+    ]
+   ]
+  },
+  "ties": {
+   "share_tied": 3.9111442213267416,
+   "n_tied": 1155,
+   "n_mass_zero": 0,
+   "random_orders": {
+    "2": {
+     "recall_min": 21.83406113537118,
+     "recall_max": 21.83406113537118,
+     "units_tied_at_boundary": 1
+    },
+    "5": {
+     "recall_min": 37.117903930131,
+     "recall_max": 37.117903930131,
+     "units_tied_at_boundary": 1
+    },
+    "10": {
+     "recall_min": 49.34497816593886,
+     "recall_max": 49.34497816593886,
+     "units_tied_at_boundary": 1
+    },
+    "20": {
+     "recall_min": 59.388646288209614,
+     "recall_max": 59.388646288209614,
+     "units_tied_at_boundary": 1
+    },
+    "30": {
+     "recall_min": 70.3056768558952,
+     "recall_max": 70.3056768558952,
+     "units_tied_at_boundary": 1
+    }
+   }
+  },
+  "thresholds": {
+   "register_gain_ge10": true,
+   "alert_recall_ge40": true,
+   "alert_full_rule": true,
+   "alert_recall_ge40_species_rank": true
+  }
+ },
+ "lux": {
+  "name": "lux",
+  "n_units": 26294,
+  "n_eval": 26290,
+  "info": {
+   "nk_burn_decision_differs": 0
+  },
+  "counts": {
+   "n_eval": 26290,
+   "known": 24111,
+   "unreg": 2179,
+   "sites": 290,
+   "sites_known": 290,
+   "sites_unreg": 290,
+   "unreg_species_rank": 2179,
+   "sites_unreg_species_rank": 290,
+   "unreg_kinds": {
+    "species": 2179
+   },
+   "unreg_distinct_site_class": 2173,
+   "site_countries": {
+    "LUX": 277,
+    "FRA": 4,
+    "DEU": 9
+   },
+   "tod": {
+    "day": 10622,
+    "night": 15668
+   }
+  },
+  "known": {
+   "n": 24111,
+   "none": {
+    "wrong_species": 5.827215793621169,
+    "lineage_rollup": 18.348471651943097,
+    "species": 55.29011654431587,
+    "higher_rollup": 19.990875533988635,
+    "wrong_higher": 0.5350255070299863,
+    "blank_unknown": 0.008294969101240099
+   },
+   "none_counts": {
+    "wrong_species": 1405,
+    "lineage_rollup": 4424,
+    "species": 13331,
+    "higher_rollup": 4820,
+    "wrong_higher": 129,
+    "blank_unknown": 2
+   },
+   "geo": {
+    "lineage_rollup": 32.561901206918,
+    "species": 44.65596615652607,
+    "higher_rollup": 20.040645348596076,
+    "wrong_species": 2.272821533739787,
+    "wrong_higher": 0.46037078511882545,
+    "blank_unknown": 0.008294969101240099
+   },
+   "geo_counts": {
+    "lineage_rollup": 7851,
+    "species": 10767,
+    "higher_rollup": 4832,
+    "wrong_species": 548,
+    "wrong_higher": 111,
+    "blank_unknown": 2
+   },
+   "site_max": {
+    "reassigned": 13.147526025465556,
+    "species": 86.85247397453445
+   },
+   "site_max_counts": {
+    "reassigned": 3170,
+    "species": 20941
+   },
+   "reg_max": {
+    "species": 89.00916594085687,
+    "reassigned": 10.99083405914313
+   },
+   "reg_max_counts": {
+    "species": 21461,
+    "reassigned": 2650
+   },
+   "reg_anc": {
+    "lineage_rollup": 23.536974824768777,
+    "species": 55.29011654431587,
+    "higher_rollup": 20.2314296379246,
+    "wrong_species": 0.7009248890547883,
+    "wrong_higher": 0.23225913483472274,
+    "blank_unknown": 0.008294969101240099
+   },
+   "reg_anc_counts": {
+    "lineage_rollup": 5675,
+    "species": 13331,
+    "higher_rollup": 4878,
+    "wrong_species": 169,
+    "wrong_higher": 56,
+    "blank_unknown": 2
+   }
+  },
+  "newcomer": {
+   "n": 2179,
+   "none": {
+    "higher_rollup": 43.13905461220743,
+    "lineage_rollup": 18.586507572280865,
+    "species": 32.30839834786599,
+    "wrong_species": 5.507113354749885,
+    "wrong_higher": 0.4589261128958238
+   },
+   "none_counts": {
+    "higher_rollup": 940,
+    "lineage_rollup": 405,
+    "species": 704,
+    "wrong_species": 120,
+    "wrong_higher": 10
+   },
+   "geo": {
+    "higher_rollup": 43.18494722349702,
+    "lineage_rollup": 25.699862322166133,
+    "species": 27.948600275355666,
+    "wrong_species": 2.065167508031207,
+    "wrong_higher": 1.101422670949977
+   },
+   "geo_counts": {
+    "higher_rollup": 941,
+    "lineage_rollup": 560,
+    "species": 609,
+    "wrong_species": 45,
+    "wrong_higher": 24
+   },
+   "site_max": {
+    "reassigned": 29.32537861404314,
+    "species": 70.67462138595685
+   },
+   "site_max_counts": {
+    "reassigned": 639,
+    "species": 1540
+   },
+   "reg_max": {
+    "reassigned": 100.0
+   },
+   "reg_max_counts": {
+    "reassigned": 2179
+   },
+   "reg_anc": {
+    "higher_rollup": 83.93758604864617,
+    "lineage_rollup": 14.27260211106012,
+    "wrong_species": 1.0555300596603947,
+    "wrong_higher": 0.7342817806333181
+   },
+   "reg_anc_counts": {
+    "higher_rollup": 1829,
+    "lineage_rollup": 311,
+    "wrong_species": 23,
+    "wrong_higher": 16
+   }
+  },
+  "known_correct": {
+   "none": 55.29011654431587,
+   "geo": 44.65596615652607,
+   "register": 89.00916594085687,
+   "site_list": 86.85247397453445,
+   "majority": 35.95039608477458
+  },
+  "reg_minus_geo": {
+   "mean": 44.353199784330805,
+   "ci": [
+    42.27302524352853,
+    46.56335970605385
+   ]
+  },
+  "absorb": {
+   "n": 2179,
+   "pairs": [
+    [
+     "Martes martes -> Martes",
+     54
+    ],
+    [
+     "Sus scrofa -> Procyon lotor",
+     54
+    ],
+    [
+     "Felis silvestris -> Procyon lotor",
+     48
+    ],
+    [
+     "Capreolus capreolus -> Vulpes vulpes",
+     42
+    ],
+    [
+     "Turdus merula -> Sciurus vulgaris",
+     38
+    ],
+    [
+     "Columba palumbus -> Turdidae",
+     38
+    ],
+    [
+     "Turdus merula -> Turdidae",
+     36
+    ],
+    [
+     "Vulpes vulpes -> Procyon lotor",
+     36
+    ],
+    [
+     "Cervus elaphus -> Capreolus capreolus",
+     33
+    ],
+    [
+     "Martes foina -> Martes martes",
+     33
+    ],
+    [
+     "Sciurus vulgaris -> Martes martes",
+     33
+    ],
+    [
+     "Procyon lotor -> Sus scrofa",
+     33
+    ],
+    [
+     "Felis catus -> Felis silvestris",
+     32
+    ],
+    [
+     "Fringilla coelebs -> Turdidae",
+     30
+    ],
+    [
+     "Turdus merula -> Felis silvestris",
+     30
+    ],
+    [
+     "Meles meles -> Procyon lotor",
+     29
+    ],
+    [
+     "Sus scrofa -> Capreolus capreolus",
+     29
+    ],
+    [
+     "Erithacus rubecula -> Turdidae",
+     27
+    ],
+    [
+     "Procyon lotor -> Sciurus vulgaris",
+     26
+    ],
+    [
+     "Lepus europaeus -> Sus scrofa",
+     26
+    ],
+    [
+     "Martes martes -> Procyon lotor",
+     24
+    ],
+    [
+     "Erithacus rubecula -> Turdus merula",
+     23
+    ],
+    [
+     "Martes martes -> Vulpes vulpes",
+     22
+    ],
+    [
+     "Martes martes -> Martes foina",
+     22
+    ],
+    [
+     "Columba palumbus -> Turdus merula",
+     22
+    ]
+   ],
+   "closeness_counts": {
+    "genus": 214,
+    "other": 1740,
+    "family": 225
+   },
+   "split": {
+    "other": 567,
+    "species_to_species": 1612
+   },
+   "species_to_species_pairs": [
+    [
+     "Sus scrofa -> Procyon lotor",
+     54
+    ],
+    [
+     "Felis silvestris -> Procyon lotor",
+     48
+    ],
+    [
+     "Capreolus capreolus -> Vulpes vulpes",
+     42
+    ],
+    [
+     "Turdus merula -> Sciurus vulgaris",
+     38
+    ],
+    [
+     "Vulpes vulpes -> Procyon lotor",
+     36
+    ],
+    [
+     "Cervus elaphus -> Capreolus capreolus",
+     33
+    ],
+    [
+     "Martes foina -> Martes martes",
+     33
+    ],
+    [
+     "Sciurus vulgaris -> Martes martes",
+     33
+    ],
+    [
+     "Procyon lotor -> Sus scrofa",
+     33
+    ],
+    [
+     "Felis catus -> Felis silvestris",
+     32
+    ],
+    [
+     "Turdus merula -> Felis silvestris",
+     30
+    ],
+    [
+     "Meles meles -> Procyon lotor",
+     29
+    ],
+    [
+     "Sus scrofa -> Capreolus capreolus",
+     29
+    ],
+    [
+     "Procyon lotor -> Sciurus vulgaris",
+     26
+    ],
+    [
+     "Lepus europaeus -> Sus scrofa",
+     26
+    ],
+    [
+     "Martes martes -> Procyon lotor",
+     24
+    ],
+    [
+     "Erithacus rubecula -> Turdus merula",
+     23
+    ],
+    [
+     "Martes martes -> Vulpes vulpes",
+     22
+    ],
+    [
+     "Martes martes -> Martes foina",
+     22
+    ],
+    [
+     "Columba palumbus -> Turdus merula",
+     22
+    ]
+   ]
+  },
+  "focus": {
+   "Procyon lotor": {
+    "DEU": {
+     "n": 13,
+     "none_species": 12,
+     "geo_species": 12,
+     "geo_cat": {
+      "wrong_higher": 1,
+      "species": 12
+     },
+     "geo_out": [
+      [
+       "northern raccoon",
+       12
+      ],
+      [
+       "weasel family",
+       1
+      ]
+     ],
+     "none_out": [
+      [
+       "northern raccoon",
+       12
+      ],
+      [
+       "weasel family",
+       1
+      ]
+     ],
+     "known": 9,
+     "reg_correct_known": 9
+    },
+    "LUX": {
+     "n": 2706,
+     "none_species": 2662,
+     "geo_species": 0,
+     "geo_cat": {
+      "lineage_rollup": 2662,
+      "wrong_higher": 7,
+      "higher_rollup": 33,
+      "wrong_species": 4
+     },
+     "geo_out": [
+      [
+       "procyonidae family",
+       2662
+      ],
+      [
+       "animal",
+       20
+      ],
+      [
+       "carnivorous mammal",
+       9
+      ],
+      [
+       "weasel family",
+       5
+      ],
+      [
+       "mammal",
+       4
+      ]
+     ],
+     "none_out": [
+      [
+       "northern raccoon",
+       2662
+      ],
+      [
+       "animal",
+       20
+      ],
+      [
+       "carnivorous mammal",
+       9
+      ],
+      [
+       "weasel family",
+       5
+      ]
+     ],
+     "known": 2605,
+     "reg_correct_known": 2596
+    },
+    "ALL": {
+     "n": 2719,
+     "none_species": 2674,
+     "geo_species": 12,
+     "geo_cat": {
+      "lineage_rollup": 2662,
+      "wrong_higher": 8,
+      "species": 12,
+      "higher_rollup": 33,
+      "wrong_species": 4
+     },
+     "geo_out": [
+      [
+       "procyonidae family",
+       2662
+      ],
+      [
+       "animal",
+       20
+      ],
+      [
+       "northern raccoon",
+       12
+      ],
+      [
+       "carnivorous mammal",
+       9
+      ],
+      [
+       "weasel family",
+       6
+      ]
+     ],
+     "none_out": [
+      [
+       "northern raccoon",
+       2674
+      ],
+      [
+       "animal",
+       20
+      ],
+      [
+       "carnivorous mammal",
+       9
+      ],
+      [
+       "weasel family",
+       6
+      ]
+     ],
+     "known": 2614,
+     "reg_correct_known": 2605
+    }
+   }
+  },
+  "strat_vs_classifier_eval": {
+   "10": {
+    "n_sites": 272,
+    "n_sites_with_new": 272,
+    "checks_total": 2602,
+    "m0_false": 4.301470588235294,
+    "m0_new": 41.389978995677524,
+    "m3_new": 46.57214518528857,
+    "diff": {
+     "mean": 5.182166189611042,
+     "ci": [
+      2.646811233343861,
+      7.698309623383151
+     ]
+    },
+    "n_sites_strat_below_clf": 97
+   },
+   "20": {
+    "n_sites": 272,
+    "n_sites_with_new": 272,
+    "checks_total": 5203,
+    "m0_false": 4.301470588235294,
+    "m0_new": 41.389978995677524,
+    "m3_new": 67.66354202374423,
+    "diff": {
+     "mean": 26.273563028066704,
+     "ci": [
+      23.967347030522582,
+      28.746939297681486
+     ]
+    },
+    "n_sites_strat_below_clf": 23
+   }
+  },
+  "mclass": {
+   "n_multi_match_rows": 7686,
+   "n_false_name_rows": 8
+  },
+  "alerts_posthoc": {
+   "2": {
+    "recall_species_rank": 23.72648003671409,
+    "first_Procyon lotor": {
+     "n": 105,
+     "n_sites": 105,
+     "hits": 58,
+     "recall": 55.23809523809524,
+     "ci": [
+      45.714285714285715,
+      64.76190476190476
+     ]
+    }
+   },
+   "5": {
+    "recall_species_rank": 55.39238182652593,
+    "first_Procyon lotor": {
+     "n": 105,
+     "n_sites": 105,
+     "hits": 101,
+     "recall": 96.19047619047619,
+     "ci": [
+      92.38095238095238,
+      99.04761904761905
+     ]
+    }
+   },
+   "10": {
+    "recall_species_rank": 77.78797613584213,
+    "recall_species_rank_ci_posthoc_stream": [
+     76.11728259811082,
+     79.48854811179858
+    ],
+    "first_Procyon lotor": {
+     "n": 105,
+     "n_sites": 105,
+     "hits": 102,
+     "recall": 97.14285714285714,
+     "ci": [
+      93.33333333333333,
+      100.0
+     ]
+    }
+   },
+   "20": {
+    "recall_species_rank": 87.65488756310233,
+    "first_Procyon lotor": {
+     "n": 105,
+     "n_sites": 105,
+     "hits": 103,
+     "recall": 98.09523809523809,
+     "ci": [
+      95.23809523809523,
+      100.0
+     ]
+    }
+   },
+   "30": {
+    "recall_species_rank": 91.28040385497935,
+    "first_Procyon lotor": {
+     "n": 105,
+     "n_sites": 105,
+     "hits": 104,
+     "recall": 99.04761904761905,
+     "ci": [
+      97.14285714285714,
+      100.0
+     ]
+    }
+   }
+  },
+  "strat_vs_classifier_species_rank": {
+   "10": {
+    "n_sites": 272,
+    "m0_new": 41.389978995677524,
+    "m3_new": 46.57214518528857,
+    "diff": {
+     "mean": 5.182166189611042,
+     "ci": [
+      2.614261189433523,
+      7.800407788698228
+     ]
+    }
+   },
+   "20": {
+    "n_sites": 272,
+    "m0_new": 41.389978995677524,
+    "m3_new": 67.66354202374423,
+    "diff": {
+     "mean": 26.273563028066704,
+     "ci": [
+      23.8597927845745,
+      28.500862795548
+     ]
+    }
+   }
+  },
+  "review": {
+   "main": {
+    "2": {
+     "n_sites": 272,
+     "n_sites_with_new": 272,
+     "checks_total": 543,
+     "checks_sites_with_new": 543,
+     "classifier": 41.389978995677524,
+     "stratified": 13.463463905375669,
+     "random": 9.616210239923474,
+     "strat_minus_random": {
+      "mean": 3.8472536654521945,
+      "ci": [
+       3.212565480373385,
+       4.4918943785993415
+      ],
+      "sites_better": 208,
+      "sites_equal": 6,
+      "sites_worse": 58
+     },
+     "strat_minus_classifier": {
+      "mean": -27.92651509030185,
+      "ci": [
+       -29.76876330777066,
+       -25.952817148639756
+      ]
+     }
+    },
+    "5": {
+     "n_sites": 272,
+     "n_sites_with_new": 272,
+     "checks_total": 1298,
+     "checks_sites_with_new": 1298,
+     "classifier": 41.389978995677524,
+     "stratified": 27.61573670406391,
+     "random": 18.406467399022546,
+     "strat_minus_random": {
+      "mean": 9.209269305041365,
+      "ci": [
+       7.9998895400963415,
+       10.466831367672361
+      ],
+      "sites_better": 243,
+      "sites_equal": 2,
+      "sites_worse": 27
+     },
+     "strat_minus_classifier": {
+      "mean": -13.774242291613614,
+      "ci": [
+       -16.015758611027454,
+       -11.586960847057354
+      ]
+     }
+    },
+    "10": {
+     "n_sites": 272,
+     "n_sites_with_new": 272,
+     "checks_total": 2602,
+     "checks_sites_with_new": 2602,
+     "classifier": 41.389978995677524,
+     "stratified": 46.57214518528857,
+     "random": 30.805763690965893,
+     "strat_minus_random": {
+      "mean": 15.76638149432267,
+      "ci": [
+       14.100147711255248,
+       17.46441001910671
+      ],
+      "sites_better": 254,
+      "sites_equal": 0,
+      "sites_worse": 18
+     },
+     "strat_minus_classifier": {
+      "mean": 5.182166189611042,
+      "ci": [
+       2.7646404450839177,
+       7.670584703797019
+      ]
+     }
+    },
+    "20": {
+     "n_sites": 272,
+     "n_sites_with_new": 272,
+     "checks_total": 5203,
+     "checks_sites_with_new": 5203,
+     "classifier": 41.389978995677524,
+     "stratified": 67.66354202374423,
+     "random": 47.489795559832324,
+     "strat_minus_random": {
+      "mean": 20.173746463911904,
+      "ci": [
+       18.383078152188904,
+       22.03529063333521
+      ],
+      "sites_better": 254,
+      "sites_equal": 0,
+      "sites_worse": 18
+     },
+     "strat_minus_classifier": {
+      "mean": 26.273563028066704,
+      "ci": [
+       24.0163077544902,
+       28.715177345632302
+      ]
+     }
+    },
+    "30": {
+     "n_sites": 272,
+     "n_sites_with_new": 272,
+     "checks_total": 7804,
+     "checks_sites_with_new": 7804,
+     "classifier": 41.389978995677524,
+     "stratified": 77.63781603404766,
+     "random": 59.420543661812054,
+     "strat_minus_random": {
+      "mean": 18.217272372235605,
+      "ci": [
+       16.61649758278894,
+       19.861174207226593
+      ],
+      "sites_better": 250,
+      "sites_equal": 0,
+      "sites_worse": 22
+     },
+     "strat_minus_classifier": {
+      "mean": 36.24783703837013,
+      "ci": [
+       34.269143625471756,
+       38.3896793813315
+      ]
+     }
+    }
+   },
+   "species_rank": {
+    "2": {
+     "n_sites": 272,
+     "n_sites_with_new": 272,
+     "checks_total": 543,
+     "checks_sites_with_new": 543,
+     "classifier": 41.389978995677524,
+     "stratified": 13.463463905375669,
+     "random": 9.616210239923474,
+     "strat_minus_random": {
+      "mean": 3.8472536654521945,
+      "ci": [
+       3.212565480373385,
+       4.4918943785993415
+      ],
+      "sites_better": 208,
+      "sites_equal": 6,
+      "sites_worse": 58
+     },
+     "strat_minus_classifier": {
+      "mean": -27.92651509030185,
+      "ci": [
+       -29.76876330777066,
+       -25.952817148639756
+      ]
+     }
+    },
+    "5": {
+     "n_sites": 272,
+     "n_sites_with_new": 272,
+     "checks_total": 1298,
+     "checks_sites_with_new": 1298,
+     "classifier": 41.389978995677524,
+     "stratified": 27.61573670406391,
+     "random": 18.406467399022546,
+     "strat_minus_random": {
+      "mean": 9.209269305041365,
+      "ci": [
+       7.9998895400963415,
+       10.466831367672361
+      ],
+      "sites_better": 243,
+      "sites_equal": 2,
+      "sites_worse": 27
+     },
+     "strat_minus_classifier": {
+      "mean": -13.774242291613614,
+      "ci": [
+       -16.015758611027454,
+       -11.586960847057354
+      ]
+     }
+    },
+    "10": {
+     "n_sites": 272,
+     "n_sites_with_new": 272,
+     "checks_total": 2602,
+     "checks_sites_with_new": 2602,
+     "classifier": 41.389978995677524,
+     "stratified": 46.57214518528857,
+     "random": 30.805763690965893,
+     "strat_minus_random": {
+      "mean": 15.76638149432267,
+      "ci": [
+       14.100147711255248,
+       17.46441001910671
+      ],
+      "sites_better": 254,
+      "sites_equal": 0,
+      "sites_worse": 18
+     },
+     "strat_minus_classifier": {
+      "mean": 5.182166189611042,
+      "ci": [
+       2.7646404450839177,
+       7.670584703797019
+      ]
+     }
+    },
+    "20": {
+     "n_sites": 272,
+     "n_sites_with_new": 272,
+     "checks_total": 5203,
+     "checks_sites_with_new": 5203,
+     "classifier": 41.389978995677524,
+     "stratified": 67.66354202374423,
+     "random": 47.489795559832324,
+     "strat_minus_random": {
+      "mean": 20.173746463911904,
+      "ci": [
+       18.383078152188904,
+       22.03529063333521
+      ],
+      "sites_better": 254,
+      "sites_equal": 0,
+      "sites_worse": 18
+     },
+     "strat_minus_classifier": {
+      "mean": 26.273563028066704,
+      "ci": [
+       24.0163077544902,
+       28.715177345632302
+      ]
+     }
+    },
+    "30": {
+     "n_sites": 272,
+     "n_sites_with_new": 272,
+     "checks_total": 7804,
+     "checks_sites_with_new": 7804,
+     "classifier": 41.389978995677524,
+     "stratified": 77.63781603404766,
+     "random": 59.420543661812054,
+     "strat_minus_random": {
+      "mean": 18.217272372235605,
+      "ci": [
+       16.61649758278894,
+       19.861174207226593
+      ],
+      "sites_better": 250,
+      "sites_equal": 0,
+      "sites_worse": 22
+     },
+     "strat_minus_classifier": {
+      "mean": 36.24783703837013,
+      "ci": [
+       34.269143625471756,
+       38.3896793813315
+      ]
+     }
+    }
+   }
+  },
+  "alerts": {
+   "curve": {
+    "2": {
+     "n_alerts": 526,
+     "recall": 23.72648003671409,
+     "known_correct": 89.01746090995812,
+     "known_minus_geo": 44.36149475343205,
+     "boundary_tie": false
+    },
+    "5": {
+     "n_alerts": 1314,
+     "recall": 55.39238182652593,
+     "known_correct": 89.20824519928662,
+     "known_minus_geo": 44.55227904276057,
+     "boundary_tie": false
+    },
+    "10": {
+     "n_alerts": 2629,
+     "recall": 77.78797613584213,
+     "known_correct": 91.02899091700884,
+     "known_minus_geo": 46.373024760482764,
+     "boundary_tie": false,
+     "known_minus_geo_ci": [
+      44.21475547026769,
+      48.62778346004537
+     ]
+    },
+    "20": {
+     "n_alerts": 5258,
+     "recall": 87.65488756310233,
+     "known_correct": 94.17278420637884,
+     "known_minus_geo": 49.51681804985276,
+     "boundary_tie": false
+    },
+    "30": {
+     "n_alerts": 7887,
+     "recall": 91.28040385497935,
+     "known_correct": 96.0889220687653,
+     "known_minus_geo": 51.43295591223923,
+     "boundary_tie": false
+    }
+   },
+   "recall_ci": {
+    "main": {
+     "n": 2179,
+     "n_sites": 290,
+     "2": {
+      "n_alerts": 526,
+      "recall": 23.72648003671409,
+      "ci": [
+       21.713906345501456,
+       25.84307961310703
+      ]
+     },
+     "5": {
+      "n_alerts": 1314,
+      "recall": 55.39238182652593,
+      "ci": [
+       52.998466932661294,
+       57.847559511239744
+      ]
+     },
+     "10": {
+      "n_alerts": 2629,
+      "recall": 77.78797613584213,
+      "ci": [
+       76.10734077329101,
+       79.48729792147805
+      ]
+     },
+     "20": {
+      "n_alerts": 5258,
+      "recall": 87.65488756310233,
+      "ci": [
+       86.25901612560523,
+       88.96353489898038
+      ]
+     },
+     "30": {
+      "n_alerts": 7887,
+      "recall": 91.28040385497935,
+      "ci": [
+       90.07652789938709,
+       92.43245767953849
+      ]
+     }
+    },
+    "species_rank": {
+     "n": 2179,
+     "n_sites": 290,
+     "2": {
+      "n_alerts": 526,
+      "recall": 23.72648003671409,
+      "ci": [
+       21.713906345501456,
+       25.84307961310703
+      ]
+     },
+     "5": {
+      "n_alerts": 1314,
+      "recall": 55.39238182652593,
+      "ci": [
+       52.998466932661294,
+       57.847559511239744
+      ]
+     },
+     "10": {
+      "n_alerts": 2629,
+      "recall": 77.78797613584213,
+      "ci": [
+       76.10734077329101,
+       79.48729792147805
+      ]
+     },
+     "20": {
+      "n_alerts": 5258,
+      "recall": 87.65488756310233,
+      "ci": [
+       86.25901612560523,
+       88.96353489898038
+      ]
+     },
+     "30": {
+      "n_alerts": 7887,
+      "recall": 91.28040385497935,
+      "ci": [
+       90.07652789938709,
+       92.43245767953849
+      ]
+     }
+    }
+   }
+  },
+  "reg_minus_none": {
+   "mean": 33.719049396540996,
+   "ci": [
+    31.953286225069633,
+    35.48692163042731
+   ]
+  },
+  "reg_minus_site_list": {
+   "mean": 2.1566919663224255,
+   "ci": [
+    1.696805654840305,
+    2.6646682039456824
+   ]
+  },
+  "reg_minus_majority": {
+   "mean": 53.058769856082286,
+   "ci": [
+    50.514005753633754,
+    55.54351039561983
+   ]
+  },
+  "reg_minus_geo_fresh_seed": {
+   "mean": 44.353199784330805,
+   "ci": [
+    42.27302524352853,
+    46.56335970605385
+   ]
+  },
+  "none_minus_geo": {
+   "mean": 10.634150387789806,
+   "ci": [
+    8.38570593028929,
+    13.085258153339016
+   ]
+  },
+  "register": {
+   "median_register": 11.0,
+   "median_site_list": 15.0,
+   "share_one_class": 0.07465472191116088,
+   "n_one_class": 18,
+   "ge6": {
+    "n": 22317,
+    "register": 88.2869561320966,
+    "geo": 43.98888739525922,
+    "gain": 44.298068736837386
+   }
+  },
+  "site_list_extra_errors": {
+   "n": 528,
+   "to_genus_family": 337,
+   "by_kind": {
+    "species": 191,
+    "family": 214,
+    "genus": 123
+   },
+   "top": [
+    [
+     "Turdus merula",
+     "Turdidae",
+     181,
+     "family"
+    ],
+    [
+     "Felis silvestris",
+     "Felis catus",
+     125,
+     "species"
+    ],
+    [
+     "Felis silvestris",
+     "Felis",
+     78,
+     "genus"
+    ],
+    [
+     "Martes martes",
+     "Martes",
+     25,
+     "genus"
+    ],
+    [
+     "Capreolus capreolus",
+     "Cervus elaphus",
+     9,
+     "species"
+    ],
+    [
+     "Mustela putorius",
+     "Martes martes",
+     9,
+     "species"
+    ],
+    [
+     "Martes foina",
+     "Martes",
+     6,
+     "genus"
+    ],
+    [
+     "Meles meles",
+     "Mustelidae",
+     6,
+     "family"
+    ]
+   ]
+  },
+  "ties": {
+   "share_tied": 2.791936097375428,
+   "n_tied": 734,
+   "n_mass_zero": 3,
+   "random_orders": {
+    "2": {
+     "recall_min": 23.72648003671409,
+     "recall_max": 23.72648003671409,
+     "units_tied_at_boundary": 1
+    },
+    "5": {
+     "recall_min": 55.39238182652593,
+     "recall_max": 55.39238182652593,
+     "units_tied_at_boundary": 1
+    },
+    "10": {
+     "recall_min": 77.78797613584213,
+     "recall_max": 77.78797613584213,
+     "units_tied_at_boundary": 1
+    },
+    "20": {
+     "recall_min": 87.65488756310233,
+     "recall_max": 87.65488756310233,
+     "units_tied_at_boundary": 1
+    },
+    "30": {
+     "recall_min": 91.28040385497935,
+     "recall_max": 91.28040385497935,
+     "units_tied_at_boundary": 1
+    }
+   }
+  },
+  "thresholds": {
+   "register_gain_ge10": true,
+   "alert_recall_ge40": true,
+   "alert_full_rule": true,
+   "alert_recall_ge40_species_rank": true
+  }
+ }
+}

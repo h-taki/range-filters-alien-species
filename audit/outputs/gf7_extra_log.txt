@@ -1,0 +1,44 @@
+2026-06-06 suppressed 1244 | family also not allowed 161 | first allowed level {'family': 1083, 'order': 160, 'class': 1}
+   diprotodontia order: block countries 0 allow countries 249 | suppressed in NZL False PNG False IDN False AUS False GBR False
+    mammalia;diprotodontia;phalangeridae;trichosurus;vulpecula in map True | suppressed NZL True GBR True AUS False | allow n 1 block n 0
+    mammalia;diprotodontia;phalangeridae;; in map True | suppressed NZL False GBR False AUS False | allow n 249 block n 0
+    mammalia;diprotodontia;macropodidae;; in map True | suppressed NZL False GBR True AUS False | allow n 0 block n 245
+    mammalia;diprotodontia;macropodidae;macropus;eugenii in map True | suppressed NZL False GBR True AUS False | allow n 2 block n 245
+    mammalia;diprotodontia;macropodidae;macropus;parma in map True | suppressed NZL False GBR True AUS False | allow n 2 block n 245
+    mammalia;diprotodontia;macropodidae;macropus;rufogriseus in map True | suppressed NZL True GBR True AUS False | allow n 6 block n 245
+    mammalia;didelphimorphia;;; in map True | suppressed NZL False GBR False AUS False | allow n 249 block n 0
+2026-11-05 suppressed 1244 | family also not allowed 161 | first allowed level {'family': 1083, 'order': 160, 'class': 1}
+   diprotodontia order: block countries 0 allow countries 249 | suppressed in NZL False PNG False IDN False AUS False GBR False
+    mammalia;diprotodontia;phalangeridae;trichosurus;vulpecula in map True | suppressed NZL True GBR True AUS False | allow n 1 block n 0
+    mammalia;diprotodontia;phalangeridae;; in map True | suppressed NZL False GBR False AUS False | allow n 249 block n 0
+    mammalia;diprotodontia;macropodidae;; in map True | suppressed NZL False GBR True AUS False | allow n 0 block n 245
+    mammalia;diprotodontia;macropodidae;macropus;eugenii in map True | suppressed NZL False GBR True AUS False | allow n 2 block n 245
+    mammalia;diprotodontia;macropodidae;macropus;parma in map True | suppressed NZL False GBR True AUS False | allow n 2 block n 245
+    mammalia;diprotodontia;macropodidae;macropus;rufogriseus in map True | suppressed NZL True GBR True AUS False | allow n 6 block n 245
+    mammalia;didelphimorphia;;; in map True | suppressed NZL False GBR False AUS False | allow n 249 block n 0
+2026-11-15 suppressed 1246 | family also not allowed 169 | first allowed level {'family': 1077, 'order': 154, 'class': 15}
+   diprotodontia order: block countries 248 allow countries 0 | suppressed in NZL True PNG True IDN True AUS False GBR True
+    mammalia;diprotodontia;phalangeridae;trichosurus;vulpecula in map True | suppressed NZL True GBR True AUS False | allow n 1 block n 248
+    mammalia;diprotodontia;phalangeridae;; in map True | suppressed NZL True GBR True AUS False | allow n 249 block n 248
+    mammalia;diprotodontia;macropodidae;; in map True | suppressed NZL True GBR True AUS False | allow n 0 block n 248
+    mammalia;diprotodontia;macropodidae;macropus;eugenii in map True | suppressed NZL True GBR True AUS False | allow n 2 block n 248
+    mammalia;diprotodontia;macropodidae;macropus;parma in map True | suppressed NZL True GBR True AUS False | allow n 2 block n 248
+    mammalia;diprotodontia;macropodidae;macropus;rufogriseus in map True | suppressed NZL True GBR True AUS False | allow n 6 block n 248
+    mammalia;didelphimorphia;;; in map True | suppressed NZL False GBR False AUS False | allow n 249 block n 0
+diprotodontia pairs in the audit: 15
+    ('AUS', 'phascolarctos cinereus') suppressed 06-06/11-05/11-15: False False False
+    ('COL', 'macropus rufogriseus') suppressed 06-06/11-05/11-15: True True True
+    ('CZE', 'trichosurus vulpecula') suppressed 06-06/11-05/11-15: True True True
+    ('FRA', 'macropus rufogriseus') suppressed 06-06/11-05/11-15: True True True
+    ('GBR', 'macropus rufogriseus') suppressed 06-06/11-05/11-15: True True True
+    ('IRL', 'macropus rufogriseus') suppressed 06-06/11-05/11-15: True True True
+    ('NLD', 'macropus rufogriseus') suppressed 06-06/11-05/11-15: True True True
+    ('NZL', 'macropus dorsalis') suppressed 06-06/11-05/11-15: True True True
+    ('NZL', 'macropus eugenii') suppressed 06-06/11-05/11-15: False False True
+    ('NZL', 'macropus parma') suppressed 06-06/11-05/11-15: False False True
+    ('NZL', 'petrogale penicillata') suppressed 06-06/11-05/11-15: True True True
+    ('NZL', 'trichosurus vulpecula') suppressed 06-06/11-05/11-15: True True True
+    ('NZL', 'wallabia bicolor') suppressed 06-06/11-05/11-15: True True True
+    ('POL', 'macropus rufogriseus') suppressed 06-06/11-05/11-15: True True True
+    ('SWE', 'trichosurus vulpecula') suppressed 06-06/11-05/11-15: True True True
+diprotodontia species entries 30 | allowed in PNG (06-06 / 11-15): 5 0 | IDN: 4 0 | NZL: 3 0 | AUS: 30 30

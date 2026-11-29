@@ -1,0 +1,151 @@
+labels 2498 field counts Counter({7: 2498})
+rank counts all: Counter({'species': 2066, 'genus': 283, 'family': 108, 'order': 30, 'class': 9, 'other': 2})
+mammal/bird species labels 2020 Counter({'aves': 1159, 'mammalia': 861})
+binomials with >1 key {'copsychus malabaricus': ['aves;passeriformes;muscicapidae;copsychus;malabaricus', 'aves;passeriformes;muscicapidae;copsychus;malabaricus'], 'ardea alba': ['aves;pelecaniformes;ardeidae;ardea;alba', 'aves;pelecaniformes;ardeidae;ardea;alba']}
+species epithet with spaces ['sus scrofa scrofa', 'canis lupus dingo', 'capra aegagrus hircus', 'felis silvestris lybica', 'gallus gallus domesticus', 'anser anser domesticus', 'ursus arctos horribilis']
+main geofence entries 3523
+2025-08-30 entries 3540 sp labels absent 132
+2025-12-08 entries 3523 sp labels absent 1
+2026-06-02 entries 3523 sp labels absent 0
+2026-06-05 entries 3523 sp labels absent 0
+2026-06-06 entries 3523 sp labels absent 0
+2026-11-05 entries 3522 sp labels absent 1
+06-06 == 11-05 ? False  12-08 == 06-02 ? False
+cache names 2670 error lines 0
+matchType Counter({'EXACT': 2646, 'FUZZY': 17, 'HIGHERRANK': 7}) rank Counter({'SPECIES': 2658, 'GENUS': 5, 'SUBSPECIES': 4, 'FORM': 2, 'FAMILY': 1}) status Counter({'ACCEPTED': 2486, 'SYNONYM': 182, 'DOUBTFUL': 1, 'HETEROTYPIC_SYNONYM': 1})
+SN labels not usable via GBIF 11 [('Dendroica aestiva', ('HIGHERRANK', 'GENUS', 'SYNONYM')), ('Sus scrofa scrofa', ('EXACT', 'SUBSPECIES', 'ACCEPTED')), ('Canis lupus dingo', ('EXACT', 'SUBSPECIES', 'ACCEPTED')), ('Capra aegagrus hircus', ('HIGHERRANK', 'SPECIES', 'SYNONYM')), ('Felis silvestris lybica', ('EXACT', 'SUBSPECIES', 'ACCEPTED')), ('Gallus gallus domesticus', ('EXACT', 'FORM', 'ACCEPTED')), ('Equus mulus', ('HIGHERRANK', 'GENUS', 'ACCEPTED')), ('Neotamias siskiyou', ('HIGHERRANK', 'FAMILY', 'ACCEPTED')), ('Anser anser domesticus', ('EXACT', 'FORM', 'ACCEPTED')), ('Guerlinguetus brasiliensis', ('HIGHERRANK', 'GENUS', 'DOUBTFUL')), ('Ursus arctos horribilis', ('EXACT', 'SUBSPECIES', 'ACCEPTED'))]
+accepted keys shared by >1 SN label 8 {7477334: ['sapajus macrocephalus', 'sapajus apella'], 2492675: ['copsychus malabaricus', 'copsychus malabaricus'], 2489514: ['hydrornis guajanus', 'pitta guajana'], 2437044: ['dendrohyrax arboreus', 'dendrohyrax validus'], 5788470: ['nesoenas picturatus', 'nesoenas picturata'], 8718083: ['spilopelia suratensis', 'stigmatopelia chinensis'], 9752617: ['ardea alba', 'ardea alba'], 2480824: ['butorides striatus', 'butorides striata']}
+FUZZY [('Anser rossi', 'Anser rossii', 'ACCEPTED'), ('Aramides cajaneus', 'Aramides cajanea', 'ACCEPTED'), ('Arborophila charltonii', 'Tropicoperdix charltonii', 'SYNONYM'), ('Bufalus bufalis', 'Bubalus bubalis', 'ACCEPTED'), ('Butorides striatus', 'Butorides striata', 'ACCEPTED'), ('Corcorax melanorhamphos', 'Corcorax melanoramphos', 'ACCEPTED'), ('Equus burchelli', 'Equus quagga', 'SYNONYM'), ('Erethizon dorsatum', 'Erethizon dorsatus', 'ACCEPTED'), ('Herpestes edwardsii', 'Herpestes edwardsi', 'ACCEPTED'), ('Lagothrix lagotricha', 'Lagothrix lagothricha', 'ACCEPTED'), ('Muntiacus reeversi', 'Muntiacus reevesi', 'ACCEPTED'), ('Myiopsitta monarchus', 'Myiopsitta monachus', 'ACCEPTED'), ('Nesoenas picturata', 'Nesoenas picturatus', 'ACCEPTED'), ('Oreortyx picta', 'Oreortyx pictus', 'ACCEPTED'), ('Otus kennicottii', 'Megascops kennicottii', 'SYNONYM'), ('Pica nutalli', 'Pica nuttalli', 'ACCEPTED'), ('Threskiornis moluccus', 'Threskiornis molucca', 'ACCEPTED')]
+GRIIS selected rows 3664
+{'rows_not_in_sn': 1514, 'rows_via_synonym': 78, 'rows_griis_unmatched': 2}
+unique GRIIS (cc,binomial) pairs 3635 ; unique unmatched-in-GBIF 2 ; unique not in SN 1505
+GRIIS names unmatched in GBIF: {'Dasypus novemticus': (1, ('HIGHERRANK', 'GENUS', 'ACCEPTED')), 'Melopsittacus sp.': (1, ('HIGHERRANK', 'GENUS', 'ACCEPTED'))}
+GRIIS pairs with a directly matching SN binomial that were NOT counted: []
+pairs 2128 species 314 countries 174
+direct binomial match only (no GBIF): pairs 2052 species 300 countries 174
+synonym/spelling matches (rows) 78 distinct name pairs 23
+    ('Anas americana', 'mareca americana', 'EXACT', 'SYNONYM') 3
+    ('Anas discors', 'spatula discors', 'EXACT', 'SYNONYM') 3
+    ('Anas rhynchotis', 'spatula rhynchotis', 'EXACT', 'SYNONYM') 3
+    ('Bufalus bufalis', 'bubalus bubalis', 'FUZZY', 'ACCEPTED') 1
+    ('Cacatua roseicapilla', 'eolophus roseicapilla', 'EXACT', 'SYNONYM') 4
+    ('Canis procyonoides', 'nyctereutes procyonoides', 'EXACT', 'SYNONYM') 1
+    ('Cygnus atractus', 'cygnus atratus', 'EXACT', 'SYNONYM') 1
+    ('Euphagus carolinensis', 'euphagus carolinus', 'EXACT', 'SYNONYM') 1
+    ('Herpestes auropunctatus', 'urva auropunctata', 'EXACT', 'SYNONYM') 1
+    ('Herpestes edwardsi', 'herpestes edwardsii', 'EXACT', 'ACCEPTED') 2
+    ('Herpestes javanicus', 'urva javanica', 'EXACT', 'ACCEPTED') 22
+    ('Muntiacus reeversi', 'muntiacus reevesi', 'FUZZY', 'ACCEPTED') 1
+    ('Mustela vison', 'neovison vison', 'EXACT', 'ACCEPTED') 1
+    ('Myocaster coypus', 'myocastor coypus', 'EXACT', 'SYNONYM') 1
+    ('Neotragus moschatus', 'nesotragus moschatus', 'EXACT', 'ACCEPTED') 1
+    ('Oreortyx picta', 'oreortyx pictus', 'FUZZY', 'ACCEPTED') 1
+    ('Otus asio', 'megascops asio', 'EXACT', 'SYNONYM') 1
+    ('Sapajus apella', 'sapajus macrocephalus', 'EXACT', 'ACCEPTED') 1
+    ('Streptopelia chinensis', 'spilopelia chinensis', 'EXACT', 'SYNONYM') 6
+    ('Streptopelia senegalensis', 'spilopelia senegalensis', 'EXACT', 'SYNONYM') 11
+    ('Tamias sibiricus', 'eutamias sibiricus', 'EXACT', 'ACCEPTED') 10
+    ('Taurotragus oryx', 'tragelaphus oryx', 'EXACT', 'ACCEPTED') 1
+    ('Threskiornis molucca', 'threskiornis moluccus', 'EXACT', 'ACCEPTED') 1
+pairs with >1 GRIIS row 18 rows merged 20
+pairs with >1 GRIIS name []
+pairs with conflicting invasive flag [(('ARG', 'canis lupus'), ['NULL', 'INVASIVE']), (('COL', 'canis lupus'), ['INVASIVE', 'NULL']), (('GBR', 'bubo bubo'), ['NULL', 'INVASIVE']), (('USA', 'myocastor coypus'), ['NULL', 'INVASIVE'])]
+pairs with conflicting class []
+pairs from hybrid row [('AUS', 'anas superciliosa')]
+class mismatch GRIIS vs SN []
+shared key ['sapajus macrocephalus', 'sapajus apella'] pairs 1 pairs where the labels disagree (blocked flags): []
+shared key ['nesoenas picturatus', 'nesoenas picturata'] pairs 1 pairs where the labels disagree (blocked flags): []
+shared key ['ardea alba', 'ardea alba'] pairs 1 pairs where the labels disagree (blocked flags): []
+ALL (2128, 1244, 58.46)
+mammals (1215, 678, 55.8) birds (913, 566, 61.99)
+invasive (any row INVASIVE) (669, 372, 55.61)  invasive (last row, as audit/scripts/bpc_griis_geofence_v2.py) (668, 371, 55.54)  invasive (all rows) (665, 369, 55.49)
+non-domestic (1704, 1123, 65.9) non-dom mammals (900, 592, 65.78)
+domestic species present in pairs {'bos indicus': (0, 0, 0.0), 'bos taurus': (40, 0, 0.0), 'canis familiaris': (0, 0, 0.0), 'canis lupus': (20, 17, 85.0), 'capra hircus': (0, 0, 0.0), 'columba livia': (88, 21, 23.86), 'equus asinus': (24, 0, 0.0), 'equus caballus': (22, 0, 0.0), 'felis catus': (55, 0, 0.0), 'gallus gallus': (21, 14, 66.67), 'oryctolagus cuniculus': (57, 33, 57.89), 'ovis aries': (45, 0, 0.0), 'sus scrofa': (52, 36, 69.23)}
+pairs whose label is absent from main geofence map 0
+version 2025-08-30 (2128, 1153, 54.18) non-dom (1704, 1067, 62.62)
+version 2025-12-08 (2128, 1285, 60.39) non-dom (1704, 1163, 68.25)
+version 2026-06-02 (2128, 1285, 60.39) non-dom (1704, 1163, 68.25)
+version 2026-06-05 (2128, 1219, 57.28) non-dom (1704, 1098, 64.44)
+version 2026-06-06 (2128, 1244, 58.46) non-dom (1704, 1123, 65.9)
+version 2026-11-05 (2128, 1244, 58.46) non-dom (1704, 1123, 65.9)
+species always blocked 167 mixed 91 never blocked 56
+countries blocked>allowed 95 of 174 ; ties 15
+countries >=5 pairs 113 blocked>allowed 73 ties 6 ; countries <5 pairs 61
+procyon lotor allowed 5 blocked 22 allowed in: ['BLZ', 'DEU', 'ESP', 'ITA', 'POL'] blocked in: 
+myocastor coypus allowed 2 blocked 50 allowed in: ['DEU', 'USA'] blocked in: 
+ondatra zibethicus allowed 0 blocked 44 allowed in: [] blocked in: 
+neovison vison allowed 0 blocked 35 allowed in: [] blocked in: 
+neogale vison not in pairs; SN label? False
+nyctereutes procyonoides allowed 7 blocked 23 allowed in: ['CZE', 'DEU', 'EST', 'LTU', 'LVA', 'POL', 'RUS'] blocked in: 
+trichosurus vulpecula allowed 0 blocked 3 allowed in: [] blocked in: ['CZE', 'NZL', 'SWE']
+oryctolagus cuniculus allowed 24 blocked 33 allowed in:  blocked in: 
+mus musculus allowed 40 blocked 39 allowed in:  blocked in: 
+rattus norvegicus allowed 90 blocked 0 allowed in:  blocked in: []
+rattus rattus allowed 46 blocked 48 allowed in:  blocked in: 
+felis catus allowed 55 blocked 0 allowed in:  blocked in: []
+urva auropunctata allowed 0 blocked 1 allowed in: [] blocked in: ['BHS']
+herpestes javanicus not in pairs; SN label? False
+urva javanica allowed 0 blocked 23 allowed in: [] blocked in: 
+herpestes auropunctatus not in pairs; SN label? False
+numida meleagris allowed 3 blocked 12 allowed in: ['CPV', 'STP', 'ZAF'] blocked in: 
+sciurus carolinensis allowed 2 blocked 9 allowed in: ['GBR', 'ITA'] blocked in: ['BEL', 'FRA', 'IDN', 'IRL', 'MEX', 'NLD', 'PRT', 'SWE', 'ZAF']
+tragelaphus scriptus not in pairs; SN label? True
+tragelaphus sylvaticus not in pairs; SN label? False
+JPN allowed 10 blocked 29
+BEL allowed 17 blocked 88
+LUX allowed 3 blocked 5
+GBR allowed 20 blocked 110
+USA allowed 30 blocked 9
+CAN allowed 16 blocked 2
+AUS allowed 46 blocked 7
+NZL allowed 34 blocked 17
+NLD allowed 9 blocked 22
+DEU allowed 9 blocked 26
+FRA allowed 14 blocked 25
+CHN allowed 5 blocked 8
+ZAF allowed 20 blocked 23
+MWI allowed 2 blocked 0
+AUT allowed 9 blocked 18
+BGR allowed 5 blocked 6
+pairs with admin1-level rule in their country 22
+    ('USA', 'cairina moschata', 'allow-admin1:49', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'cygnus olor', 'allow-admin1:50', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'columba livia', 'allow-admin1:50', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'spilopelia chinensis', 'allow-admin1:6', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'streptopelia decaocto', 'allow-admin1:49', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'perdix perdix', 'allow-admin1:27', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'phasianus colchicus', 'allow-admin1:50', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'porphyrio porphyrio', 'allow-admin1:4', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'passer domesticus', 'allow-admin1:51', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'acridotheres tristis', 'allow-admin1:3', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'sturnus vulgaris', 'allow-admin1:51', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'melopsittacus undulatus', 'allow-admin1:46', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'boselaphus tragocamelus', 'allow-admin1:1', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'oryx gazella', 'allow-admin1:1', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'axis axis', 'allow-admin1:2', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'cervus nippon', 'allow-admin1:7', 'block-admin1:49', 'blocked@country=False')
+    ('USA', 'sus scrofa', 'allow-admin1:23', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'lepus europaeus', 'allow-admin1:1', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'saimiri sciureus', 'allow-admin1:1', 'block-admin1:50', 'blocked@country=False')
+    ('USA', 'macaca mulatta', 'allow-admin1:1', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'rattus rattus', 'allow-admin1:16', 'block-admin1:0', 'blocked@country=False')
+    ('USA', 'myocastor coypus', 'allow-admin1:14', 'block-admin1:0', 'blocked@country=False')
+admin1 rules in whole main geofence by (rule,country): {('allow', 'USA'): 513, ('block', 'USA'): 20}
+procyon lotor 2025-08-30 allowed (among alien pairs) in ['BLZ', 'DEU', 'ESP', 'ITA', 'POL'] | all allow countries: 16 block: []
+procyon lotor 2025-12-08 allowed (among alien pairs) in ['BLZ', 'DEU', 'ESP', 'ITA', 'POL'] | all allow countries: 16 block: []
+procyon lotor 2026-06-02 allowed (among alien pairs) in ['BLZ', 'DEU', 'ESP', 'ITA', 'POL'] | all allow countries: 16 block: []
+procyon lotor 2026-06-05 allowed (among alien pairs) in ['BLZ', 'DEU', 'ESP', 'ITA', 'POL'] | all allow countries: 16 block: []
+procyon lotor 2026-06-06 allowed (among alien pairs) in ['BLZ', 'DEU', 'ESP', 'ITA', 'POL'] | all allow countries: 16 block: []
+procyon lotor 2026-11-05 allowed (among alien pairs) in ['BLZ', 'DEU', 'ESP', 'ITA', 'POL'] | all allow countries: 16 block: []
+  raccoon allow list, main: ['BLZ', 'CAN', 'COL', 'CRI', 'DEU', 'ESP', 'GRL', 'GTM', 'HND', 'ITA', 'MEX', 'NIC', 'PAN', 'POL', 'SLV', 'USA']
+2025-08-30 -> 2025-12-08 newly allowed 3 [('macropus dorsalis', 1), ('petrogale penicillata', 1), ('wallabia bicolor', 1)] | newly blocked 135 [('sus scrofa', 36), ('cervus nippon', 20), ('axis axis', 11), ('cervus elaphus', 8), ('dama dama', 8), ('muntiacus reevesi', 7), ('odocoileus virginianus', 6), ('ovis ammon', 5), ('rangifer tarandus', 4), ('bison bison', 4)]
+    na [('NZL', 'macropus dorsalis'), ('NZL', 'petrogale penicillata'), ('NZL', 'wallabia bicolor')]
+2025-12-08 -> 2026-06-02 newly allowed 0 [] | newly blocked 0 []
+    na []
+2026-06-02 -> 2026-06-05 newly allowed 80 [('rattus norvegicus', 51), ('urva javanica', 9), ('erinaceus europaeus', 2), ('saimiri sciureus', 2), ('streptopelia decaocto', 1), ('perdix perdix', 1), ('oryctolagus cuniculus', 1), ('mus musculus', 1), ('rattus rattus', 1), ('cyanocorax chrysops', 1)] | newly blocked 14 [('numida meleagris', 12), ('threskiornis moluccus', 1), ('muntiacus reevesi', 1)]
+     urva javanica newly allowed ['BIH', 'COM', 'ESP', 'FJI', 'FSM', 'HRV', 'JPN', 'MUS', 'SWE'] newly blocked []
+2026-06-05 -> 2026-06-06 newly allowed 0 [] | newly blocked 25 [('urva javanica', 9), ('erinaceus europaeus', 2), ('cyanocorax chrysops', 1), ('muntiacus reevesi', 1), ('saimiri sciureus', 1), ('callosciurus erythraeus', 1), ('molothrus bonariensis', 1), ('macropus dorsalis', 1), ('petrogale penicillata', 1), ('wallabia bicolor', 1)]
+    na []
+     urva javanica newly allowed [] newly blocked ['BIH', 'COM', 'ESP', 'FJI', 'FSM', 'HRV', 'JPN', 'MUS', 'SWE']
+2026-06-06 -> 2026-11-05 newly allowed 0 [] | newly blocked 0 []
+    na []

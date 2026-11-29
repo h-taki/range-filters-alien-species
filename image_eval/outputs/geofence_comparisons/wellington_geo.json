@@ -1,0 +1,745 @@
+{
+ "n_bursts": 15140,
+ "geo_mismatch_vs_existing_base": 0,
+ "per_class": {
+  "bird": {
+   "n": 2529,
+   "species_correct_nogeo": 98.41834717279558,
+   "species_correct_geo": 98.41834717279558,
+   "wrong_species_nogeo": 0.039541320680110716,
+   "wrong_species_geo": 0.039541320680110716,
+   "geofenced": 0.0,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "bird",
+     2489
+    ],
+    [
+     "animal",
+     38
+    ],
+    [
+     "western european hedgehog",
+     1
+    ],
+    [
+     "mammal",
+     1
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "bird",
+     2489
+    ],
+    [
+     "animal",
+     38
+    ],
+    [
+     "western european hedgehog",
+     1
+    ],
+    [
+     "mammal",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 2489,
+    "higher_rollup->higher_rollup": 38,
+    "wrong_species->wrong_species": 1,
+    "wrong_higher->wrong_higher": 1
+   }
+  },
+  "cat": {
+   "n": 4390,
+   "species_correct_nogeo": 96.81093394077449,
+   "species_correct_geo": 96.81093394077449,
+   "wrong_species_nogeo": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofenced": 0.0,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "domestic cat",
+     4250
+    ],
+    [
+     "mammal",
+     49
+    ],
+    [
+     "animal",
+     39
+    ],
+    [
+     "carnivorous mammal",
+     33
+    ],
+    [
+     "didelphimorphia order",
+     12
+    ],
+    [
+     "cat family",
+     5
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "domestic cat",
+     4250
+    ],
+    [
+     "mammal",
+     49
+    ],
+    [
+     "animal",
+     39
+    ],
+    [
+     "carnivorous mammal",
+     33
+    ],
+    [
+     "didelphimorphia order",
+     12
+    ],
+    [
+     "cat family",
+     5
+    ]
+   ],
+   "transitions": {
+    "species->species": 4250,
+    "higher_rollup->higher_rollup": 121,
+    "wrong_higher->wrong_higher": 13,
+    "lineage_rollup->lineage_rollup": 6
+   }
+  },
+  "deer": {
+   "n": 48,
+   "species_correct_nogeo": 97.91666666666667,
+   "species_correct_geo": 97.91666666666667,
+   "wrong_species_nogeo": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofenced": 2.0833333333333335,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "cervidae family",
+     47
+    ],
+    [
+     "artiodactyla order",
+     1
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "cervidae family",
+     46
+    ],
+    [
+     "artiodactyla order",
+     1
+    ],
+    [
+     "common fallow deer",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 47,
+    "higher_rollup->higher_rollup": 1
+   }
+  },
+  "dog": {
+   "n": 26,
+   "species_correct_nogeo": 61.53846153846154,
+   "species_correct_geo": 61.53846153846154,
+   "wrong_species_nogeo": 23.076923076923077,
+   "wrong_species_geo": 23.076923076923077,
+   "geofenced": 0.0,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "domestic dog",
+     16
+    ],
+    [
+     "domestic cat",
+     5
+    ],
+    [
+     "mammal",
+     2
+    ],
+    [
+     "wild boar",
+     1
+    ],
+    [
+     "canis species",
+     1
+    ],
+    [
+     "animal",
+     1
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "domestic dog",
+     16
+    ],
+    [
+     "domestic cat",
+     5
+    ],
+    [
+     "mammal",
+     2
+    ],
+    [
+     "wild boar",
+     1
+    ],
+    [
+     "canis species",
+     1
+    ],
+    [
+     "animal",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 16,
+    "wrong_species->wrong_species": 6,
+    "higher_rollup->higher_rollup": 3,
+    "lineage_rollup->lineage_rollup": 1
+   }
+  },
+  "goat": {
+   "n": 17,
+   "species_correct_nogeo": 41.1764705882353,
+   "species_correct_geo": 41.1764705882353,
+   "wrong_species_nogeo": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofenced": 0.0,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "domestic goat",
+     7
+    ],
+    [
+     "animal",
+     4
+    ],
+    [
+     "bovidae family",
+     3
+    ],
+    [
+     "mammal",
+     1
+    ],
+    [
+     "artiodactyla order",
+     1
+    ],
+    [
+     "sus species",
+     1
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "domestic goat",
+     7
+    ],
+    [
+     "animal",
+     4
+    ],
+    [
+     "bovidae family",
+     3
+    ],
+    [
+     "mammal",
+     1
+    ],
+    [
+     "artiodactyla order",
+     1
+    ],
+    [
+     "sus species",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 7,
+    "higher_rollup->higher_rollup": 6,
+    "lineage_rollup->lineage_rollup": 3,
+    "wrong_higher->wrong_higher": 1
+   }
+  },
+  "hare": {
+   "n": 14,
+   "species_correct_nogeo": 0.0,
+   "species_correct_geo": 0.0,
+   "wrong_species_nogeo": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofenced": 92.85714285714286,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "lagomorpha order",
+     14
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "rabbit and hare family",
+     14
+    ]
+   ],
+   "transitions": {
+    "lineage_rollup->higher_rollup": 14
+   }
+  },
+  "hedgehog": {
+   "n": 3314,
+   "species_correct_nogeo": 96.71092335546167,
+   "species_correct_geo": 96.71092335546167,
+   "wrong_species_nogeo": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofenced": 0.030175015087507542,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "western european hedgehog",
+     3205
+    ],
+    [
+     "mammal",
+     60
+    ],
+    [
+     "animal",
+     46
+    ],
+    [
+     "lagomorpha order",
+     2
+    ],
+    [
+     "erinaceus species",
+     1
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "western european hedgehog",
+     3205
+    ],
+    [
+     "mammal",
+     60
+    ],
+    [
+     "animal",
+     46
+    ],
+    [
+     "rabbit and hare family",
+     2
+    ],
+    [
+     "erinaceus species",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 3205,
+    "higher_rollup->higher_rollup": 106,
+    "wrong_higher->wrong_higher": 2,
+    "lineage_rollup->lineage_rollup": 1
+   }
+  },
+  "mouse": {
+   "n": 938,
+   "species_correct_nogeo": 0.0,
+   "species_correct_geo": 0.0,
+   "wrong_species_nogeo": 1.492537313432836,
+   "wrong_species_geo": 1.492537313432836,
+   "geofenced": 58.95522388059702,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "muridae family",
+     766
+    ],
+    [
+     "rattus species",
+     63
+    ],
+    [
+     "animal",
+     49
+    ],
+    [
+     "mammal",
+     31
+    ],
+    [
+     "rodent",
+     13
+    ],
+    [
+     "house rat",
+     11
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "mus species",
+     553
+    ],
+    [
+     "muridae family",
+     213
+    ],
+    [
+     "rattus species",
+     63
+    ],
+    [
+     "animal",
+     49
+    ],
+    [
+     "mammal",
+     31
+    ],
+    [
+     "rodent",
+     13
+    ]
+   ],
+   "transitions": {
+    "lineage_rollup->lineage_rollup": 766,
+    "higher_rollup->higher_rollup": 93,
+    "wrong_higher->wrong_higher": 65,
+    "wrong_species->wrong_species": 14
+   }
+  },
+  "mustelid": {
+   "n": 1,
+   "species_correct_nogeo": 0.0,
+   "species_correct_geo": 0.0,
+   "wrong_species_nogeo": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofenced": 0.0,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "animal",
+     1
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "animal",
+     1
+    ]
+   ],
+   "transitions": {
+    "higher_rollup->higher_rollup": 1
+   }
+  },
+  "pig": {
+   "n": 33,
+   "species_correct_nogeo": 69.6969696969697,
+   "species_correct_geo": 69.6969696969697,
+   "wrong_species_nogeo": 0.0,
+   "wrong_species_geo": 0.0,
+   "geofenced": 0.0,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "wild boar",
+     23
+    ],
+    [
+     "mammal",
+     4
+    ],
+    [
+     "artiodactyla order",
+     3
+    ],
+    [
+     "animal",
+     2
+    ],
+    [
+     "sus species",
+     1
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "wild boar",
+     23
+    ],
+    [
+     "mammal",
+     4
+    ],
+    [
+     "artiodactyla order",
+     3
+    ],
+    [
+     "animal",
+     2
+    ],
+    [
+     "sus species",
+     1
+    ]
+   ],
+   "transitions": {
+    "species->species": 23,
+    "higher_rollup->higher_rollup": 9,
+    "lineage_rollup->lineage_rollup": 1
+   }
+  },
+  "possum": {
+   "n": 1335,
+   "species_correct_nogeo": 0.0,
+   "species_correct_geo": 0.0,
+   "wrong_species_nogeo": 0.37453183520599254,
+   "wrong_species_geo": 0.37453183520599254,
+   "geofenced": 0.0,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "didelphimorphia order",
+     1251
+    ],
+    [
+     "mammal",
+     61
+    ],
+    [
+     "animal",
+     18
+    ],
+    [
+     "domestic cat",
+     5
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "didelphimorphia order",
+     1251
+    ],
+    [
+     "mammal",
+     61
+    ],
+    [
+     "animal",
+     18
+    ],
+    [
+     "domestic cat",
+     5
+    ]
+   ],
+   "transitions": {
+    "wrong_higher->wrong_higher": 1251,
+    "higher_rollup->higher_rollup": 79,
+    "wrong_species->wrong_species": 5
+   }
+  },
+  "rabbit": {
+   "n": 517,
+   "species_correct_nogeo": 0.19342359767891681,
+   "species_correct_geo": 0.0,
+   "wrong_species_nogeo": 0.38684719535783363,
+   "wrong_species_geo": 0.19342359767891681,
+   "geofenced": 83.17214700193423,
+   "lost_by_geofence": 1,
+   "lost_to": {
+    "higher_rollup": 1
+   },
+   "lost_outputs": [
+    [
+     "lagomorpha order",
+     1
+    ]
+   ],
+   "geo_outputs": [
+    [
+     "lagomorpha order",
+     489
+    ],
+    [
+     "animal",
+     13
+    ],
+    [
+     "mammal",
+     13
+    ],
+    [
+     "bird",
+     1
+    ],
+    [
+     "western european hedgehog",
+     1
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "rabbit and hare family",
+     487
+    ],
+    [
+     "animal",
+     13
+    ],
+    [
+     "mammal",
+     13
+    ],
+    [
+     "bird",
+     1
+    ],
+    [
+     "western european hedgehog",
+     1
+    ],
+    [
+     "eastern cottontail",
+     1
+    ]
+   ],
+   "transitions": {
+    "lineage_rollup->higher_rollup": 487,
+    "higher_rollup->higher_rollup": 26,
+    "wrong_higher->wrong_higher": 1,
+    "wrong_species->wrong_species": 1,
+    "wrong_species->higher_rollup": 1,
+    "species->higher_rollup": 1
+   }
+  },
+  "Rattus": {
+   "n": 1978,
+   "species_correct_nogeo": 71.840242669363,
+   "species_correct_geo": 71.840242669363,
+   "wrong_species_nogeo": 0.05055611729019211,
+   "wrong_species_geo": 0.05055611729019211,
+   "geofenced": 0.5561172901921132,
+   "lost_by_geofence": 0,
+   "lost_to": {},
+   "lost_outputs": [],
+   "geo_outputs": [
+    [
+     "rattus species",
+     1028
+    ],
+    [
+     "house rat",
+     363
+    ],
+    [
+     "muridae family",
+     247
+    ],
+    [
+     "animal",
+     122
+    ],
+    [
+     "mammal",
+     110
+    ],
+    [
+     "rodent",
+     76
+    ]
+   ],
+   "nogeo_outputs": [
+    [
+     "rattus species",
+     1028
+    ],
+    [
+     "house rat",
+     363
+    ],
+    [
+     "muridae family",
+     237
+    ],
+    [
+     "animal",
+     122
+    ],
+    [
+     "mammal",
+     109
+    ],
+    [
+     "rodent",
+     76
+    ]
+   ],
+   "transitions": {
+    "species->species": 1421,
+    "higher_rollup->higher_rollup": 307,
+    "lineage_rollup->lineage_rollup": 237,
+    "wrong_higher->lineage_rollup": 10,
+    "wrong_higher->wrong_higher": 1,
+    "wrong_species->wrong_species": 1,
+    "wrong_higher->higher_rollup": 1
+   }
+  }
+ }
+}

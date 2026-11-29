@@ -1,0 +1,24 @@
+wellington mask port vs rows: mismatches 0 max mass diff 0.0
+wellington sites 204 base sites 125 target sites 0
+wellington 5 alert recall 83.16 done 1 s
+wellington 5 layered recall 66.65 done 1 s
+wellington 5 random recall 53.01 done 2 s
+wellington 5 smem recall 80.31 done 2 s
+wellington 5 apool recall 44.55 done 2 s
+wellington 5 rpool recall 27.29 done 2 s
+wellington 5 {"alert": {"recall_orig": 83.16, "recall_mine": 83.16, "w30_orig": 75.81333333333333, "w30_mine": 75.81333333333333, "budget_orig": 8.560942301126664, "budget_mine": 8.560942301126664}, "layered": {"recall_orig": 66.32133333333334, "recall_mine": 66.64640000000001, "w30_orig": 43.336, "w30_mine": 43.3984, "budget_orig": 8.560942301126664, "budget_mine": 8.560942301126664}, "random": {"recall_orig": 52.83466666666667, "recall_mine": 53.01226666666666, "w30_orig": 31.890933333333333, "w30_mine": 31.871199999999998, "budget_orig": 8.560942301126664, "budget_mine": 8.560942301126664}, "layered-random": {"orig": 13.486666666666666, "orig_ci": [10.12972, 16.997453333333336], "mine": 13.634133333333333, "mine_ci": [10.185220000000003, 17.390939999999997]}, "alert-layered": {"orig": 16.83866666666667, "orig_ci": [11.40572, 22.30813333333333], "mine": 16.513600000000004, "mine_ci": [11.131426666666666, 21.620579999999993]}, "n_sites_orig": 125}
+wellington 10 alert recall 83.36 done 3 s
+wellington 10 layered recall 74.29 done 4 s
+wellington 10 random recall 57.41 done 5 s
+wellington 10 smem recall 84.95 done 5 s
+wellington 10 apool recall 60.52 done 6 s
+wellington 10 rpool recall 41.53 done 6 s
+wellington 10 {"alert": {"recall_orig": 83.36, "recall_mine": 83.36, "w30_orig": 77.81333333333333, "w30_mine": 77.81333333333333, "budget_orig": 12.256742915670877, "budget_mine": 12.256742915670877}, "layered": {"recall_orig": 73.95519999999999, "recall_mine": 74.28666666666666, "w30_orig": 53.41813333333333, "w30_mine": 54.44826666666667, "budget_orig": 12.256742915670877, "budget_mine": 12.256742915670877}, "random": {"recall_orig": 56.504000000000005, "recall_mine": 57.412533333333336, "w30_orig": 36.214666666666666, "w30_mine": 36.59839999999999, "budget_orig": 12.256742915670877, "budget_mine": 12.256742915670877}, "layered-random": {"orig": 17.4512, "orig_ci": [13.713906666666668, 21.476133333333333], "mine": 16.874133333333337, "mine_ci": [12.918800000000001, 21.09336]}, "alert-layered": {"orig": 9.404800000000003, "orig_ci": [3.554393333333335, 14.90916], "mine": 9.073333333333336, "mine_ci": [3.4922000000000035, 14.39870666666667]}, "n_sites_orig": 125}
+wellington 20 alert recall 88.63 done 6 s
+wellington 20 layered recall 83.56 done 7 s
+wellington 20 random recall 65.94 done 7 s
+wellington 20 smem recall 91.17 done 8 s
+wellington 20 apool recall 88.2 done 9 s
+wellington 20 rpool recall 58.71 done 9 s
+wellington 20 {"alert": {"recall_orig": 88.62666666666667, "recall_mine": 88.62666666666667, "w30_orig": 83.94666666666666, "w30_mine": 83.94666666666666, "budget_orig": 21.07374530556504, "budget_mine": 21.07374530556504}, "layered": {"recall_orig": 83.5144, "recall_mine": 83.56186666666667, "w30_orig": 70.496, "w30_mine": 70.62133333333333, "budget_orig": 21.07374530556504, "budget_mine": 21.07374530556504}, "random": {"recall_orig": 65.9248, "recall_mine": 65.93866666666668, "w30_orig": 46.2272, "w30_mine": 46.19893333333334, "budget_orig": 21.07374530556504, "budget_mine": 21.07374530556504}, "layered-random": {"orig": 17.589599999999997, "orig_ci": [13.666186666666665, 21.595846666666663], "mine": 17.623199999999997, "mine_ci": [13.66882, 21.753886666666663]}, "alert-layered": {"orig": 5.112266666666669, "orig_ci": [0.5091333333333357, 9.640666666666668], "mine": 5.0648000000000035, "mine_ci": [0.6282133333333372, 9.55455333333333]}, "n_sites_orig": 125}
+wellington written 10 s

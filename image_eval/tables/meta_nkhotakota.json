@@ -1,0 +1,1640 @@
+{
+ "name": "nkhotakota",
+ "n_units": 4410,
+ "n_labels": 2498,
+ "info": {
+  "nk_units_time_missing": 0,
+  "nk_units_time_ambiguous": 0,
+  "nk_units_time_moved": 1903,
+  "nk_burn_decision_differs": 0
+ },
+ "kinds": {
+  "aardvark": "species",
+  "african_civet": "species",
+  "african_savanna_elephant": "species",
+  "bird": "class",
+  "blue_monkey": "species",
+  "bushpig": "species",
+  "cape_buffalo": "species",
+  "cape_bushbuck": "species",
+  "cape_porcupine": "species",
+  "common_duiker": "species",
+  "common_eland": "species",
+  "common_warthog": "species",
+  "common_waterbuck": "species",
+  "domestic_cattle": "species",
+  "domestic_dog": "species",
+  "domestic_goat": "species",
+  "galago": "genus",
+  "genet": "genus",
+  "greater_kudu": "species",
+  "helmeted_guineafowl": "species",
+  "honey_badger": "species",
+  "human": "species",
+  "impala": "species",
+  "klipspringer": "species",
+  "leopard": "species",
+  "mongoose": "family",
+  "palm_civet": "species",
+  "plains_zebra": "species",
+  "roan": "species",
+  "sable": "species",
+  "scrub_hare": "species",
+  "serval": "species",
+  "sharpes_grysbok": "species",
+  "southern_ground_hornbill": "species",
+  "southern_reedbuck": "species",
+  "spotted_hyena": "species",
+  "squirrel": "family",
+  "vervet_monkey": "species",
+  "yellow_baboon": "species"
+ },
+ "T": {
+  "aardvark": {
+   "kind": "species",
+   "genera": [
+    "orycteropus"
+   ],
+   "species": [
+    "('orycteropus', 'afer')"
+   ],
+   "family": [
+    "orycteropodidae"
+   ],
+   "order": [
+    "tubulidentata"
+   ],
+   "cls": "mammalia"
+  },
+  "african_civet": {
+   "kind": "species",
+   "genera": [
+    "civettictis"
+   ],
+   "species": [
+    "('civettictis', 'civetta')"
+   ],
+   "family": [
+    "viverridae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "african_savanna_elephant": {
+   "kind": "species",
+   "genera": [
+    "loxodonta"
+   ],
+   "species": [
+    "('loxodonta', 'africana')"
+   ],
+   "family": [
+    "elephantidae"
+   ],
+   "order": [
+    "proboscidea"
+   ],
+   "cls": "mammalia"
+  },
+  "bird": {
+   "kind": "class",
+   "cls": "aves",
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": []
+  },
+  "blue_monkey": {
+   "kind": "species",
+   "genera": [
+    "cercopithecus"
+   ],
+   "species": [
+    "('cercopithecus', 'mitis')"
+   ],
+   "family": [
+    "cercopithecidae"
+   ],
+   "order": [
+    "primates"
+   ],
+   "cls": "mammalia"
+  },
+  "bushpig": {
+   "kind": "species",
+   "genera": [
+    "potamochoerus"
+   ],
+   "species": [
+    "('potamochoerus', 'larvatus')"
+   ],
+   "family": [
+    "suidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "cape_buffalo": {
+   "kind": "species",
+   "genera": [
+    "syncerus"
+   ],
+   "species": [
+    "('syncerus', 'caffer')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "cape_bushbuck": {
+   "kind": "species",
+   "genera": [
+    "tragelaphus"
+   ],
+   "species": [
+    "('tragelaphus', 'scriptus')",
+    "('tragelaphus', 'sylvaticus')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "cape_porcupine": {
+   "kind": "species",
+   "genera": [
+    "hystrix"
+   ],
+   "species": [
+    "('hystrix', 'africaeaustralis')"
+   ],
+   "family": [
+    "hystricidae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "common_duiker": {
+   "kind": "species",
+   "genera": [
+    "sylvicapra"
+   ],
+   "species": [
+    "('sylvicapra', 'grimmia')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "common_eland": {
+   "kind": "species",
+   "genera": [
+    "tragelaphus"
+   ],
+   "species": [
+    "('tragelaphus', 'oryx')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "common_warthog": {
+   "kind": "species",
+   "genera": [
+    "phacochoerus"
+   ],
+   "species": [
+    "('phacochoerus', 'africanus')"
+   ],
+   "family": [
+    "suidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "common_waterbuck": {
+   "kind": "species",
+   "genera": [
+    "kobus"
+   ],
+   "species": [
+    "('kobus', 'ellipsiprymnus')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "domestic_cattle": {
+   "kind": "species",
+   "genera": [
+    "bos"
+   ],
+   "species": [
+    "('bos', 'taurus')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "domestic_dog": {
+   "kind": "species",
+   "genera": [
+    "canis"
+   ],
+   "species": [
+    "('canis', 'familiaris')"
+   ],
+   "family": [
+    "canidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "domestic_goat": {
+   "kind": "species",
+   "genera": [
+    "capra"
+   ],
+   "species": [
+    "('capra', 'hircus')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "galago": {
+   "kind": "genus",
+   "genera": [
+    "galago"
+   ],
+   "species": [],
+   "family": [
+    "galagidae"
+   ],
+   "order": [
+    "primates"
+   ],
+   "cls": "mammalia"
+  },
+  "genet": {
+   "kind": "genus",
+   "genera": [
+    "genetta"
+   ],
+   "species": [],
+   "family": [
+    "viverridae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "greater_kudu": {
+   "kind": "species",
+   "genera": [
+    "tragelaphus"
+   ],
+   "species": [
+    "('tragelaphus', 'strepsiceros')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "helmeted_guineafowl": {
+   "kind": "species",
+   "genera": [
+    "numida"
+   ],
+   "species": [
+    "('numida', 'meleagris')"
+   ],
+   "family": [
+    "numididae"
+   ],
+   "order": [
+    "galliformes"
+   ],
+   "cls": "aves"
+  },
+  "honey_badger": {
+   "kind": "species",
+   "genera": [
+    "mellivora"
+   ],
+   "species": [
+    "('mellivora', 'capensis')"
+   ],
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "human": {
+   "kind": "species",
+   "genera": [
+    "homo"
+   ],
+   "species": [
+    "('homo', 'sapiens')"
+   ],
+   "family": [
+    "hominidae"
+   ],
+   "order": [
+    "primates"
+   ],
+   "cls": "mammalia"
+  },
+  "impala": {
+   "kind": "species",
+   "genera": [
+    "aepyceros"
+   ],
+   "species": [
+    "('aepyceros', 'melampus')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "klipspringer": {
+   "kind": "species",
+   "genera": [
+    "oreotragus"
+   ],
+   "species": [
+    "('oreotragus', 'oreotragus')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "leopard": {
+   "kind": "species",
+   "genera": [
+    "panthera"
+   ],
+   "species": [
+    "('panthera', 'pardus')"
+   ],
+   "family": [
+    "felidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "mongoose": {
+   "kind": "family",
+   "family": [
+    "herpestidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia",
+   "genera": [],
+   "species": []
+  },
+  "palm_civet": {
+   "kind": "species",
+   "genera": [
+    "nandinia"
+   ],
+   "species": [
+    "('nandinia', 'binotata')"
+   ],
+   "family": [
+    "nandiniidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "plains_zebra": {
+   "kind": "species",
+   "genera": [
+    "equus"
+   ],
+   "species": [
+    "('equus', 'quagga')"
+   ],
+   "family": [
+    "equidae"
+   ],
+   "order": [
+    "perissodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "roan": {
+   "kind": "species",
+   "genera": [
+    "hippotragus"
+   ],
+   "species": [
+    "('hippotragus', 'equinus')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "sable": {
+   "kind": "species",
+   "genera": [
+    "hippotragus"
+   ],
+   "species": [
+    "('hippotragus', 'niger')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "scrub_hare": {
+   "kind": "species",
+   "genera": [
+    "lepus"
+   ],
+   "species": [
+    "('lepus', 'saxatilis')"
+   ],
+   "family": [
+    "leporidae"
+   ],
+   "order": [
+    "lagomorpha"
+   ],
+   "cls": "mammalia"
+  },
+  "serval": {
+   "kind": "species",
+   "genera": [
+    "leptailurus"
+   ],
+   "species": [
+    "('leptailurus', 'serval')"
+   ],
+   "family": [
+    "felidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "sharpes_grysbok": {
+   "kind": "species",
+   "genera": [
+    "raphicerus"
+   ],
+   "species": [
+    "('raphicerus', 'sharpei')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "southern_ground_hornbill": {
+   "kind": "species",
+   "genera": [
+    "bucorvus"
+   ],
+   "species": [
+    "('bucorvus', 'leadbeateri')"
+   ],
+   "family": [
+    "bucerotidae"
+   ],
+   "order": [
+    "bucerotiformes"
+   ],
+   "cls": "aves"
+  },
+  "southern_reedbuck": {
+   "kind": "species",
+   "genera": [
+    "redunca"
+   ],
+   "species": [
+    "('redunca', 'arundinum')"
+   ],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "spotted_hyena": {
+   "kind": "species",
+   "genera": [
+    "crocuta"
+   ],
+   "species": [
+    "('crocuta', 'crocuta')"
+   ],
+   "family": [
+    "hyaenidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "squirrel": {
+   "kind": "family",
+   "family": [
+    "sciuridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia",
+   "genera": [],
+   "species": []
+  },
+  "vervet_monkey": {
+   "kind": "species",
+   "genera": [
+    "chlorocebus"
+   ],
+   "species": [
+    "('chlorocebus', 'pygerythrus')"
+   ],
+   "family": [
+    "cercopithecidae"
+   ],
+   "order": [
+    "primates"
+   ],
+   "cls": "mammalia"
+  },
+  "yellow_baboon": {
+   "kind": "species",
+   "genera": [
+    "papio"
+   ],
+   "species": [
+    "('papio', 'cynocephalus')"
+   ],
+   "family": [
+    "cercopithecidae"
+   ],
+   "order": [
+    "primates"
+   ],
+   "cls": "mammalia"
+  }
+ },
+ "first_after": {
+  "B10": [
+   "bird",
+   "bushpig",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "common_warthog",
+   "domestic_cattle",
+   "domestic_dog",
+   "galago",
+   "southern_reedbuck"
+  ],
+  "B12": [
+   "domestic_dog",
+   "mongoose",
+   "serval",
+   "yellow_baboon"
+  ],
+  "C08": [
+   "vervet_monkey"
+  ],
+  "D10": [
+   "african_savanna_elephant",
+   "bird",
+   "bushpig",
+   "cape_buffalo",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_warthog",
+   "greater_kudu",
+   "honey_badger",
+   "mongoose",
+   "palm_civet",
+   "sable",
+   "serval",
+   "sharpes_grysbok",
+   "southern_ground_hornbill",
+   "vervet_monkey",
+   "yellow_baboon"
+  ],
+  "E08": [
+   "african_savanna_elephant",
+   "bird",
+   "bushpig",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_eland",
+   "domestic_dog",
+   "galago",
+   "greater_kudu",
+   "sable"
+  ],
+  "E11": [
+   "bushpig",
+   "common_duiker",
+   "helmeted_guineafowl",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "spotted_hyena",
+   "yellow_baboon"
+  ],
+  "E13": [
+   "bushpig",
+   "cape_porcupine",
+   "domestic_dog",
+   "impala"
+  ],
+  "G04": [
+   "bushpig",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_warthog",
+   "common_waterbuck",
+   "genet",
+   "yellow_baboon"
+  ],
+  "G07": [
+   "aardvark",
+   "african_civet",
+   "african_savanna_elephant",
+   "bird",
+   "bushpig",
+   "cape_porcupine",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "greater_kudu",
+   "klipspringer",
+   "scrub_hare"
+  ],
+  "G09": [
+   "aardvark",
+   "african_civet",
+   "african_savanna_elephant",
+   "bushpig",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "common_warthog",
+   "domestic_dog",
+   "mongoose",
+   "sable",
+   "spotted_hyena"
+  ],
+  "G25": [
+   "aardvark",
+   "african_civet",
+   "bird",
+   "bushpig",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "common_waterbuck",
+   "galago",
+   "genet",
+   "greater_kudu",
+   "helmeted_guineafowl",
+   "honey_badger",
+   "impala",
+   "mongoose",
+   "roan",
+   "sable",
+   "scrub_hare",
+   "serval",
+   "southern_ground_hornbill",
+   "vervet_monkey",
+   "yellow_baboon"
+  ],
+  "H06": [
+   "african_civet",
+   "african_savanna_elephant",
+   "bushpig",
+   "cape_bushbuck",
+   "common_warthog",
+   "common_waterbuck",
+   "domestic_dog",
+   "honey_badger",
+   "sable",
+   "scrub_hare",
+   "southern_ground_hornbill"
+  ],
+  "H12": [
+   "african_civet",
+   "african_savanna_elephant",
+   "bushpig",
+   "cape_bushbuck",
+   "domestic_goat",
+   "genet"
+  ],
+  "H21": [
+   "aardvark",
+   "african_savanna_elephant",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_warthog",
+   "common_waterbuck",
+   "galago",
+   "klipspringer",
+   "southern_reedbuck"
+  ],
+  "H24": [
+   "aardvark",
+   "bird",
+   "common_duiker",
+   "common_waterbuck",
+   "genet",
+   "greater_kudu",
+   "roan",
+   "sable",
+   "serval",
+   "southern_ground_hornbill",
+   "southern_reedbuck"
+  ],
+  "I04": [
+   "african_civet",
+   "bushpig",
+   "cape_bushbuck",
+   "galago",
+   "honey_badger",
+   "klipspringer",
+   "southern_ground_hornbill",
+   "southern_reedbuck"
+  ],
+  "I07": [
+   "african_civet",
+   "african_savanna_elephant",
+   "bird",
+   "bushpig",
+   "cape_buffalo",
+   "common_waterbuck",
+   "sable",
+   "serval",
+   "sharpes_grysbok",
+   "vervet_monkey"
+  ],
+  "I10": [
+   "aardvark",
+   "african_civet",
+   "african_savanna_elephant",
+   "bird",
+   "cape_buffalo",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "helmeted_guineafowl",
+   "honey_badger",
+   "klipspringer",
+   "mongoose",
+   "palm_civet",
+   "scrub_hare",
+   "serval",
+   "southern_reedbuck",
+   "yellow_baboon"
+  ],
+  "I14": [
+   "bushpig",
+   "cape_bushbuck",
+   "genet",
+   "vervet_monkey"
+  ],
+  "J09": [
+   "african_civet",
+   "bushpig",
+   "cape_bushbuck",
+   "common_duiker",
+   "genet",
+   "honey_badger",
+   "palm_civet",
+   "vervet_monkey"
+  ],
+  "J13": [
+   "african_civet",
+   "cape_bushbuck",
+   "common_duiker",
+   "yellow_baboon"
+  ],
+  "J21": [
+   "bushpig",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "common_warthog",
+   "genet",
+   "sable",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "yellow_baboon"
+  ],
+  "K03": [
+   "bushpig",
+   "cape_bushbuck",
+   "common_duiker",
+   "genet",
+   "sable",
+   "yellow_baboon"
+  ],
+  "K07": [
+   "african_civet",
+   "african_savanna_elephant",
+   "bushpig",
+   "cape_bushbuck",
+   "common_duiker"
+  ],
+  "K11": [
+   "african_civet",
+   "african_savanna_elephant",
+   "bird",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_warthog",
+   "common_waterbuck",
+   "galago",
+   "honey_badger",
+   "palm_civet",
+   "plains_zebra",
+   "scrub_hare",
+   "southern_ground_hornbill"
+  ],
+  "K15": [
+   "aardvark",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_warthog",
+   "domestic_dog",
+   "klipspringer",
+   "southern_ground_hornbill",
+   "vervet_monkey"
+  ],
+  "K19": [
+   "aardvark",
+   "cape_buffalo",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "domestic_dog",
+   "galago",
+   "helmeted_guineafowl",
+   "honey_badger",
+   "sable",
+   "serval",
+   "southern_reedbuck",
+   "yellow_baboon"
+  ],
+  "K26": [
+   "african_civet",
+   "cape_buffalo",
+   "cape_porcupine",
+   "common_duiker",
+   "common_eland",
+   "common_waterbuck",
+   "genet",
+   "honey_badger",
+   "leopard",
+   "plains_zebra",
+   "sable",
+   "serval",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "yellow_baboon"
+  ],
+  "L02": [
+   "bushpig",
+   "common_duiker",
+   "genet",
+   "klipspringer",
+   "scrub_hare",
+   "southern_ground_hornbill"
+  ],
+  "L10": [
+   "african_civet",
+   "african_savanna_elephant",
+   "bird",
+   "bushpig",
+   "cape_porcupine",
+   "common_eland",
+   "common_waterbuck",
+   "galago",
+   "genet",
+   "sable",
+   "southern_ground_hornbill"
+  ],
+  "L17": [
+   "african_civet",
+   "african_savanna_elephant",
+   "blue_monkey",
+   "cape_buffalo",
+   "common_warthog",
+   "genet",
+   "helmeted_guineafowl",
+   "honey_badger",
+   "southern_reedbuck"
+  ],
+  "L21": [
+   "aardvark",
+   "african_savanna_elephant",
+   "bird",
+   "bushpig",
+   "common_duiker",
+   "common_warthog",
+   "domestic_dog",
+   "galago",
+   "genet",
+   "helmeted_guineafowl",
+   "honey_badger",
+   "leopard",
+   "mongoose",
+   "southern_ground_hornbill",
+   "southern_reedbuck"
+  ],
+  "L24": [
+   "aardvark",
+   "african_civet",
+   "bird",
+   "cape_buffalo",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "galago",
+   "genet",
+   "greater_kudu",
+   "helmeted_guineafowl",
+   "honey_badger",
+   "leopard",
+   "mongoose",
+   "palm_civet",
+   "plains_zebra",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "vervet_monkey"
+  ],
+  "M05": [
+   "aardvark",
+   "african_civet",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "common_warthog",
+   "galago",
+   "honey_badger",
+   "klipspringer",
+   "mongoose",
+   "sable",
+   "serval",
+   "southern_ground_hornbill"
+  ],
+  "M11": [
+   "african_civet",
+   "cape_bushbuck",
+   "common_warthog",
+   "common_waterbuck",
+   "genet",
+   "southern_ground_hornbill"
+  ],
+  "M13": [
+   "african_civet",
+   "common_duiker",
+   "common_warthog",
+   "galago",
+   "honey_badger",
+   "southern_reedbuck"
+  ],
+  "M22": [
+   "aardvark",
+   "african_civet",
+   "african_savanna_elephant",
+   "bird",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_warthog",
+   "common_waterbuck",
+   "galago",
+   "genet",
+   "greater_kudu",
+   "honey_badger",
+   "impala",
+   "klipspringer",
+   "mongoose",
+   "roan",
+   "sable",
+   "serval",
+   "southern_ground_hornbill",
+   "southern_reedbuck"
+  ],
+  "M26": [
+   "aardvark",
+   "african_civet",
+   "bushpig",
+   "cape_buffalo",
+   "cape_porcupine",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "galago",
+   "greater_kudu",
+   "leopard",
+   "sable",
+   "southern_reedbuck",
+   "yellow_baboon"
+  ],
+  "N08": [
+   "african_civet",
+   "african_savanna_elephant",
+   "bird",
+   "bushpig",
+   "cape_porcupine",
+   "common_eland",
+   "domestic_dog",
+   "galago",
+   "sable",
+   "serval",
+   "southern_reedbuck",
+   "spotted_hyena"
+  ],
+  "N16": [
+   "aardvark",
+   "bird",
+   "bushpig",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "genet",
+   "helmeted_guineafowl",
+   "mongoose",
+   "sable",
+   "serval",
+   "southern_ground_hornbill",
+   "southern_reedbuck"
+  ],
+  "N19": [
+   "aardvark",
+   "african_civet",
+   "bird",
+   "bushpig",
+   "cape_buffalo",
+   "cape_porcupine",
+   "common_duiker",
+   "common_eland",
+   "common_waterbuck",
+   "greater_kudu",
+   "honey_badger",
+   "mongoose",
+   "roan",
+   "serval",
+   "southern_ground_hornbill",
+   "spotted_hyena",
+   "yellow_baboon"
+  ],
+  "O03": [
+   "aardvark",
+   "african_civet",
+   "blue_monkey",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "genet",
+   "greater_kudu",
+   "honey_badger",
+   "roan",
+   "serval",
+   "southern_ground_hornbill"
+  ],
+  "O06": [
+   "bushpig",
+   "cape_bushbuck",
+   "common_duiker",
+   "domestic_dog",
+   "honey_badger",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "yellow_baboon"
+  ],
+  "O10": [
+   "cape_porcupine",
+   "common_eland",
+   "common_warthog",
+   "genet",
+   "klipspringer",
+   "leopard",
+   "mongoose",
+   "sable"
+  ],
+  "O12": [
+   "aardvark",
+   "african_savanna_elephant",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_warthog",
+   "galago",
+   "roan",
+   "sable",
+   "southern_reedbuck",
+   "yellow_baboon"
+  ],
+  "O14": [
+   "african_civet",
+   "african_savanna_elephant",
+   "bird",
+   "cape_buffalo",
+   "cape_porcupine",
+   "common_duiker",
+   "common_warthog",
+   "greater_kudu",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "yellow_baboon"
+  ],
+  "O21": [
+   "aardvark",
+   "african_civet",
+   "african_savanna_elephant",
+   "bushpig",
+   "cape_porcupine",
+   "common_duiker",
+   "common_warthog",
+   "common_waterbuck",
+   "greater_kudu",
+   "honey_badger",
+   "leopard",
+   "mongoose",
+   "plains_zebra",
+   "roan",
+   "sable",
+   "sharpes_grysbok",
+   "southern_ground_hornbill",
+   "southern_reedbuck"
+  ],
+  "O24": [
+   "aardvark",
+   "african_civet",
+   "cape_buffalo",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "domestic_dog",
+   "galago",
+   "genet",
+   "greater_kudu",
+   "helmeted_guineafowl",
+   "honey_badger",
+   "leopard",
+   "mongoose",
+   "plains_zebra",
+   "sable",
+   "serval",
+   "southern_ground_hornbill",
+   "yellow_baboon"
+  ],
+  "P09": [
+   "aardvark",
+   "bushpig",
+   "cape_porcupine",
+   "common_warthog",
+   "genet",
+   "honey_badger",
+   "serval",
+   "sharpes_grysbok",
+   "squirrel"
+  ],
+  "P20": [
+   "aardvark",
+   "african_civet",
+   "african_savanna_elephant",
+   "bird",
+   "cape_buffalo",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "common_waterbuck",
+   "galago",
+   "leopard",
+   "mongoose",
+   "southern_reedbuck",
+   "spotted_hyena"
+  ],
+  "P23": [
+   "african_civet",
+   "african_savanna_elephant",
+   "cape_buffalo",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "common_waterbuck",
+   "galago",
+   "greater_kudu",
+   "mongoose",
+   "plains_zebra",
+   "roan",
+   "sable",
+   "southern_reedbuck",
+   "vervet_monkey",
+   "yellow_baboon"
+  ],
+  "P26": [
+   "african_civet",
+   "bird",
+   "cape_buffalo",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "common_waterbuck",
+   "greater_kudu",
+   "honey_badger",
+   "impala",
+   "mongoose",
+   "plains_zebra",
+   "roan",
+   "scrub_hare",
+   "serval",
+   "southern_ground_hornbill",
+   "yellow_baboon"
+  ],
+  "Q05": [
+   "african_civet",
+   "bird",
+   "cape_porcupine",
+   "common_duiker",
+   "common_warthog",
+   "common_waterbuck",
+   "galago",
+   "helmeted_guineafowl",
+   "human",
+   "palm_civet",
+   "southern_reedbuck",
+   "vervet_monkey",
+   "yellow_baboon"
+  ],
+  "Q07": [
+   "bird",
+   "bushpig",
+   "cape_bushbuck",
+   "spotted_hyena",
+   "vervet_monkey",
+   "yellow_baboon"
+  ],
+  "Q10": [
+   "aardvark",
+   "african_civet",
+   "bird",
+   "bushpig",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "galago",
+   "greater_kudu",
+   "mongoose",
+   "sable",
+   "serval",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "yellow_baboon"
+  ],
+  "Q12": [
+   "african_civet",
+   "african_savanna_elephant",
+   "cape_buffalo",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_eland",
+   "common_warthog",
+   "common_waterbuck",
+   "greater_kudu",
+   "scrub_hare",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "yellow_baboon"
+  ],
+  "Q15": [
+   "aardvark",
+   "african_civet",
+   "african_savanna_elephant",
+   "bushpig",
+   "cape_buffalo",
+   "cape_porcupine",
+   "common_duiker",
+   "common_waterbuck",
+   "galago",
+   "genet",
+   "greater_kudu",
+   "helmeted_guineafowl",
+   "honey_badger",
+   "impala",
+   "leopard",
+   "mongoose",
+   "plains_zebra",
+   "scrub_hare",
+   "sharpes_grysbok",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "spotted_hyena",
+   "vervet_monkey"
+  ],
+  "Q17": [
+   "aardvark",
+   "bushpig",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "common_waterbuck",
+   "galago",
+   "greater_kudu",
+   "honey_badger",
+   "sable",
+   "scrub_hare",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "yellow_baboon"
+  ],
+  "Q21": [
+   "aardvark",
+   "african_civet",
+   "african_savanna_elephant",
+   "bird",
+   "bushpig",
+   "cape_buffalo",
+   "cape_porcupine",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "common_waterbuck",
+   "galago",
+   "genet",
+   "honey_badger",
+   "impala",
+   "leopard",
+   "mongoose",
+   "sable",
+   "southern_reedbuck",
+   "spotted_hyena"
+  ],
+  "R09": [
+   "african_civet",
+   "bushpig",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "galago",
+   "klipspringer",
+   "sharpes_grysbok",
+   "vervet_monkey",
+   "yellow_baboon"
+  ],
+  "R14": [
+   "aardvark",
+   "african_civet",
+   "bird",
+   "bushpig",
+   "cape_bushbuck",
+   "common_duiker",
+   "impala",
+   "plains_zebra",
+   "sable",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "spotted_hyena"
+  ],
+  "R19": [
+   "bird",
+   "bushpig",
+   "cape_buffalo",
+   "common_duiker",
+   "common_eland",
+   "common_waterbuck",
+   "galago",
+   "greater_kudu",
+   "impala",
+   "palm_civet",
+   "plains_zebra",
+   "scrub_hare",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "spotted_hyena"
+  ],
+  "R23": [
+   "aardvark",
+   "african_civet",
+   "african_savanna_elephant",
+   "bushpig",
+   "cape_porcupine",
+   "common_duiker",
+   "common_warthog",
+   "galago",
+   "genet",
+   "leopard",
+   "roan",
+   "sable",
+   "scrub_hare",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "spotted_hyena",
+   "yellow_baboon"
+  ],
+  "R25": [
+   "aardvark",
+   "african_civet",
+   "african_savanna_elephant",
+   "bushpig",
+   "cape_buffalo",
+   "cape_porcupine",
+   "common_duiker",
+   "common_eland",
+   "common_waterbuck",
+   "galago",
+   "greater_kudu",
+   "helmeted_guineafowl",
+   "honey_badger",
+   "mongoose",
+   "roan",
+   "scrub_hare",
+   "serval",
+   "yellow_baboon"
+  ],
+  "R27": [
+   "aardvark",
+   "african_civet",
+   "bird",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "common_eland",
+   "common_waterbuck",
+   "galago",
+   "greater_kudu",
+   "helmeted_guineafowl",
+   "impala",
+   "mongoose",
+   "plains_zebra",
+   "sable",
+   "scrub_hare",
+   "serval",
+   "southern_ground_hornbill",
+   "southern_reedbuck"
+  ],
+  "S11": [
+   "aardvark",
+   "african_civet",
+   "bird",
+   "bushpig",
+   "cape_buffalo",
+   "cape_bushbuck",
+   "cape_porcupine",
+   "common_duiker",
+   "common_warthog",
+   "common_waterbuck",
+   "greater_kudu",
+   "helmeted_guineafowl",
+   "impala",
+   "plains_zebra",
+   "roan",
+   "sable",
+   "scrub_hare",
+   "southern_ground_hornbill",
+   "southern_reedbuck",
+   "spotted_hyena"
+  ],
+  "T22": [
+   "aardvark",
+   "african_civet",
+   "bird",
+   "cape_porcupine",
+   "common_duiker",
+   "common_waterbuck",
+   "domestic_dog",
+   "galago",
+   "greater_kudu",
+   "leopard",
+   "plains_zebra",
+   "roan",
+   "scrub_hare",
+   "serval",
+   "southern_reedbuck",
+   "spotted_hyena",
+   "yellow_baboon"
+  ],
+  "T24": [
+   "aardvark",
+   "african_civet",
+   "bird",
+   "bushpig",
+   "cape_buffalo",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_warthog",
+   "common_waterbuck",
+   "domestic_dog",
+   "greater_kudu",
+   "plains_zebra",
+   "roan",
+   "southern_ground_hornbill",
+   "southern_reedbuck"
+  ],
+  "T26": [
+   "bird",
+   "bushpig",
+   "cape_buffalo",
+   "cape_bushbuck",
+   "common_duiker",
+   "common_eland",
+   "common_warthog",
+   "common_waterbuck",
+   "galago",
+   "greater_kudu",
+   "plains_zebra",
+   "roan",
+   "sable",
+   "southern_ground_hornbill",
+   "yellow_baboon"
+  ]
+ }
+}

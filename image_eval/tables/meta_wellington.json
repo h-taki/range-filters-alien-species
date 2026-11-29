@@ -1,0 +1,1126 @@
+{
+ "name": "wellington",
+ "n_units": 15140,
+ "n_labels": 2498,
+ "info": {
+  "nk_burn_decision_differs": 0
+ },
+ "kinds": {
+  "Rattus": "genus",
+  "bird": "class",
+  "cat": "species",
+  "deer": "family",
+  "dog": "species",
+  "goat": "genus",
+  "hare": "species",
+  "hedgehog": "species",
+  "mouse": "species",
+  "mustelid": "family",
+  "pig": "species",
+  "possum": "species",
+  "rabbit": "species"
+ },
+ "T": {
+  "Rattus": {
+   "kind": "genus",
+   "genera": [
+    "rattus"
+   ],
+   "species": [],
+   "family": [
+    "muridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "bird": {
+   "kind": "class",
+   "cls": "aves",
+   "genera": [],
+   "species": [],
+   "family": [],
+   "order": []
+  },
+  "cat": {
+   "kind": "species",
+   "genera": [
+    "felis"
+   ],
+   "species": [
+    "('felis', 'catus')"
+   ],
+   "family": [
+    "felidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "deer": {
+   "kind": "family",
+   "family": [
+    "cervidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia",
+   "genera": [],
+   "species": []
+  },
+  "dog": {
+   "kind": "species",
+   "genera": [
+    "canis"
+   ],
+   "species": [
+    "('canis', 'familiaris')"
+   ],
+   "family": [
+    "canidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia"
+  },
+  "goat": {
+   "kind": "genus",
+   "genera": [
+    "capra"
+   ],
+   "species": [],
+   "family": [
+    "bovidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "hare": {
+   "kind": "species",
+   "genera": [
+    "lepus"
+   ],
+   "species": [
+    "('lepus', 'europaeus')"
+   ],
+   "family": [
+    "leporidae"
+   ],
+   "order": [
+    "lagomorpha"
+   ],
+   "cls": "mammalia"
+  },
+  "hedgehog": {
+   "kind": "species",
+   "genera": [
+    "erinaceus"
+   ],
+   "species": [
+    "('erinaceus', 'europaeus')"
+   ],
+   "family": [
+    "erinaceidae"
+   ],
+   "order": [
+    "eulipotyphla"
+   ],
+   "cls": "mammalia"
+  },
+  "mouse": {
+   "kind": "species",
+   "genera": [
+    "mus"
+   ],
+   "species": [
+    "('mus', 'musculus')"
+   ],
+   "family": [
+    "muridae"
+   ],
+   "order": [
+    "rodentia"
+   ],
+   "cls": "mammalia"
+  },
+  "mustelid": {
+   "kind": "family",
+   "family": [
+    "mustelidae"
+   ],
+   "order": [
+    "carnivora"
+   ],
+   "cls": "mammalia",
+   "genera": [],
+   "species": []
+  },
+  "pig": {
+   "kind": "species",
+   "genera": [
+    "sus"
+   ],
+   "species": [
+    "('sus', 'scrofa')"
+   ],
+   "family": [
+    "suidae"
+   ],
+   "order": [
+    "artiodactyla"
+   ],
+   "cls": "mammalia"
+  },
+  "possum": {
+   "kind": "species",
+   "genera": [
+    "trichosurus"
+   ],
+   "species": [
+    "('trichosurus', 'vulpecula')"
+   ],
+   "family": [
+    "phalangeridae"
+   ],
+   "order": [
+    "diprotodontia"
+   ],
+   "cls": "mammalia"
+  },
+  "rabbit": {
+   "kind": "species",
+   "genera": [
+    "oryctolagus"
+   ],
+   "species": [
+    "('oryctolagus', 'cuniculus')"
+   ],
+   "family": [
+    "leporidae"
+   ],
+   "order": [
+    "lagomorpha"
+   ],
+   "cls": "mammalia"
+  }
+ },
+ "first_after": {
+  "001a": [
+   "dog",
+   "mouse"
+  ],
+  "001b": [
+   "mouse"
+  ],
+  "001c": [
+   "Rattus",
+   "mouse"
+  ],
+  "002a": [
+   "cat",
+   "dog",
+   "hare",
+   "mouse",
+   "mustelid"
+  ],
+  "002b": [
+   "hare",
+   "mustelid",
+   "possum"
+  ],
+  "002c": [
+   "cat",
+   "hare"
+  ],
+  "003a": [
+   "hedgehog"
+  ],
+  "003b": [
+   "Rattus",
+   "mouse"
+  ],
+  "003c": [
+   "Rattus",
+   "mouse"
+  ],
+  "004a": [
+   "hedgehog",
+   "mouse"
+  ],
+  "004b": [
+   "Rattus",
+   "cat",
+   "hedgehog",
+   "mouse",
+   "possum"
+  ],
+  "004c": [
+   "Rattus",
+   "bird",
+   "cat",
+   "mouse"
+  ],
+  "005a": [
+   "Rattus",
+   "hedgehog",
+   "mouse"
+  ],
+  "005b": [
+   "cat",
+   "mouse"
+  ],
+  "005c": [
+   "mouse"
+  ],
+  "006a": [
+   "mouse"
+  ],
+  "006b": [
+   "cat",
+   "mouse"
+  ],
+  "006c": [
+   "Rattus",
+   "cat"
+  ],
+  "007a": [
+   "Rattus",
+   "cat",
+   "dog",
+   "mouse"
+  ],
+  "007b": [
+   "Rattus",
+   "cat",
+   "hedgehog",
+   "mouse",
+   "possum"
+  ],
+  "007c": [
+   "Rattus",
+   "cat",
+   "mouse"
+  ],
+  "008a": [
+   "hedgehog",
+   "mouse"
+  ],
+  "008b": [
+   "hedgehog",
+   "mouse"
+  ],
+  "008c": [
+   "Rattus",
+   "cat"
+  ],
+  "009a": [
+   "Rattus",
+   "mouse"
+  ],
+  "009b": [
+   "Rattus"
+  ],
+  "009c": [
+   "possum"
+  ],
+  "010a": [
+   "Rattus",
+   "hedgehog",
+   "mouse",
+   "possum"
+  ],
+  "010b": [
+   "Rattus",
+   "mouse",
+   "possum",
+   "rabbit"
+  ],
+  "010c": [
+   "Rattus",
+   "possum"
+  ],
+  "011a": [
+   "Rattus"
+  ],
+  "011b": [
+   "Rattus",
+   "dog",
+   "mouse",
+   "possum"
+  ],
+  "011c": [
+   "Rattus",
+   "mouse",
+   "possum"
+  ],
+  "012a": [
+   "dog"
+  ],
+  "012b": [
+   "mouse"
+  ],
+  "012c": [
+   "Rattus",
+   "hedgehog",
+   "mouse"
+  ],
+  "013a": [
+   "dog",
+   "hedgehog"
+  ],
+  "013b": [
+   "Rattus",
+   "cat",
+   "hedgehog",
+   "mouse"
+  ],
+  "013c": [
+   "Rattus",
+   "mouse",
+   "possum"
+  ],
+  "014a": [
+   "cat",
+   "dog",
+   "hedgehog",
+   "possum"
+  ],
+  "014b": [
+   "Rattus",
+   "dog",
+   "mouse",
+   "possum"
+  ],
+  "014c": [
+   "cat",
+   "dog",
+   "hedgehog"
+  ],
+  "015a": [
+   "hedgehog",
+   "possum"
+  ],
+  "015b": [],
+  "015c": [
+   "hare",
+   "mouse"
+  ],
+  "016a": [
+   "dog",
+   "pig",
+   "possum"
+  ],
+  "016b": [
+   "cat",
+   "pig"
+  ],
+  "016c": [
+   "goat",
+   "hare",
+   "hedgehog",
+   "mouse",
+   "pig",
+   "rabbit"
+  ],
+  "017a": [
+   "Rattus",
+   "mouse"
+  ],
+  "017b": [
+   "mouse"
+  ],
+  "017c": [
+   "cat",
+   "mouse"
+  ],
+  "018a": [
+   "Rattus",
+   "hedgehog",
+   "mouse"
+  ],
+  "018b": [
+   "Rattus",
+   "hedgehog",
+   "mouse",
+   "rabbit"
+  ],
+  "018c": [
+   "Rattus",
+   "cat",
+   "dog",
+   "mouse"
+  ],
+  "019a": [
+   "dog",
+   "mouse"
+  ],
+  "019b": [
+   "Rattus",
+   "cat",
+   "mouse",
+   "possum"
+  ],
+  "019c": [],
+  "020a": [
+   "bird",
+   "cat",
+   "hedgehog"
+  ],
+  "020b": [
+   "cat",
+   "dog",
+   "hedgehog",
+   "mouse",
+   "rabbit"
+  ],
+  "020c": [
+   "cat",
+   "dog",
+   "hare",
+   "hedgehog",
+   "mouse"
+  ],
+  "021a": [
+   "Rattus"
+  ],
+  "021b": [
+   "Rattus",
+   "hedgehog",
+   "mouse",
+   "rabbit"
+  ],
+  "021c": [
+   "Rattus",
+   "hare",
+   "hedgehog",
+   "mouse",
+   "rabbit"
+  ],
+  "022a": [
+   "cat"
+  ],
+  "022b": [
+   "cat",
+   "hedgehog",
+   "mouse"
+  ],
+  "022c": [
+   "cat",
+   "hedgehog"
+  ],
+  "023a": [
+   "hedgehog",
+   "mouse",
+   "possum"
+  ],
+  "023b": [
+   "hare",
+   "hedgehog",
+   "mouse"
+  ],
+  "023c": [
+   "rabbit"
+  ],
+  "024a": [
+   "cat",
+   "goat",
+   "hare",
+   "hedgehog",
+   "mouse"
+  ],
+  "024b": [
+   "Rattus",
+   "hare"
+  ],
+  "024c": [
+   "Rattus",
+   "cat",
+   "hare",
+   "rabbit"
+  ],
+  "025a": [
+   "Rattus",
+   "cat",
+   "mouse"
+  ],
+  "025b": [
+   "cat",
+   "mouse"
+  ],
+  "025c": [],
+  "026a": [
+   "hedgehog",
+   "mouse"
+  ],
+  "026b": [
+   "mouse"
+  ],
+  "026c": [
+   "Rattus",
+   "cat",
+   "mouse"
+  ],
+  "027a": [
+   "cat",
+   "mouse"
+  ],
+  "027b": [
+   "Rattus",
+   "hedgehog",
+   "rabbit"
+  ],
+  "027c": [
+   "mouse"
+  ],
+  "029a": [
+   "cat",
+   "dog",
+   "hedgehog",
+   "possum",
+   "rabbit"
+  ],
+  "029b": [
+   "dog",
+   "hedgehog",
+   "rabbit"
+  ],
+  "029c": [
+   "cat",
+   "hedgehog",
+   "rabbit"
+  ],
+  "030a": [
+   "cat",
+   "hedgehog"
+  ],
+  "030b": [
+   "mouse"
+  ],
+  "030c": [
+   "mouse"
+  ],
+  "031a": [
+   "Rattus",
+   "hedgehog",
+   "mouse",
+   "possum"
+  ],
+  "031b": [
+   "Rattus",
+   "dog",
+   "hedgehog"
+  ],
+  "031c": [
+   "dog",
+   "possum"
+  ],
+  "033a": [
+   "Rattus"
+  ],
+  "033b": [
+   "hedgehog",
+   "mouse"
+  ],
+  "033c": [
+   "dog"
+  ],
+  "034a": [
+   "dog",
+   "hedgehog",
+   "possum"
+  ],
+  "034b": [
+   "Rattus"
+  ],
+  "034c": [
+   "Rattus",
+   "dog",
+   "possum"
+  ],
+  "035a": [
+   "cat",
+   "hare",
+   "possum"
+  ],
+  "035b": [
+   "Rattus",
+   "cat",
+   "hedgehog"
+  ],
+  "035c": [
+   "hedgehog",
+   "mouse",
+   "possum"
+  ],
+  "037a": [
+   "Rattus",
+   "mouse"
+  ],
+  "037b": [
+   "Rattus",
+   "cat",
+   "hedgehog"
+  ],
+  "037c": [
+   "hedgehog"
+  ],
+  "038a": [
+   "cat",
+   "dog",
+   "mouse"
+  ],
+  "038b": [
+   "mouse",
+   "rabbit"
+  ],
+  "038c": [
+   "hare",
+   "mouse"
+  ],
+  "039a": [],
+  "039b": [
+   "cat",
+   "hedgehog"
+  ],
+  "039c": [
+   "hedgehog",
+   "mouse"
+  ],
+  "040a": [
+   "hare",
+   "mouse",
+   "possum",
+   "rabbit"
+  ],
+  "040b": [
+   "Rattus",
+   "dog",
+   "hare",
+   "possum",
+   "rabbit"
+  ],
+  "040c": [
+   "cat",
+   "possum",
+   "rabbit"
+  ],
+  "041a": [
+   "mouse",
+   "possum"
+  ],
+  "041b": [
+   "cat",
+   "mouse",
+   "possum"
+  ],
+  "041c": [
+   "hedgehog",
+   "mouse",
+   "possum"
+  ],
+  "043a": [
+   "mouse"
+  ],
+  "043b": [
+   "hedgehog",
+   "possum"
+  ],
+  "043c": [
+   "mouse"
+  ],
+  "044a": [
+   "mouse"
+  ],
+  "044b": [
+   "dog",
+   "hedgehog",
+   "mouse"
+  ],
+  "044c": [
+   "mouse"
+  ],
+  "045a": [
+   "hedgehog",
+   "mouse"
+  ],
+  "045b": [
+   "mouse",
+   "possum"
+  ],
+  "045c": [
+   "Rattus",
+   "mouse"
+  ],
+  "046a": [
+   "mouse"
+  ],
+  "046b": [
+   "hedgehog",
+   "mouse"
+  ],
+  "046c": [
+   "hedgehog",
+   "mouse"
+  ],
+  "047a": [
+   "dog",
+   "mouse",
+   "possum"
+  ],
+  "047b": [
+   "mouse",
+   "possum"
+  ],
+  "047c": [
+   "Rattus",
+   "cat",
+   "dog",
+   "possum"
+  ],
+  "048a": [
+   "Rattus",
+   "cat",
+   "hare",
+   "rabbit"
+  ],
+  "048b": [
+   "Rattus",
+   "cat",
+   "hare",
+   "mouse",
+   "rabbit"
+  ],
+  "048c": [
+   "Rattus",
+   "cat",
+   "mouse",
+   "possum"
+  ],
+  "049a": [
+   "Rattus",
+   "cat",
+   "hedgehog",
+   "possum"
+  ],
+  "049b": [
+   "Rattus",
+   "dog",
+   "mouse"
+  ],
+  "049c": [
+   "Rattus",
+   "cat",
+   "dog",
+   "hedgehog",
+   "possum"
+  ],
+  "050a": [
+   "mouse"
+  ],
+  "050b": [
+   "cat",
+   "dog",
+   "mouse"
+  ],
+  "050c": [
+   "cat",
+   "dog",
+   "hedgehog",
+   "mouse"
+  ],
+  "051a": [
+   "mouse"
+  ],
+  "051b": [
+   "Rattus",
+   "cat",
+   "hedgehog",
+   "mouse"
+  ],
+  "051c": [
+   "Rattus",
+   "hedgehog",
+   "mouse"
+  ],
+  "106": [
+   "Rattus"
+  ],
+  "194": [
+   "dog",
+   "hedgehog"
+  ],
+  "220": [
+   "Rattus"
+  ],
+  "224": [
+   "hedgehog"
+  ],
+  "235": [
+   "mouse"
+  ],
+  "237": [
+   "Rattus",
+   "mouse"
+  ],
+  "242": [
+   "bird",
+   "mouse"
+  ],
+  "244": [
+   "Rattus",
+   "cat"
+  ],
+  "267": [
+   "Rattus",
+   "mouse"
+  ],
+  "285": [],
+  "324": [
+   "Rattus",
+   "hedgehog",
+   "mouse"
+  ],
+  "359": [
+   "Rattus"
+  ],
+  "379": [
+   "mouse"
+  ],
+  "424": [
+   "mouse",
+   "possum"
+  ],
+  "460": [
+   "Rattus",
+   "possum"
+  ],
+  "519": [
+   "Rattus",
+   "hedgehog"
+  ],
+  "528": [
+   "cat",
+   "mouse",
+   "possum"
+  ],
+  "549": [
+   "Rattus",
+   "possum"
+  ],
+  "632": [
+   "Rattus",
+   "cat",
+   "mouse"
+  ],
+  "654": [
+   "Rattus",
+   "dog",
+   "hedgehog",
+   "mouse",
+   "possum"
+  ],
+  "680": [
+   "Rattus",
+   "cat",
+   "goat",
+   "mouse",
+   "mustelid",
+   "possum",
+   "rabbit"
+  ],
+  "699": [
+   "Rattus",
+   "dog",
+   "hedgehog",
+   "mouse"
+  ],
+  "744": [
+   "pig"
+  ],
+  "745": [
+   "Rattus",
+   "hedgehog"
+  ],
+  "830": [
+   "Rattus",
+   "bird",
+   "mouse"
+  ],
+  "835": [
+   "dog"
+  ],
+  "842": [],
+  "858": [
+   "hedgehog",
+   "rabbit"
+  ],
+  "888": [
+   "Rattus",
+   "possum",
+   "rabbit"
+  ],
+  "889": [
+   "cat",
+   "mouse"
+  ],
+  "891": [
+   "possum"
+  ],
+  "952": [
+   "mouse",
+   "possum"
+  ],
+  "956": [
+   "dog"
+  ],
+  "985": [
+   "Rattus",
+   "cat",
+   "mouse",
+   "rabbit"
+  ],
+  "1096": [
+   "cat",
+   "possum"
+  ],
+  "1131": [
+   "deer",
+   "possum",
+   "rabbit"
+  ],
+  "1266": [
+   "mouse",
+   "pig",
+   "possum",
+   "rabbit"
+  ],
+  "1274": [
+   "cat",
+   "mouse",
+   "mustelid",
+   "pig",
+   "possum"
+  ],
+  "1395": [
+   "cat",
+   "deer",
+   "rabbit"
+  ],
+  "1675": [
+   "cat",
+   "mustelid",
+   "pig",
+   "rabbit"
+  ],
+  "0359": [
+   "bird",
+   "hedgehog"
+  ],
+  "0842": [
+   "cat"
+  ],
+  "0830": [
+   "bird"
+  ],
+  "0379": [
+   "bird",
+   "hedgehog"
+  ],
+  "0956": [
+   "bird",
+   "cat"
+  ],
+  "0424": [
+   "hedgehog"
+  ],
+  "0745": [
+   "bird",
+   "hedgehog"
+  ],
+  "0889": [
+   "bird",
+   "hedgehog"
+  ],
+  "0242": [],
+  "0235": [
+   "dog",
+   "hedgehog"
+  ],
+  "0237": [
+   "bird"
+  ],
+  "0267": [
+   "bird",
+   "cat"
+  ],
+  "0324": [
+   "cat",
+   "dog"
+  ],
+  "0952": [],
+  "0549": [
+   "mouse",
+   "possum"
+  ],
+  "0632": [
+   "bird",
+   "cat",
+   "possum"
+  ],
+  "0888": [
+   "Rattus",
+   "cat"
+  ],
+  "0194": [
+   "cat"
+  ],
+  "0106": [
+   "bird",
+   "hedgehog",
+   "mouse"
+  ],
+  "0891": [],
+  "0460": [
+   "rabbit"
+  ],
+  "0835": [
+   "bird",
+   "cat"
+  ],
+  "0985": [
+   "cat"
+  ],
+  "0699": [
+   "mouse"
+  ],
+  "0244": [],
+  "0858": [
+   "bird"
+  ],
+  "0528": [
+   "possum"
+  ],
+  "0519": [
+   "cat"
+  ],
+  "0680": [],
+  "0220": [
+   "bird",
+   "hedgehog"
+  ],
+  "0285": [],
+  "0224": [
+   "bird"
+  ],
+  "0654": [
+   "hedgehog"
+  ],
+  "0744": []
+ }
+}

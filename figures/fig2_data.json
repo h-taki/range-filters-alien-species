@@ -1,0 +1,202 @@
+{
+ "Nkhotakota, Malawi (development)": {
+  "known/none": {
+   "species": 30.62,
+   "lineage_rollup": 12.88,
+   "higher_rollup": 23.75,
+   "blank_unknown": 1.05,
+   "wrong": 31.7,
+   "coarse": 0.0
+  },
+  "known/geo": {
+   "species": 27.26,
+   "lineage_rollup": 26.08,
+   "higher_rollup": 23.98,
+   "blank_unknown": 1.05,
+   "wrong": 21.62,
+   "coarse": 0.0
+  },
+  "known/reg_max": {
+   "species": 77.52,
+   "lineage_rollup": 0.0,
+   "higher_rollup": 0.0,
+   "blank_unknown": 0.0,
+   "wrong": 22.48,
+   "coarse": 0.0
+  },
+  "newcomer/none": {
+   "species": 25.6,
+   "lineage_rollup": 13.31,
+   "higher_rollup": 35.15,
+   "blank_unknown": 1.37,
+   "wrong": 24.57,
+   "coarse": 0.0
+  },
+  "newcomer/geo": {
+   "species": 25.26,
+   "lineage_rollup": 18.43,
+   "higher_rollup": 35.49,
+   "blank_unknown": 1.37,
+   "wrong": 19.45,
+   "coarse": 0.0
+  },
+  "newcomer/reg_max": {
+   "species": 0.0,
+   "lineage_rollup": 0.0,
+   "higher_rollup": 0.0,
+   "blank_unknown": 0.0,
+   "wrong": 99.31740614334471,
+   "coarse": 0.6825938566552902
+  }
+ },
+ "Wellington, New Zealand (development)": {
+  "known/none": {
+   "species": 74.35,
+   "lineage_rollup": 10.82,
+   "higher_rollup": 5.32,
+   "blank_unknown": 0.0,
+   "wrong": 9.51,
+   "coarse": 0.0
+  },
+  "known/geo": {
+   "species": 74.34,
+   "lineage_rollup": 7.49,
+   "higher_rollup": 8.74,
+   "blank_unknown": 0.0,
+   "wrong": 9.43,
+   "coarse": 0.0
+  },
+  "known/reg_max": {
+   "species": 90.98,
+   "lineage_rollup": 0.0,
+   "higher_rollup": 0.0,
+   "blank_unknown": 0.0,
+   "wrong": 9.02,
+   "coarse": 0.0
+  },
+  "newcomer/none": {
+   "species": 52.61,
+   "lineage_rollup": 12.2,
+   "higher_rollup": 12.54,
+   "blank_unknown": 0.0,
+   "wrong": 22.65,
+   "coarse": 0.0
+  },
+  "newcomer/geo": {
+   "species": 52.61,
+   "lineage_rollup": 7.67,
+   "higher_rollup": 17.42,
+   "blank_unknown": 0.0,
+   "wrong": 22.3,
+   "coarse": 0.0
+  },
+  "newcomer/reg_max": {
+   "species": 0.0,
+   "lineage_rollup": 0.0,
+   "higher_rollup": 0.0,
+   "blank_unknown": 0.0,
+   "wrong": 100.0,
+   "coarse": 0.0
+  }
+ },
+ "MICA, BE/NL/DE wetlands (held out)": {
+  "known/none": {
+   "species": 3.26,
+   "lineage_rollup": 9.94,
+   "higher_rollup": 78.51,
+   "blank_unknown": 0.16,
+   "wrong": 8.13,
+   "coarse": 0.0
+  },
+  "known/geo": {
+   "species": 2.7,
+   "lineage_rollup": 12.48,
+   "higher_rollup": 78.79,
+   "blank_unknown": 0.16,
+   "wrong": 5.87,
+   "coarse": 0.0
+  },
+  "known/reg_max": {
+   "species": 81.07,
+   "lineage_rollup": 0.0,
+   "higher_rollup": 0.0,
+   "blank_unknown": 0.0,
+   "wrong": 18.93,
+   "coarse": 0.0
+  },
+  "newcomer/none": {
+   "species": 13.54,
+   "lineage_rollup": 9.17,
+   "higher_rollup": 69.43,
+   "blank_unknown": 0.0,
+   "wrong": 7.86,
+   "coarse": 0.0
+  },
+  "newcomer/geo": {
+   "species": 12.23,
+   "lineage_rollup": 12.66,
+   "higher_rollup": 70.31,
+   "blank_unknown": 0.0,
+   "wrong": 4.8,
+   "coarse": 0.0
+  },
+  "newcomer/reg_max": {
+   "species": 0.0,
+   "lineage_rollup": 0.0,
+   "higher_rollup": 0.0,
+   "blank_unknown": 0.0,
+   "wrong": 92.5764192139738,
+   "coarse": 7.423580786026201
+  }
+ },
+ "Luxembourg (held out)": {
+  "known/none": {
+   "species": 55.29,
+   "lineage_rollup": 18.35,
+   "higher_rollup": 19.99,
+   "blank_unknown": 0.01,
+   "wrong": 6.36,
+   "coarse": 0.0
+  },
+  "known/geo": {
+   "species": 44.66,
+   "lineage_rollup": 32.56,
+   "higher_rollup": 20.04,
+   "blank_unknown": 0.01,
+   "wrong": 2.73,
+   "coarse": 0.0
+  },
+  "known/reg_max": {
+   "species": 89.01,
+   "lineage_rollup": 0.0,
+   "higher_rollup": 0.0,
+   "blank_unknown": 0.0,
+   "wrong": 10.99,
+   "coarse": 0.0
+  },
+  "newcomer/none": {
+   "species": 32.31,
+   "lineage_rollup": 18.59,
+   "higher_rollup": 43.14,
+   "blank_unknown": 0.0,
+   "wrong": 5.97,
+   "coarse": 0.0
+  },
+  "newcomer/geo": {
+   "species": 27.95,
+   "lineage_rollup": 25.7,
+   "higher_rollup": 43.18,
+   "blank_unknown": 0.0,
+   "wrong": 3.17,
+   "coarse": 0.0
+  },
+  "newcomer/reg_max": {
+   "species": 0.0,
+   "lineage_rollup": 0.0,
+   "higher_rollup": 0.0,
+   "blank_unknown": 0.0,
+   "wrong": 100.0,
+   "coarse": 0.0
+  }
+ }
+}

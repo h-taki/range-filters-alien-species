@@ -1,0 +1,721 @@
+==== 0. base list
+base entries 17709 | rule keys Counter({('allow',): 17709}) | ranks Counter({'species': 17709})
+base entries with empty allow list 0
+countries per base entry: min 1 median 4 max 249 | entries with >=200 countries 1521
+base entries with admin1 lists by country: {'USA': 1974}
+pairs whose key is in base: 2128 of 2128 | not in base: []
+==== 1. origin of status, all 2,128 pairs
+   suppressed: not in base list                      1184
+   allowed: base                                      784
+   allowed: manual fix                                 59
+   suppressed: manual block (also absent from base)    43
+   allowed: base and fix                               41
+   suppressed: manual block (base allowed)             17
+   allowed pairs by manual fix, by country: [('CAN', 6), ('USA', 5), ('COL', 2), ('AGO', 1), ('ALB', 1), ('ARE', 1), ('ARG', 1), ('ATG', 1), ('AUS', 1), ('AUT', 1), ('BEL', 1), ('BGR', 1)]
+   allowed by manual fix, excluding brown rat: [('CAN', 'mus musculus'), ('CAN', 'oryctolagus cuniculus'), ('CAN', 'perdix perdix'), ('CAN', 'rattus rattus'), ('CAN', 'streptopelia decaocto'), ('COL', 'hippopotamus amphibius'), ('USA', 'alectoris chukar'), ('USA', 'cervus nippon'), ('USA', 'mus musculus'), ('USA', 'saimiri sciureus')]
+   manual-block pairs where base allowed, by country: [('GBR', 4), ('ARE', 1), ('AUS', 1), ('BEL', 1), ('COL', 1), ('CZE', 1), ('DEU', 1), ('ECU', 1), ('FRA', 1), ('HTI', 1), ('IRL', 1), ('JAM', 1)]
+==== 2. model card v4.0.1a train images by country: countries 72 total 44226738 unknown 2088082
+==== 3. countries of interest (main release)
+iso3 | pairs | allowed | suppressed | share_suppressed | allowed_base | allowed_fix_only | allowed_base_and_fix | allowed_no_rule | suppressed_not_in_base | suppressed_block_base_allowed | mammals | mammals_suppressed | birds | birds_suppressed | nondomestic | nondomestic_suppressed | base_only_share_suppressed | suppressed_v7 | train_images
+AUS | 53 | 46 | 7 | 13.2 | 45 | 1 | 0 | 0 | 6 | 1 | 21 | 4 | 32 | 3 | 44 | 7 | 13.2 | 7 | 5860915
+NZL | 51 | 34 | 17 | 33.3 | 34 | 0 | 1 | 0 | 16 | 1 | 24 | 14 | 27 | 3 | 44 | 16 | 31.4 | 19 | 245143
+USA | 39 | 30 | 9 | 23.1 | 28 | 2 | 3 | 0 | 9 | 0 | 24 | 7 | 15 | 2 | 32 | 8 | 28.2 | 9 | 19394068
+CAN | 18 | 16 | 2 | 11.1 | 10 | 6 | 0 | 0 | 2 | 0 | 9 | 2 | 9 | 0 | 13 | 2 | 44.4 | 2 | 5187924
+GBR | 130 | 20 | 110 | 84.6 | 20 | 0 | 1 | 0 | 106 | 4 | 26 | 17 | 104 | 93 | 127 | 109 | 81.5 | 110 | 414535
+DEU | 35 | 9 | 26 | 74.3 | 9 | 0 | 0 | 0 | 25 | 1 | 9 | 5 | 26 | 21 | 34 | 26 | 71.4 | 26 | 118456
+FRA | 39 | 14 | 25 | 64.1 | 14 | 0 | 1 | 0 | 24 | 1 | 22 | 13 | 17 | 12 | 31 | 24 | 61.5 | 25 | 17574
+BEL | 105 | 17 | 88 | 83.8 | 17 | 0 | 1 | 0 | 87 | 1 | 26 | 22 | 79 | 66 | 101 | 87 | 82.9 | 88 | 64177
+LUX | 8 | 3 | 5 | 62.5 | 3 | 0 | 0 | 0 | 5 | 0 | 6 | 4 | 2 | 1 | 7 | 5 | 62.5 | 5 | 0
+JPN | 39 | 10 | 29 | 74.4 | 10 | 0 | 1 | 0 | 29 | 0 | 23 | 17 | 16 | 12 | 33 | 27 | 74.4 | 29 | 0
+ZAF | 43 | 20 | 23 | 53.5 | 19 | 1 | 0 | 0 | 23 | 0 | 31 | 17 | 12 | 6 | 34 | 20 | 55.8 | 23 | 136156
+BRA | 22 | 15 | 7 | 31.8 | 14 | 1 | 0 | 0 | 7 | 0 | 18 | 6 | 4 | 1 | 14 | 6 | 36.4 | 7 | 1753084
+MEX | 24 | 11 | 13 | 54.2 | 10 | 1 | 0 | 0 | 13 | 0 | 16 | 11 | 8 | 2 | 17 | 11 | 58.3 | 13 | 34334
+==== 4. pair lists
+-- AUS
+   allowed    anas platyrhynchos           mallard                            allowed: base                                | alien in 12 countries, allowed in  3 | allow list of label:  98 countries
+   allowed    anas superciliosa            pacific black duck                 allowed: base                                | alien in  4 countries, allowed in  1 | allow list of label:  16 countries
+   allowed    columba livia                rock dove                          allowed: base                                | alien in 88 countries, allowed in 67 | allow list of label: 179 countries | INVASIVE
+   allowed    geopelia cuneata             diamond dove                       allowed: base                                | alien in  7 countries, allowed in  1 | allow list of label:   2 countries
+   allowed    geopelia humeralis           bar-shouldered dove                allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   3 countries
+   allowed    geopelia placida             peaceful dove                      allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   3 countries
+   allowed    geophaps plumifera           spinifex pigeon                    allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   1 countries
+   allowed    leucosarcia melanoleuca      wonga pigeon                       allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   2 countries
+   allowed    ocyphaps lophotes            crested pigeon                     allowed: base                                | alien in  3 countries, allowed in  1 | allow list of label:   1 countries
+   allowed    spilopelia chinensis         eastern spotted dove               allowed: base                                | alien in  6 countries, allowed in  4 | allow list of label:  34 countries
+   allowed    spilopelia senegalensis      laughing dove                      allowed: base                                | alien in 10 countries, allowed in  9 | allow list of label:  99 countries
+   allowed    dacelo novaeguineae          laughing kookaburra                allowed: base                                | alien in  5 countries, allowed in  2 | allow list of label:   2 countries
+   allowed    alectura lathami             australian brush-turkey            allowed: base                                | alien in  2 countries, allowed in  1 | allow list of label:   1 countries
+   allowed    callipepla californica       california quail                   allowed: base                                | alien in 13 countries, allowed in  5 | allow list of label:   9 countries
+   allowed    gallus gallus                red junglefowl                     allowed: base                                | alien in 21 countries, allowed in  7 | allow list of label:  30 countries
+   allowed    meleagris gallopavo          wild turkey                        allowed: base                                | alien in 11 countries, allowed in 11 | allow list of label: 249 countries
+   allowed    pavo cristatus               indian peafowl                     allowed: base                                | alien in 17 countries, allowed in  2 | allow list of label:  12 countries
+   allowed    phasianus colchicus          ring-necked pheasant               allowed: base                                | alien in 38 countries, allowed in 31 | allow list of label:  73 countries
+   allowed    gymnorhina tibicen           australian magpie                  allowed: base                                | alien in  4 countries, allowed in  2 | allow list of label:   5 countries
+   allowed    carduelis carduelis          goldfinch                          allowed: base                                | alien in  8 countries, allowed in  4 | allow list of label:  80 countries
+   allowed    grallina cyanoleuca          magpie-lark                        allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   3 countries
+   allowed    passer domesticus            house sparrow                      allowed: base                                | alien in 55 countries, allowed in 38 | allow list of label: 149 countries
+   allowed    acridotheres tristis         common myna                        allowed: base                                | alien in 46 countries, allowed in 26 | allow list of label:  55 countries | INVASIVE
+   allowed    sturnus vulgaris             common starling                    allowed: base                                | alien in 15 countries, allowed in 10 | allow list of label: 103 countries | INVASIVE
+   allowed    turdus merula                common blackbird                   allowed: base                                | alien in  2 countries, allowed in  2 | allow list of label:  84 countries
+   allowed    turdus philomelos            song thrush                        allowed: base                                | alien in  2 countries, allowed in  2 | allow list of label:  84 countries
+   allowed    platycercus elegans          crimson rosella                    allowed: base                                | alien in  5 countries, allowed in  2 | allow list of label:   2 countries
+   allowed    tyto alba                    common barn owl                    allowed: base                                | alien in  2 countries, allowed in  1 | allow list of label: 170 countries
+   allowed    dromaius novaehollandiae     emu                                allowed: base                                | alien in  6 countries, allowed in  1 | allow list of label:   1 countries
+   allowed    bos taurus                   domestic cattle                    allowed: base                                | alien in 40 countries, allowed in 40 | allow list of label: 249 countries
+   allowed    bubalus bubalis              domestic water buffalo             allowed: base                                | alien in  8 countries, allowed in  6 | allow list of label:  35 countries | INVASIVE
+   allowed    ovis aries                   domestic sheep                     allowed: base                                | alien in 45 countries, allowed in 45 | allow list of label: 249 countries
+   allowed    camelus dromedarius          dromedary camel                    allowed: base                                | alien in  3 countries, allowed in  1 | allow list of label:  50 countries | INVASIVE
+   allowed    cervus elaphus               red deer                           allowed: base                                | alien in 13 countries, allowed in  5 | allow list of label:  58 countries | INVASIVE
+   allowed    dama dama                    common fallow deer                 allowed: base                                | alien in 32 countries, allowed in 24 | allow list of label:  42 countries | INVASIVE
+   allowed    rusa timorensis              javan deer                         allowed: base                                | alien in  4 countries, allowed in  2 | allow list of label:   3 countries | INVASIVE
+   allowed    rusa unicolor                sambar                             allowed: base                                | alien in  5 countries, allowed in  1 | allow list of label:  20 countries | INVASIVE
+   allowed    sus scrofa                   wild boar                          allowed: base                                | alien in 52 countries, allowed in 16 | allow list of label:  98 countries | INVASIVE
+   allowed    vulpes vulpes                red fox                            allowed: base                                | alien in  5 countries, allowed in  3 | allow list of label:  98 countries | INVASIVE
+   allowed    felis catus                  domestic cat                       allowed: base                                | alien in 55 countries, allowed in 55 | allow list of label: 249 countries | INVASIVE
+   allowed    phascolarctos cinereus       koala                              allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   1 countries
+   allowed    oryctolagus cuniculus        european rabbit                    allowed: base                                | alien in 57 countries, allowed in 24 | allow list of label:  39 countries | INVASIVE
+   allowed    equus asinus                 domestic donkey                    allowed: base                                | alien in 24 countries, allowed in 24 | allow list of label: 249 countries | INVASIVE
+   allowed    equus caballus               domestic horse                     allowed: base                                | alien in 22 countries, allowed in 22 | allow list of label: 249 countries | INVASIVE
+   allowed    rattus norvegicus            brown rat                          allowed: manual fix                          | alien in 90 countries, allowed in 90 | allow list of label: 249 countries | INVASIVE
+   allowed    rattus rattus                house rat                          allowed: base                                | alien in 94 countries, allowed in 46 | allow list of label: 116 countries | INVASIVE
+   SUPPRESSED cairina moschata             muscovy duck                       suppressed: not in base list                 | alien in 16 countries, allowed in  1 | allow list of label:  22 countries
+   SUPPRESSED numida meleagris             helmeted guineafowl                suppressed: manual block (base allowed)      | alien in 15 countries, allowed in  3 | allow list of label: 249 countries
+   SUPPRESSED fringilla coelebs            common chaffinch                   suppressed: not in base list                 | alien in  3 countries, allowed in  1 | allow list of label:  75 countries
+   SUPPRESSED lama glama                   llama                              suppressed: not in base list                 | alien in  5 countries, allowed in  1 | allow list of label:   5 countries
+   SUPPRESSED axis axis                    chital                             suppressed: not in base list                 | alien in 12 countries, allowed in  1 | allow list of label:   6 countries | INVASIVE
+   SUPPRESSED lepus capensis               cape hare                          suppressed: not in base list                 | alien in  4 countries, allowed in  1 | allow list of label:  47 countries
+   SUPPRESSED rattus exulans               polynesian rat                     suppressed: not in base list                 | alien in 18 countries, allowed in  3 | allow list of label:  13 countries | INVASIVE
+-- NZL
+   allowed    anas platyrhynchos           mallard                            allowed: base                                | alien in 12 countries, allowed in  3 | allow list of label:  98 countries
+   allowed    cygnus atratus               black swan                         allowed: base                                | alien in 23 countries, allowed in  1 | allow list of label:   3 countries
+   allowed    cygnus olor                  mute swan                          allowed: base                                | alien in 19 countries, allowed in 12 | allow list of label:  50 countries
+   allowed    columba livia                rock dove                          allowed: base                                | alien in 88 countries, allowed in 67 | allow list of label: 179 countries
+   allowed    dacelo novaeguineae          laughing kookaburra                allowed: base                                | alien in  5 countries, allowed in  2 | allow list of label:   2 countries
+   allowed    callipepla californica       california quail                   allowed: base                                | alien in 13 countries, allowed in  5 | allow list of label:   9 countries
+   allowed    alectoris chukar             chukar                             allowed: base                                | alien in 12 countries, allowed in  5 | allow list of label:  36 countries
+   allowed    meleagris gallopavo          wild turkey                        allowed: base                                | alien in 11 countries, allowed in 11 | allow list of label: 249 countries
+   allowed    pavo cristatus               indian peafowl                     allowed: base                                | alien in 17 countries, allowed in  2 | allow list of label:  12 countries
+   allowed    phasianus colchicus          ring-necked pheasant               allowed: base                                | alien in 38 countries, allowed in 31 | allow list of label:  73 countries
+   allowed    gymnorhina tibicen           australian magpie                  allowed: base                                | alien in  4 countries, allowed in  2 | allow list of label:   5 countries | INVASIVE
+   allowed    corvus frugilegus            rook                               allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:  63 countries
+   allowed    carduelis carduelis          goldfinch                          allowed: base                                | alien in  8 countries, allowed in  4 | allow list of label:  80 countries
+   allowed    fringilla coelebs            common chaffinch                   allowed: base                                | alien in  3 countries, allowed in  1 | allow list of label:  75 countries
+   allowed    passer domesticus            house sparrow                      allowed: base                                | alien in 55 countries, allowed in 38 | allow list of label: 149 countries
+   allowed    acridotheres tristis         common myna                        allowed: base                                | alien in 46 countries, allowed in 26 | allow list of label:  55 countries | INVASIVE
+   allowed    sturnus vulgaris             common starling                    allowed: base                                | alien in 15 countries, allowed in 10 | allow list of label: 103 countries
+   allowed    turdus merula                common blackbird                   allowed: base                                | alien in  2 countries, allowed in  2 | allow list of label:  84 countries
+   allowed    turdus philomelos            song thrush                        allowed: base                                | alien in  2 countries, allowed in  2 | allow list of label:  84 countries
+   allowed    cacatua galerita             sulphur-crested cockatoo           allowed: base                                | alien in  7 countries, allowed in  2 | allow list of label:   6 countries
+   allowed    eolophus roseicapilla        galah                              allowed: base                                | alien in  4 countries, allowed in  3 | allow list of label:  12 countries
+   allowed    platycercus elegans          crimson rosella                    allowed: base                                | alien in  5 countries, allowed in  2 | allow list of label:   2 countries
+   allowed    platycercus eximius          eastern rosella                    allowed: base                                | alien in  6 countries, allowed in  1 | allow list of label:   3 countries
+   allowed    athene noctua                little owl                         allowed: base                                | alien in  2 countries, allowed in  2 | allow list of label:  86 countries
+   allowed    bos taurus                   domestic cattle                    allowed: base                                | alien in 40 countries, allowed in 40 | allow list of label: 249 countries
+   allowed    ovis aries                   domestic sheep                     allowed: base                                | alien in 45 countries, allowed in 45 | allow list of label: 249 countries | INVASIVE
+   allowed    sus scrofa                   wild boar                          allowed: base                                | alien in 52 countries, allowed in 16 | allow list of label:  98 countries | INVASIVE
+   allowed    felis catus                  domestic cat                       allowed: base                                | alien in 55 countries, allowed in 55 | allow list of label: 249 countries | INVASIVE
+   allowed    macropus eugenii             tammar wallaby                     allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   2 countries
+   allowed    macropus parma               parma wallaby                      allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   2 countries
+   allowed    erinaceus europaeus          western european hedgehog          allowed: base                                | alien in  4 countries, allowed in  2 | allow list of label:  36 countries | INVASIVE
+   allowed    equus caballus               domestic horse                     allowed: base                                | alien in 22 countries, allowed in 22 | allow list of label: 249 countries
+   allowed    rattus norvegicus            brown rat                          allowed: base and fix                        | alien in 90 countries, allowed in 90 | allow list of label: 249 countries | INVASIVE
+   allowed    rattus rattus                house rat                          allowed: base                                | alien in 94 countries, allowed in 46 | allow list of label: 116 countries | INVASIVE
+   SUPPRESSED branta canadensis            canada goose                       suppressed: not in base list                 | alien in 31 countries, allowed in  2 | allow list of label:  15 countries
+   SUPPRESSED numida meleagris             helmeted guineafowl                suppressed: manual block (base allowed)      | alien in 15 countries, allowed in  3 | allow list of label: 249 countries
+   SUPPRESSED colinus virginianus          northern bobwhite                  suppressed: not in base list                 | alien in  9 countries, allowed in  1 | allow list of label:  10 countries
+   SUPPRESSED rupicapra rupicapra          northern chamois                   suppressed: not in base list                 | alien in  4 countries, allowed in  1 | allow list of label:  23 countries
+   SUPPRESSED cervus elaphus               red deer                           suppressed: not in base list                 | alien in 13 countries, allowed in  5 | allow list of label:  58 countries | INVASIVE
+   SUPPRESSED cervus nippon                sika deer                          suppressed: not in base list                 | alien in 25 countries, allowed in  5 | allow list of label:   8 countries | INVASIVE
+   SUPPRESSED rusa timorensis              javan deer                         suppressed: not in base list                 | alien in  4 countries, allowed in  2 | allow list of label:   3 countries | INVASIVE
+   SUPPRESSED rusa unicolor                sambar                             suppressed: not in base list                 | alien in  5 countries, allowed in  1 | allow list of label:  20 countries | INVASIVE
+   SUPPRESSED mustela erminea              stoat                              suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  62 countries | INVASIVE
+   SUPPRESSED mustela nivalis              least weasel                       suppressed: not in base list                 | alien in  3 countries, allowed in  1 | allow list of label:  76 countries | INVASIVE
+   SUPPRESSED macropus dorsalis            black-striped wallaby              suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   2 countries
+   SUPPRESSED petrogale penicillata        brush-tailed rock wallaby          suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED wallabia bicolor             swamp wallaby                      suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED trichosurus vulpecula        common brushtail possum            suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:   1 countries | INVASIVE
+   SUPPRESSED oryctolagus cuniculus        european rabbit                    suppressed: not in base list                 | alien in 57 countries, allowed in 24 | allow list of label:  39 countries | INVASIVE
+   SUPPRESSED mus musculus                 house mouse                        suppressed: not in base list                 | alien in 79 countries, allowed in 40 | allow list of label: 136 countries | INVASIVE
+   SUPPRESSED rattus exulans               polynesian rat                     suppressed: not in base list                 | alien in 18 countries, allowed in  3 | allow list of label:  13 countries | INVASIVE
+-- JPN
+   allowed    cygnus olor                  mute swan                          allowed: base                                | alien in 19 countries, allowed in 12 | allow list of label:  50 countries | INVASIVE
+   allowed    columba livia                rock dove                          allowed: base                                | alien in 88 countries, allowed in 67 | allow list of label: 179 countries | INVASIVE
+   allowed    phasianus colchicus          ring-necked pheasant               allowed: base                                | alien in 38 countries, allowed in 31 | allow list of label:  73 countries | INVASIVE
+   allowed    pica pica                    common magpie                      allowed: base                                | alien in  2 countries, allowed in  2 | allow list of label:  83 countries | INVASIVE
+   allowed    bos taurus                   domestic cattle                    allowed: base                                | alien in 40 countries, allowed in 40 | allow list of label: 249 countries | INVASIVE
+   allowed    cervus nippon                sika deer                          allowed: base                                | alien in 25 countries, allowed in  5 | allow list of label:   8 countries
+   allowed    felis catus                  domestic cat                       allowed: base                                | alien in 55 countries, allowed in 55 | allow list of label: 249 countries | INVASIVE
+   allowed    equus caballus               domestic horse                     allowed: base                                | alien in 22 countries, allowed in 22 | allow list of label: 249 countries | INVASIVE
+   allowed    mus musculus                 house mouse                        allowed: base                                | alien in 79 countries, allowed in 40 | allow list of label: 136 countries | INVASIVE
+   allowed    rattus norvegicus            brown rat                          allowed: base and fix                        | alien in 90 countries, allowed in 90 | allow list of label: 249 countries | INVASIVE
+   SUPPRESSED aix sponsa                   wood duck                          suppressed: not in base list                 | alien in 16 countries, allowed in  0 | allow list of label:  12 countries
+   SUPPRESSED alopochen aegyptiaca         egyptian goose                     suppressed: not in base list                 | alien in 25 countries, allowed in  6 | allow list of label:  51 countries
+   SUPPRESSED branta canadensis            canada goose                       suppressed: not in base list                 | alien in 31 countries, allowed in  2 | allow list of label:  15 countries | INVASIVE
+   SUPPRESSED cairina moschata             muscovy duck                       suppressed: not in base list                 | alien in 16 countries, allowed in  1 | allow list of label:  22 countries
+   SUPPRESSED cygnus atratus               black swan                         suppressed: not in base list                 | alien in 23 countries, allowed in  1 | allow list of label:   3 countries
+   SUPPRESSED himantopus mexicanus         black-necked stilt                 suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  35 countries | INVASIVE
+   SUPPRESSED streptopelia decaocto        collared dove                      suppressed: not in base list                 | alien in 29 countries, allowed in  9 | allow list of label:  80 countries
+   SUPPRESSED colinus virginianus          northern bobwhite                  suppressed: not in base list                 | alien in  9 countries, allowed in  1 | allow list of label:  10 countries | INVASIVE
+   SUPPRESSED bambusicola thoracicus       chinese bamboo partridge           suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED pavo cristatus               indian peafowl                     suppressed: not in base list                 | alien in 17 countries, allowed in  2 | allow list of label:  12 countries | INVASIVE
+   SUPPRESSED acridotheres tristis         common myna                        suppressed: not in base list                 | alien in 46 countries, allowed in 26 | allow list of label:  55 countries
+   SUPPRESSED melopsittacus undulatus      budgerigar                         suppressed: not in base list                 | alien in 17 countries, allowed in  1 | allow list of label:   2 countries
+   SUPPRESSED muntiacus reevesi            reeves' muntjac                    suppressed: not in base list                 | alien in  8 countries, allowed in  0 | allow list of label:   6 countries | INVASIVE
+   SUPPRESSED canis lupus                  grey wolf                          suppressed: not in base list                 | alien in 20 countries, allowed in  3 | allow list of label:  76 countries | INVASIVE
+   SUPPRESSED urva javanica                javan mongoose                     suppressed: not in base list                 | alien in 23 countries, allowed in  0 | allow list of label:  11 countries | INVASIVE
+   SUPPRESSED neovison vison               american mink                      suppressed: not in base list                 | alien in 35 countries, allowed in  0 | allow list of label:   2 countries | INVASIVE
+   SUPPRESSED procyon lotor                northern raccoon                   suppressed: not in base list                 | alien in 27 countries, allowed in  5 | allow list of label:  16 countries | INVASIVE
+   SUPPRESSED paguma larvata               masked palm civet                  suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  19 countries | INVASIVE
+   SUPPRESSED erinaceus europaeus          western european hedgehog          suppressed: not in base list                 | alien in  4 countries, allowed in  2 | allow list of label:  36 countries | INVASIVE
+   SUPPRESSED oryctolagus cuniculus        european rabbit                    suppressed: not in base list                 | alien in 57 countries, allowed in 24 | allow list of label:  39 countries | INVASIVE
+   SUPPRESSED saimiri sciureus             common squirrel monkey             suppressed: not in base list                 | alien in  3 countries, allowed in  2 | allow list of label:   9 countries | INVASIVE
+   SUPPRESSED macaca fascicularis          common long-tailed macaque         suppressed: not in base list                 | alien in  8 countries, allowed in  1 | allow list of label:  13 countries | INVASIVE
+   SUPPRESSED macaca mulatta               rhesus monkey                      suppressed: not in base list                 | alien in  5 countries, allowed in  2 | allow list of label:  16 countries | INVASIVE
+   SUPPRESSED ondatra zibethicus           muskrat                            suppressed: not in base list                 | alien in 44 countries, allowed in  0 | allow list of label:   4 countries | INVASIVE
+   SUPPRESSED rattus exulans               polynesian rat                     suppressed: not in base list                 | alien in 18 countries, allowed in  3 | allow list of label:  13 countries
+   SUPPRESSED rattus rattus                house rat                          suppressed: not in base list                 | alien in 94 countries, allowed in 46 | allow list of label: 116 countries | INVASIVE
+   SUPPRESSED myocastor coypus             nutria                             suppressed: not in base list                 | alien in 52 countries, allowed in  2 | allow list of label:   8 countries | INVASIVE
+   SUPPRESSED callosciurus erythraeus      pallas's squirrel                  suppressed: not in base list                 | alien in  8 countries, allowed in  1 | allow list of label:  13 countries | INVASIVE
+   SUPPRESSED callosciurus finlaysonii     variable squirrel                  suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:   6 countries
+-- BEL
+   allowed    alopochen aegyptiaca         egyptian goose                     allowed: base                                | alien in 25 countries, allowed in  6 | allow list of label:  51 countries
+   allowed    mareca americana             american wigeon                    allowed: base                                | alien in  3 countries, allowed in  3 | allow list of label:  74 countries
+   allowed    spatula rhynchotis           australian shoveler                allowed: base                                | alien in  3 countries, allowed in  3 | allow list of label:  11 countries
+   allowed    bucorvus leadbeateri         southern ground-hornbill           allowed: base                                | alien in  2 countries, allowed in  2 | allow list of label:  19 countries
+   allowed    columba livia                rock dove                          allowed: base                                | alien in 88 countries, allowed in 67 | allow list of label: 179 countries
+   allowed    spilopelia senegalensis      laughing dove                      allowed: base                                | alien in 10 countries, allowed in  9 | allow list of label:  99 countries
+   allowed    meleagris gallopavo          wild turkey                        allowed: base                                | alien in 11 countries, allowed in 11 | allow list of label: 249 countries
+   allowed    phasianus colchicus          ring-necked pheasant               allowed: base                                | alien in 38 countries, allowed in 31 | allow list of label:  73 countries
+   allowed    syrmaticus reevesii          reeves's pheasant                  allowed: base                                | alien in  7 countries, allowed in  1 | allow list of label:   3 countries
+   allowed    cyanopica cooki              iberian azure-winged magpie        allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   6 countries
+   allowed    urocissa erythroryncha       red-billed blue magpie             allowed: base                                | alien in  2 countries, allowed in  1 | allow list of label:  18 countries
+   allowed    haemorhous mexicanus         house finch                        allowed: base                                | alien in  2 countries, allowed in  2 | allow list of label:  13 countries
+   allowed    eolophus roseicapilla        galah                              allowed: base                                | alien in  4 countries, allowed in  3 | allow list of label:  12 countries
+   allowed    dama dama                    common fallow deer                 allowed: base                                | alien in 32 countries, allowed in 24 | allow list of label:  42 countries
+   allowed    felis catus                  domestic cat                       allowed: base                                | alien in 55 countries, allowed in 55 | allow list of label: 249 countries
+   allowed    oryctolagus cuniculus        european rabbit                    allowed: base                                | alien in 57 countries, allowed in 24 | allow list of label:  39 countries
+   allowed    rattus norvegicus            brown rat                          allowed: base and fix                        | alien in 90 countries, allowed in 90 | allow list of label: 249 countries
+   SUPPRESSED aquila rapax                 tawny eagle                        suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  47 countries
+   SUPPRESSED buteo jamaicensis            red-tailed hawk                    suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  25 countries
+   SUPPRESSED haliaeetus leucocephalus     bald eagle                         suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED parabuteo unicinctus         harris's hawk                      suppressed: not in base list                 | alien in  5 countries, allowed in  1 | allow list of label:  16 countries
+   SUPPRESSED spizaetus melanoleucus       black-and-white hawk-eagle         suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  18 countries
+   SUPPRESSED aix sponsa                   wood duck                          suppressed: not in base list                 | alien in 16 countries, allowed in  0 | allow list of label:  12 countries
+   SUPPRESSED anas castanea                chestnut teal                      suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED anas superciliosa            pacific black duck                 suppressed: not in base list                 | alien in  4 countries, allowed in  1 | allow list of label:  16 countries
+   SUPPRESSED branta canadensis            canada goose                       suppressed: not in base list                 | alien in 31 countries, allowed in  2 | allow list of label:  15 countries
+   SUPPRESSED bucephala albeola            bufflehead                         suppressed: not in base list                 | alien in  5 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED cairina moschata             muscovy duck                       suppressed: not in base list                 | alien in 16 countries, allowed in  1 | allow list of label:  22 countries
+   SUPPRESSED chenonetta jubata            maned duck                         suppressed: not in base list                 | alien in  5 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED cygnus atratus               black swan                         suppressed: not in base list                 | alien in 23 countries, allowed in  1 | allow list of label:   3 countries
+   SUPPRESSED dendrocygna autumnalis       black-bellied whistling-duck       suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:  36 countries
+   SUPPRESSED lophodytes cucullatus        hooded merganser                   suppressed: not in base list                 | alien in  6 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED tadorna tadornoides          australian shelduck                suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED vanellus miles               masked lapwing                     suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED himantopus mexicanus         black-necked stilt                 suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  35 countries
+   SUPPRESSED geopelia cuneata             diamond dove                       suppressed: not in base list                 | alien in  7 countries, allowed in  1 | allow list of label:   2 countries
+   SUPPRESSED ocyphaps lophotes            crested pigeon                     suppressed: not in base list                 | alien in  3 countries, allowed in  1 | allow list of label:   1 countries
+   SUPPRESSED streptopelia lugens          dusky turtle-dove                  suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  11 countries
+   SUPPRESSED dacelo novaeguineae          laughing kookaburra                suppressed: not in base list                 | alien in  5 countries, allowed in  2 | allow list of label:   2 countries
+   SUPPRESSED caracara cheriway            crested caracara                   suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   2 countries
+   SUPPRESSED falco sparverius             american kestrel                   suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  47 countries
+   SUPPRESSED numida meleagris             helmeted guineafowl                suppressed: manual block (base allowed)      | alien in 15 countries, allowed in  3 | allow list of label: 249 countries
+   SUPPRESSED callipepla californica       california quail                   suppressed: not in base list                 | alien in 13 countries, allowed in  5 | allow list of label:   9 countries
+   SUPPRESSED colinus virginianus          northern bobwhite                  suppressed: not in base list                 | alien in  9 countries, allowed in  1 | allow list of label:  10 countries
+   SUPPRESSED alectoris chukar             chukar                             suppressed: not in base list                 | alien in 12 countries, allowed in  5 | allow list of label:  36 countries
+   SUPPRESSED alectoris graeca             rock partridge                     suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  16 countries
+   SUPPRESSED alectoris rufa               red-legged partridge               suppressed: not in base list                 | alien in 12 countries, allowed in  3 | allow list of label:  10 countries
+   SUPPRESSED chrysolophus amherstiae      lady amherst's pheasant            suppressed: not in base list                 | alien in  5 countries, allowed in  1 | allow list of label:   5 countries
+   SUPPRESSED chrysolophus pictus          golden pheasant                    suppressed: not in base list                 | alien in 10 countries, allowed in  1 | allow list of label:   3 countries
+   SUPPRESSED gallus gallus                red junglefowl                     suppressed: not in base list                 | alien in 21 countries, allowed in  7 | allow list of label:  30 countries
+   SUPPRESSED lagopus lagopus              willow grouse                      suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  18 countries
+   SUPPRESSED lophura nycthemera           silver pheasant                    suppressed: not in base list                 | alien in  9 countries, allowed in  0 | allow list of label:   9 countries
+   SUPPRESSED pavo cristatus               indian peafowl                     suppressed: not in base list                 | alien in 17 countries, allowed in  2 | allow list of label:  12 countries
+   SUPPRESSED anthropoides paradiseus      blue crane                         suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   8 countries
+   SUPPRESSED balearica regulorum          grey crowned-crane                 suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:  17 countries
+   SUPPRESSED porphyrio porphyrio          purple swamphen                    suppressed: not in base list                 | alien in  7 countries, allowed in  2 | allow list of label:  77 countries
+   SUPPRESSED gymnorhina tibicen           australian magpie                  suppressed: not in base list                 | alien in  4 countries, allowed in  2 | allow list of label:   5 countries
+   SUPPRESSED cardinalis cardinalis        northern cardinal                  suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED passerina caerulea           blue grosbeak                      suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  17 countries
+   SUPPRESSED corvus albicollis            white-necked raven                 suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  16 countries
+   SUPPRESSED quiscalus major              boat-tailed grackle                suppressed: manual block (also absent from base) | alien in  1 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED quiscalus quiscula           common grackle                     suppressed: manual block (also absent from base) | alien in  2 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED garrulax leucolophus         white-crested laughingthrush       suppressed: manual block (also absent from base) | alien in  2 countries, allowed in  0 | allow list of label:  11 countries
+   SUPPRESSED junco hyemalis               dark-eyed junco                    suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED melospiza melodia            song sparrow                       suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED zonotrichia capensis         rufous-collared sparrow            suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  22 countries
+   SUPPRESSED acridotheres tristis         common myna                        suppressed: not in base list                 | alien in 46 countries, allowed in 26 | allow list of label:  55 countries
+   SUPPRESSED lamprotornis chalybaeus      greater blue-eared starling        suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  34 countries
+   SUPPRESSED lamprotornis superbus        superb starling                    suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   8 countries
+   SUPPRESSED turdus dissimilis            black-breasted thrush              suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   7 countries
+   SUPPRESSED egretta novaehollandiae      white-faced heron                  suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED bostrychia hagedash          hadada ibis                        suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  41 countries
+   SUPPRESSED eudocimus albus              white ibis                         suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  19 countries
+   SUPPRESSED nymphicus hollandicus        cockatiel                          suppressed: not in base list                 | alien in 10 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED melopsittacus undulatus      budgerigar                         suppressed: not in base list                 | alien in 17 countries, allowed in  1 | allow list of label:   2 countries
+   SUPPRESSED platycercus adscitus         pale-headed rosella                suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED platycercus elegans          crimson rosella                    suppressed: not in base list                 | alien in  5 countries, allowed in  2 | allow list of label:   2 countries
+   SUPPRESSED platycercus eximius          eastern rosella                    suppressed: not in base list                 | alien in  6 countries, allowed in  1 | allow list of label:   3 countries
+   SUPPRESSED platycercus icterotis        western rosella                    suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED bubo virginianus             great horned owl                   suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  22 countries
+   SUPPRESSED dromaius novaehollandiae     emu                                suppressed: not in base list                 | alien in  6 countries, allowed in  1 | allow list of label:   1 countries
+   SUPPRESSED rhea americana               greater rhea                       suppressed: not in base list                 | alien in  3 countries, allowed in  1 | allow list of label:   7 countries
+   SUPPRESSED phalacrocorax auritus        double-crested cormorant           suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   7 countries
+   SUPPRESSED ovis ammon                   argali                             suppressed: not in base list                 | alien in  5 countries, allowed in  0 | allow list of label:  13 countries
+   SUPPRESSED rupicapra rupicapra          northern chamois                   suppressed: not in base list                 | alien in  4 countries, allowed in  1 | allow list of label:  23 countries
+   SUPPRESSED cervus nippon                sika deer                          suppressed: not in base list                 | alien in 25 countries, allowed in  5 | allow list of label:   8 countries
+   SUPPRESSED muntiacus reevesi            reeves' muntjac                    suppressed: manual block (also absent from base) | alien in  8 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED nyctereutes procyonoides     raccoon dog                        suppressed: not in base list                 | alien in 30 countries, allowed in  7 | allow list of label:  20 countries
+   SUPPRESSED mephitis mephitis            striped skunk                      suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED neovison vison               american mink                      suppressed: not in base list                 | alien in 35 countries, allowed in  0 | allow list of label:   2 countries
+   SUPPRESSED nasua nasua                  south american coati               suppressed: not in base list                 | alien in  6 countries, allowed in  2 | allow list of label:  14 countries
+   SUPPRESSED procyon cancrivorus          crab-eating raccoon                suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  18 countries
+   SUPPRESSED procyon lotor                northern raccoon                   suppressed: not in base list                 | alien in 27 countries, allowed in  5 | allow list of label:  16 countries
+   SUPPRESSED sylvilagus floridanus        eastern cottontail                 suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:  15 countries
+   SUPPRESSED castor canadensis            american beaver                    suppressed: not in base list                 | alien in 11 countries, allowed in  1 | allow list of label:   5 countries
+   SUPPRESSED hydrochoerus hydrochaeris    capybara                           suppressed: not in base list                 | alien in  6 countries, allowed in  0 | allow list of label:  12 countries
+   SUPPRESSED ondatra zibethicus           muskrat                            suppressed: not in base list                 | alien in 44 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED myocastor coypus             nutria                             suppressed: not in base list                 | alien in 52 countries, allowed in  2 | allow list of label:   8 countries
+   SUPPRESSED callosciurus erythraeus      pallas's squirrel                  suppressed: manual block (also absent from base) | alien in  8 countries, allowed in  1 | allow list of label:  13 countries
+   SUPPRESSED callosciurus prevostii       prevost's squirrel                 suppressed: manual block (also absent from base) | alien in  1 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED cynomys ludovicianus         arizona black-tailed prairie dog   suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED eutamias sibiricus           siberian chipmunk                  suppressed: not in base list                 | alien in 11 countries, allowed in  1 | allow list of label:   8 countries
+   SUPPRESSED sciurus carolinensis         eastern gray squirrel              suppressed: not in base list                 | alien in 11 countries, allowed in  2 | allow list of label:   4 countries
+   SUPPRESSED sciurus niger                eastern fox squirrel               suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED tamiasciurus hudsonicus      red squirrel                       suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   5 countries
+-- GBR
+   allowed    alopochen aegyptiaca         egyptian goose                     allowed: base                                | alien in 25 countries, allowed in  6 | allow list of label:  51 countries | INVASIVE
+   allowed    spatula rhynchotis           australian shoveler                allowed: base                                | alien in  3 countries, allowed in  3 | allow list of label:  11 countries
+   allowed    spilopelia senegalensis      laughing dove                      allowed: base                                | alien in 10 countries, allowed in  9 | allow list of label:  99 countries
+   allowed    alectoris rufa               red-legged partridge               allowed: base                                | alien in 12 countries, allowed in  3 | allow list of label:  10 countries | INVASIVE
+   allowed    chrysolophus amherstiae      lady amherst's pheasant            allowed: base                                | alien in  5 countries, allowed in  1 | allow list of label:   5 countries
+   allowed    chrysolophus pictus          golden pheasant                    allowed: base                                | alien in 10 countries, allowed in  1 | allow list of label:   3 countries
+   allowed    meleagris gallopavo          wild turkey                        allowed: base                                | alien in 11 countries, allowed in 11 | allow list of label: 249 countries
+   allowed    phasianus colchicus          ring-necked pheasant               allowed: base                                | alien in 38 countries, allowed in 31 | allow list of label:  73 countries | INVASIVE
+   allowed    haemorhous mexicanus         house finch                        allowed: base                                | alien in  2 countries, allowed in  2 | allow list of label:  13 countries
+   allowed    geokichla citrina            orange-headed thrush               allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:  21 countries
+   allowed    athene noctua                little owl                         allowed: base                                | alien in  2 countries, allowed in  2 | allow list of label:  86 countries
+   allowed    cervus elaphus               red deer                           allowed: base                                | alien in 13 countries, allowed in  5 | allow list of label:  58 countries
+   allowed    dama dama                    common fallow deer                 allowed: base                                | alien in 32 countries, allowed in 24 | allow list of label:  42 countries | INVASIVE
+   allowed    hydropotes inermis           water deer                         allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   4 countries | INVASIVE
+   allowed    felis catus                  domestic cat                       allowed: base                                | alien in 55 countries, allowed in 55 | allow list of label: 249 countries | INVASIVE
+   allowed    oryctolagus cuniculus        european rabbit                    allowed: base                                | alien in 57 countries, allowed in 24 | allow list of label:  39 countries | INVASIVE
+   allowed    mus musculus                 house mouse                        allowed: base                                | alien in 79 countries, allowed in 40 | allow list of label: 136 countries | INVASIVE
+   allowed    rattus norvegicus            brown rat                          allowed: base and fix                        | alien in 90 countries, allowed in 90 | allow list of label: 249 countries | INVASIVE
+   allowed    rattus rattus                house rat                          allowed: base                                | alien in 94 countries, allowed in 46 | allow list of label: 116 countries | INVASIVE
+   allowed    sciurus carolinensis         eastern gray squirrel              allowed: base                                | alien in 11 countries, allowed in  2 | allow list of label:   4 countries | INVASIVE
+   SUPPRESSED aegypius monachus            cinereous vulture                  suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  37 countries
+   SUPPRESSED aquila nipalensis            steppe eagle                       suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  49 countries
+   SUPPRESSED aquila rapax                 tawny eagle                        suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  47 countries
+   SUPPRESSED buteo jamaicensis            red-tailed hawk                    suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  25 countries
+   SUPPRESSED buteo lineatus               red-shouldered hawk                suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED buteo regalis                ferruginous hawk                   suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED gyps fulvus                  griffon vulture                    suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:  53 countries
+   SUPPRESSED haliaeetus leucocephalus     bald eagle                         suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED parabuteo unicinctus         harris's hawk                      suppressed: not in base list                 | alien in  5 countries, allowed in  1 | allow list of label:  16 countries
+   SUPPRESSED terathopius ecaudatus        bateleur                           suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  41 countries
+   SUPPRESSED aix sponsa                   wood duck                          suppressed: not in base list                 | alien in 16 countries, allowed in  0 | allow list of label:  12 countries
+   SUPPRESSED anas castanea                chestnut teal                      suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED anas superciliosa            pacific black duck                 suppressed: not in base list                 | alien in  4 countries, allowed in  1 | allow list of label:  16 countries
+   SUPPRESSED cairina moschata             muscovy duck                       suppressed: not in base list                 | alien in 16 countries, allowed in  1 | allow list of label:  22 countries
+   SUPPRESSED chenonetta jubata            maned duck                         suppressed: not in base list                 | alien in  5 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED cygnus atratus               black swan                         suppressed: not in base list                 | alien in 23 countries, allowed in  1 | allow list of label:   3 countries
+   SUPPRESSED dendrocygna autumnalis       black-bellied whistling-duck       suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:  36 countries
+   SUPPRESSED neochen jubata               orinoco goose                      suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  12 countries
+   SUPPRESSED tadorna tadornoides          australian shelduck                suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED bycanistes brevis            silvery-cheeked hornbill           suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   8 countries
+   SUPPRESSED cathartes aura               turkey vulture                     suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  32 countries
+   SUPPRESSED coragyps atratus             american black vulture             suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  28 countries
+   SUPPRESSED vanellus miles               masked lapwing                     suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED geopelia cuneata             diamond dove                       suppressed: not in base list                 | alien in  7 countries, allowed in  1 | allow list of label:   2 countries
+   SUPPRESSED ocyphaps lophotes            crested pigeon                     suppressed: not in base list                 | alien in  3 countries, allowed in  1 | allow list of label:   1 countries
+   SUPPRESSED spilopelia chinensis         eastern spotted dove               suppressed: not in base list                 | alien in  6 countries, allowed in  4 | allow list of label:  34 countries
+   SUPPRESSED dacelo novaeguineae          laughing kookaburra                suppressed: not in base list                 | alien in  5 countries, allowed in  2 | allow list of label:   2 countries
+   SUPPRESSED coracias caudatus            lilac-breasted roller              suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  20 countries
+   SUPPRESSED caracara plancus             southern caracara                  suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   9 countries
+   SUPPRESSED falco mexicanus              prairie falcon                     suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED alectura lathami             australian brush-turkey            suppressed: not in base list                 | alien in  2 countries, allowed in  1 | allow list of label:   1 countries
+   SUPPRESSED numida meleagris             helmeted guineafowl                suppressed: manual block (base allowed)      | alien in 15 countries, allowed in  3 | allow list of label: 249 countries
+   SUPPRESSED callipepla californica       california quail                   suppressed: not in base list                 | alien in 13 countries, allowed in  5 | allow list of label:   9 countries
+   SUPPRESSED oreortyx pictus              mountain quail                     suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED crossoptilon auritum         blue eared-pheasant                suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED gallus gallus                red junglefowl                     suppressed: not in base list                 | alien in 21 countries, allowed in  7 | allow list of label:  30 countries
+   SUPPRESSED gallus sonneratii            grey junglefowl                    suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED lophura nycthemera           silver pheasant                    suppressed: not in base list                 | alien in  9 countries, allowed in  0 | allow list of label:   9 countries
+   SUPPRESSED pavo cristatus               indian peafowl                     suppressed: not in base list                 | alien in 17 countries, allowed in  2 | allow list of label:  12 countries
+   SUPPRESSED pavo muticus                 green peafowl                      suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  10 countries
+   SUPPRESSED syrmaticus reevesii          reeves's pheasant                  suppressed: not in base list                 | alien in  7 countries, allowed in  1 | allow list of label:   3 countries
+   SUPPRESSED tragopan temminckii          temminck's tragopan                suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   5 countries
+   SUPPRESSED balearica regulorum          grey crowned-crane                 suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:  17 countries
+   SUPPRESSED porphyrio porphyrio          purple swamphen                    suppressed: not in base list                 | alien in  7 countries, allowed in  2 | allow list of label:  77 countries
+   SUPPRESSED gymnorhina tibicen           australian magpie                  suppressed: not in base list                 | alien in  4 countries, allowed in  2 | allow list of label:   5 countries
+   SUPPRESSED cardinalis cardinalis        northern cardinal                  suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED passerina caerulea           blue grosbeak                      suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  17 countries
+   SUPPRESSED pheucticus melanocephalus    black-headed grosbeak              suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED corvus albicollis            white-necked raven                 suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  16 countries
+   SUPPRESSED cyanocitta cristata          blue jay                           suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   5 countries
+   SUPPRESSED cyanopica cyanus             asian azure-winged magpie          suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   8 countries
+   SUPPRESSED pyrrhocorax graculus         yellow-billed chough               suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  43 countries
+   SUPPRESSED urocissa erythroryncha       red-billed blue magpie             suppressed: not in base list                 | alien in  2 countries, allowed in  1 | allow list of label:  18 countries
+   SUPPRESSED agelaius phoeniceus          red-winged blackbird               suppressed: manual block (also absent from base) | alien in  1 countries, allowed in  0 | allow list of label:   9 countries
+   SUPPRESSED euphagus carolinus           rusty blackbird                    suppressed: manual block (also absent from base) | alien in  1 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED quiscalus quiscula           common grackle                     suppressed: manual block (also absent from base) | alien in  2 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED garrulax pectoralis          greater necklaced laughingthrush   suppressed: manual block (also absent from base) | alien in  1 countries, allowed in  0 | allow list of label:  11 countries
+   SUPPRESSED leiothrix argentauris        silver-eared leiothrix             suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  12 countries
+   SUPPRESSED trochalopteron milnei        red-tailed laughingthrush          suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED entomyzon cyanotis           blue-faced honeyeater              suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED copsychus saularis           oriental magpie-robin              suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  21 countries
+   SUPPRESSED cinnyris osea                palestine sunbird                  suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  12 countries
+   SUPPRESSED aimophila ruficeps           rufous-crowned sparrow             suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   2 countries
+   SUPPRESSED pipilo maculatus             spotted towhee                     suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED zonotrichia capensis         rufous-collared sparrow            suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  22 countries
+   SUPPRESSED acridotheres tristis         common myna                        suppressed: not in base list                 | alien in 46 countries, allowed in 26 | allow list of label:  55 countries
+   SUPPRESSED lamprotornis chalybaeus      greater blue-eared starling        suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  34 countries
+   SUPPRESSED lamprotornis superbus        superb starling                    suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   8 countries
+   SUPPRESSED turdus dissimilis            black-breasted thrush              suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   7 countries
+   SUPPRESSED zosterops lateralis          silvereye                          suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED bubulcus ibis                cattle egret                       suppressed: not in base list                 | alien in 18 countries, allowed in 15 | allow list of label: 150 countries
+   SUPPRESSED eudocimus albus              white ibis                         suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  19 countries
+   SUPPRESSED theristicus caudatus         buff-necked ibis                   suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  11 countries
+   SUPPRESSED threskiornis moluccus        australian ibis                    suppressed: manual block (base allowed)      | alien in  1 countries, allowed in  0 | allow list of label: 249 countries
+   SUPPRESSED dryocopus martius            black woodpecker                   suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  49 countries
+   SUPPRESSED ramphastos toco              toco toucan                        suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   9 countries
+   SUPPRESSED ramphastos vitellinus        channel-billed toucan              suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  10 countries
+   SUPPRESSED cacatua galerita             sulphur-crested cockatoo           suppressed: not in base list                 | alien in  7 countries, allowed in  2 | allow list of label:   6 countries
+   SUPPRESSED eolophus roseicapilla        galah                              suppressed: not in base list                 | alien in  4 countries, allowed in  3 | allow list of label:  12 countries
+   SUPPRESSED nymphicus hollandicus        cockatiel                          suppressed: not in base list                 | alien in 10 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED amazona oratrix              yellow-headed amazon               suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   5 countries
+   SUPPRESSED barnardius zonarius          australian ringneck                suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED melopsittacus undulatus      budgerigar                         suppressed: not in base list                 | alien in 17 countries, allowed in  1 | allow list of label:   2 countries
+   SUPPRESSED neophema pulchella           turquoise parrot                   suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED platycercus adscitus         pale-headed rosella                suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED platycercus elegans          crimson rosella                    suppressed: not in base list                 | alien in  5 countries, allowed in  2 | allow list of label:   2 countries
+   SUPPRESSED platycercus eximius          eastern rosella                    suppressed: not in base list                 | alien in  6 countries, allowed in  1 | allow list of label:   3 countries
+   SUPPRESSED platycercus icterotis        western rosella                    suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED bubo bubo                    eagle owl                          suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  71 countries | INVASIVE
+   SUPPRESSED bubo virginianus             great horned owl                   suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  22 countries
+   SUPPRESSED megascops asio               eastern screech-owl                suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED struthio camelus             common ostrich                     suppressed: not in base list                 | alien in  7 countries, allowed in  0 | allow list of label:  31 countries
+   SUPPRESSED rhynchotus rufescens         red-winged tinamou                 suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   7 countries
+   SUPPRESSED cervus nippon                sika deer                          suppressed: not in base list                 | alien in 25 countries, allowed in  5 | allow list of label:   8 countries | INVASIVE
+   SUPPRESSED muntiacus reevesi            reeves' muntjac                    suppressed: manual block (base allowed)      | alien in  8 countries, allowed in  0 | allow list of label:   6 countries | INVASIVE
+   SUPPRESSED odocoileus hemionus          mule deer                          suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED rangifer tarandus            reindeer                           suppressed: not in base list                 | alien in  5 countries, allowed in  1 | allow list of label:  10 countries
+   SUPPRESSED nyctereutes procyonoides     raccoon dog                        suppressed: not in base list                 | alien in 30 countries, allowed in  7 | allow list of label:  20 countries
+   SUPPRESSED prionailurus bengalensis     leopard cat                        suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  27 countries
+   SUPPRESSED mephitis mephitis            striped skunk                      suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED neovison vison               american mink                      suppressed: not in base list                 | alien in 35 countries, allowed in  0 | allow list of label:   2 countries | INVASIVE
+   SUPPRESSED nasua nasua                  south american coati               suppressed: not in base list                 | alien in  6 countries, allowed in  2 | allow list of label:  14 countries
+   SUPPRESSED procyon lotor                northern raccoon                   suppressed: not in base list                 | alien in 27 countries, allowed in  5 | allow list of label:  16 countries
+   SUPPRESSED macropus rufogriseus         red-necked wallaby                 suppressed: manual block (base allowed)      | alien in  6 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED hydrochoerus hydrochaeris    capybara                           suppressed: not in base list                 | alien in  6 countries, allowed in  0 | allow list of label:  12 countries
+   SUPPRESSED eliomys quercinus            garden dormouse                    suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  30 countries
+   SUPPRESSED glis glis                    edible dormouse                    suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  39 countries | INVASIVE
+   SUPPRESSED cynomys ludovicianus         arizona black-tailed prairie dog   suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED eutamias sibiricus           siberian chipmunk                  suppressed: not in base list                 | alien in 11 countries, allowed in  1 | allow list of label:   8 countries
+   SUPPRESSED tamias striatus              eastern chipmunk                   suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   2 countries
+-- DEU
+   allowed    alopochen aegyptiaca         egyptian goose                     allowed: base                                | alien in 25 countries, allowed in  6 | allow list of label:  51 countries
+   allowed    mareca americana             american wigeon                    allowed: base                                | alien in  3 countries, allowed in  3 | allow list of label:  74 countries
+   allowed    spatula discors              blue-winged teal                   allowed: base                                | alien in  3 countries, allowed in  3 | allow list of label:  80 countries
+   allowed    spatula rhynchotis           australian shoveler                allowed: base                                | alien in  3 countries, allowed in  3 | allow list of label:  11 countries
+   allowed    spilopelia senegalensis      laughing dove                      allowed: base                                | alien in 10 countries, allowed in  9 | allow list of label:  99 countries
+   allowed    ovis aries                   domestic sheep                     allowed: base                                | alien in 45 countries, allowed in 45 | allow list of label: 249 countries
+   allowed    nyctereutes procyonoides     raccoon dog                        allowed: base                                | alien in 30 countries, allowed in  7 | allow list of label:  20 countries
+   allowed    procyon lotor                northern raccoon                   allowed: base                                | alien in 27 countries, allowed in  5 | allow list of label:  16 countries
+   allowed    myocastor coypus             nutria                             allowed: base                                | alien in 52 countries, allowed in  2 | allow list of label:   8 countries
+   SUPPRESSED aix sponsa                   wood duck                          suppressed: not in base list                 | alien in 16 countries, allowed in  0 | allow list of label:  12 countries
+   SUPPRESSED anas castanea                chestnut teal                      suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED anas superciliosa            pacific black duck                 suppressed: not in base list                 | alien in  4 countries, allowed in  1 | allow list of label:  16 countries
+   SUPPRESSED aythya collaris              ring-necked duck                   suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:  22 countries
+   SUPPRESSED branta canadensis            canada goose                       suppressed: not in base list                 | alien in 31 countries, allowed in  2 | allow list of label:  15 countries
+   SUPPRESSED bucephala albeola            bufflehead                         suppressed: not in base list                 | alien in  5 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED cairina moschata             muscovy duck                       suppressed: not in base list                 | alien in 16 countries, allowed in  1 | allow list of label:  22 countries
+   SUPPRESSED chenonetta jubata            maned duck                         suppressed: not in base list                 | alien in  5 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED cygnus atratus               black swan                         suppressed: not in base list                 | alien in 23 countries, allowed in  1 | allow list of label:   3 countries
+   SUPPRESSED dendrocygna autumnalis       black-bellied whistling-duck       suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:  36 countries
+   SUPPRESSED lophodytes cucullatus        hooded merganser                   suppressed: not in base list                 | alien in  6 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED tadorna tadornoides          australian shelduck                suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED vanellus miles               masked lapwing                     suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED geopelia cuneata             diamond dove                       suppressed: not in base list                 | alien in  7 countries, allowed in  1 | allow list of label:   2 countries
+   SUPPRESSED numida meleagris             helmeted guineafowl                suppressed: manual block (base allowed)      | alien in 15 countries, allowed in  3 | allow list of label: 249 countries
+   SUPPRESSED balearica regulorum          grey crowned-crane                 suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:  17 countries
+   SUPPRESSED porphyrio porphyrio          purple swamphen                    suppressed: not in base list                 | alien in  7 countries, allowed in  2 | allow list of label:  77 countries
+   SUPPRESSED cardinalis cardinalis        northern cardinal                  suppressed: not in base list                 | alien in  4 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED sialia sialis                eastern bluebird                   suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   8 countries
+   SUPPRESSED bubulcus ibis                cattle egret                       suppressed: not in base list                 | alien in 18 countries, allowed in 15 | allow list of label: 150 countries
+   SUPPRESSED melanerpes carolinus         red-bellied woodpecker             suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   2 countries
+   SUPPRESSED cervus nippon                sika deer                          suppressed: not in base list                 | alien in 25 countries, allowed in  5 | allow list of label:   8 countries
+   SUPPRESSED neovison vison               american mink                      suppressed: not in base list                 | alien in 35 countries, allowed in  0 | allow list of label:   2 countries
+   SUPPRESSED castor canadensis            american beaver                    suppressed: not in base list                 | alien in 11 countries, allowed in  1 | allow list of label:   5 countries
+   SUPPRESSED ondatra zibethicus           muskrat                            suppressed: not in base list                 | alien in 44 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED eutamias sibiricus           siberian chipmunk                  suppressed: not in base list                 | alien in 11 countries, allowed in  1 | allow list of label:   8 countries
+-- FRA
+   allowed    alopochen aegyptiaca         egyptian goose                     allowed: base                                | alien in 25 countries, allowed in  6 | allow list of label:  51 countries
+   allowed    spatula discors              blue-winged teal                   allowed: base                                | alien in  3 countries, allowed in  3 | allow list of label:  80 countries
+   allowed    streptopelia decaocto        collared dove                      allowed: base                                | alien in 29 countries, allowed in  9 | allow list of label:  80 countries
+   allowed    phasianus colchicus          ring-necked pheasant               allowed: base                                | alien in 38 countries, allowed in 31 | allow list of label:  73 countries
+   allowed    bubulcus ibis                cattle egret                       allowed: base                                | alien in 18 countries, allowed in 15 | allow list of label: 150 countries
+   allowed    bos taurus                   domestic cattle                    allowed: base                                | alien in 40 countries, allowed in 40 | allow list of label: 249 countries
+   allowed    ovis aries                   domestic sheep                     allowed: base                                | alien in 45 countries, allowed in 45 | allow list of label: 249 countries
+   allowed    dama dama                    common fallow deer                 allowed: base                                | alien in 32 countries, allowed in 24 | allow list of label:  42 countries
+   allowed    sus scrofa                   wild boar                          allowed: base                                | alien in 52 countries, allowed in 16 | allow list of label:  98 countries
+   allowed    canis lupus                  grey wolf                          allowed: base                                | alien in 20 countries, allowed in  3 | allow list of label:  76 countries
+   allowed    felis catus                  domestic cat                       allowed: base                                | alien in 55 countries, allowed in 55 | allow list of label: 249 countries
+   allowed    equus asinus                 domestic donkey                    allowed: base                                | alien in 24 countries, allowed in 24 | allow list of label: 249 countries
+   allowed    equus caballus               domestic horse                     allowed: base                                | alien in 22 countries, allowed in 22 | allow list of label: 249 countries
+   allowed    rattus norvegicus            brown rat                          allowed: base and fix                        | alien in 90 countries, allowed in 90 | allow list of label: 249 countries
+   SUPPRESSED branta canadensis            canada goose                       suppressed: not in base list                 | alien in 31 countries, allowed in  2 | allow list of label:  15 countries
+   SUPPRESSED cairina moschata             muscovy duck                       suppressed: not in base list                 | alien in 16 countries, allowed in  1 | allow list of label:  22 countries
+   SUPPRESSED cygnus atratus               black swan                         suppressed: not in base list                 | alien in 23 countries, allowed in  1 | allow list of label:   3 countries
+   SUPPRESSED callipepla californica       california quail                   suppressed: not in base list                 | alien in 13 countries, allowed in  5 | allow list of label:   9 countries
+   SUPPRESSED colinus virginianus          northern bobwhite                  suppressed: not in base list                 | alien in  9 countries, allowed in  1 | allow list of label:  10 countries
+   SUPPRESSED alectoris chukar             chukar                             suppressed: not in base list                 | alien in 12 countries, allowed in  5 | allow list of label:  36 countries
+   SUPPRESSED gallus gallus                red junglefowl                     suppressed: not in base list                 | alien in 21 countries, allowed in  7 | allow list of label:  30 countries
+   SUPPRESSED pavo cristatus               indian peafowl                     suppressed: not in base list                 | alien in 17 countries, allowed in  2 | allow list of label:  12 countries
+   SUPPRESSED syrmaticus reevesii          reeves's pheasant                  suppressed: not in base list                 | alien in  7 countries, allowed in  1 | allow list of label:   3 countries
+   SUPPRESSED acridotheres tristis         common myna                        suppressed: not in base list                 | alien in 46 countries, allowed in 26 | allow list of label:  55 countries
+   SUPPRESSED nymphicus hollandicus        cockatiel                          suppressed: not in base list                 | alien in 10 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED melopsittacus undulatus      budgerigar                         suppressed: not in base list                 | alien in 17 countries, allowed in  1 | allow list of label:   2 countries
+   SUPPRESSED cervus nippon                sika deer                          suppressed: not in base list                 | alien in 25 countries, allowed in  5 | allow list of label:   8 countries
+   SUPPRESSED muntiacus reevesi            reeves' muntjac                    suppressed: manual block (also absent from base) | alien in  8 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED nyctereutes procyonoides     raccoon dog                        suppressed: not in base list                 | alien in 30 countries, allowed in  7 | allow list of label:  20 countries
+   SUPPRESSED neovison vison               american mink                      suppressed: not in base list                 | alien in 35 countries, allowed in  0 | allow list of label:   2 countries
+   SUPPRESSED procyon lotor                northern raccoon                   suppressed: not in base list                 | alien in 27 countries, allowed in  5 | allow list of label:  16 countries
+   SUPPRESSED macropus rufogriseus         red-necked wallaby                 suppressed: manual block (base allowed)      | alien in  6 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED lepus corsicanus             corsican hare                      suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   1 countries
+   SUPPRESSED lepus granatensis            granada hare                       suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   3 countries
+   SUPPRESSED ondatra zibethicus           muskrat                            suppressed: not in base list                 | alien in 44 countries, allowed in  0 | allow list of label:   4 countries
+   SUPPRESSED myocastor coypus             nutria                             suppressed: not in base list                 | alien in 52 countries, allowed in  2 | allow list of label:   8 countries | INVASIVE
+   SUPPRESSED callosciurus erythraeus      pallas's squirrel                  suppressed: manual block (also absent from base) | alien in  8 countries, allowed in  1 | allow list of label:  13 countries
+   SUPPRESSED eutamias sibiricus           siberian chipmunk                  suppressed: not in base list                 | alien in 11 countries, allowed in  1 | allow list of label:   8 countries
+   SUPPRESSED sciurus carolinensis         eastern gray squirrel              suppressed: not in base list                 | alien in 11 countries, allowed in  2 | allow list of label:   4 countries
+-- ZAF
+   allowed    cygnus olor                  mute swan                          allowed: base                                | alien in 19 countries, allowed in 12 | allow list of label:  50 countries
+   allowed    columba livia                rock dove                          allowed: base                                | alien in 88 countries, allowed in 67 | allow list of label: 179 countries
+   allowed    numida meleagris             helmeted guineafowl                allowed: base                                | alien in 15 countries, allowed in  3 | allow list of label: 249 countries
+   allowed    passer domesticus            house sparrow                      allowed: base                                | alien in 55 countries, allowed in 38 | allow list of label: 149 countries
+   allowed    acridotheres tristis         common myna                        allowed: base                                | alien in 46 countries, allowed in 26 | allow list of label:  55 countries
+   allowed    sturnus vulgaris             common starling                    allowed: base                                | alien in 15 countries, allowed in 10 | allow list of label: 103 countries
+   allowed    aepyceros melampus           impala                             allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:  15 countries
+   allowed    bos taurus                   domestic cattle                    allowed: base                                | alien in 40 countries, allowed in 40 | allow list of label: 249 countries | INVASIVE
+   allowed    hippotragus equinus          roan antelope                      allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:  30 countries
+   allowed    kobus ellipsiprymnus         waterbuck                          allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:  38 countries
+   allowed    ovis aries                   domestic sheep                     allowed: base                                | alien in 45 countries, allowed in 45 | allow list of label: 249 countries
+   allowed    tragelaphus oryx             common eland                       allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:  17 countries
+   allowed    dama dama                    common fallow deer                 allowed: base                                | alien in 32 countries, allowed in 24 | allow list of label:  42 countries
+   allowed    felis catus                  domestic cat                       allowed: base                                | alien in 55 countries, allowed in 55 | allow list of label: 249 countries
+   allowed    equus asinus                 domestic donkey                    allowed: base                                | alien in 24 countries, allowed in 24 | allow list of label: 249 countries
+   allowed    equus caballus               domestic horse                     allowed: base                                | alien in 22 countries, allowed in 22 | allow list of label: 249 countries
+   allowed    diceros bicornis             black rhinoceros                   allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:  17 countries
+   allowed    mus musculus                 house mouse                        allowed: base                                | alien in 79 countries, allowed in 40 | allow list of label: 136 countries | INVASIVE
+   allowed    rattus norvegicus            brown rat                          allowed: manual fix                          | alien in 90 countries, allowed in 90 | allow list of label: 249 countries
+   allowed    rattus rattus                house rat                          allowed: base                                | alien in 94 countries, allowed in 46 | allow list of label: 116 countries
+   SUPPRESSED anas platyrhynchos           mallard                            suppressed: not in base list                 | alien in 12 countries, allowed in  3 | allow list of label:  98 countries
+   SUPPRESSED alectoris chukar             chukar                             suppressed: not in base list                 | alien in 12 countries, allowed in  5 | allow list of label:  36 countries
+   SUPPRESSED gallus gallus                red junglefowl                     suppressed: not in base list                 | alien in 21 countries, allowed in  7 | allow list of label:  30 countries
+   SUPPRESSED pavo cristatus               indian peafowl                     suppressed: not in base list                 | alien in 17 countries, allowed in  2 | allow list of label:  12 countries
+   SUPPRESSED carduelis carduelis          goldfinch                          suppressed: not in base list                 | alien in  8 countries, allowed in  4 | allow list of label:  80 countries
+   SUPPRESSED fringilla coelebs            common chaffinch                   suppressed: not in base list                 | alien in  3 countries, allowed in  1 | allow list of label:  75 countries
+   SUPPRESSED boselaphus tragocamelus      nilgai                             suppressed: not in base list                 | alien in  3 countries, allowed in  1 | allow list of label:   4 countries
+   SUPPRESSED kobus vardonii               puku                               suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   7 countries
+   SUPPRESSED madoqua kirkii               kirk's dik-dik                     suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   2 countries
+   SUPPRESSED tragelaphus eurycerus        bongo                              suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  15 countries
+   SUPPRESSED tragelaphus imberbis         lesser kudu                        suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED tragelaphus spekii           sitatunga                          suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  23 countries
+   SUPPRESSED axis axis                    chital                             suppressed: not in base list                 | alien in 12 countries, allowed in  1 | allow list of label:   6 countries
+   SUPPRESSED cervus elaphus               red deer                           suppressed: not in base list                 | alien in 13 countries, allowed in  5 | allow list of label:  58 countries
+   SUPPRESSED cervus nippon                sika deer                          suppressed: not in base list                 | alien in 25 countries, allowed in  5 | allow list of label:   8 countries
+   SUPPRESSED rusa unicolor                sambar                             suppressed: not in base list                 | alien in  5 countries, allowed in  1 | allow list of label:  20 countries
+   SUPPRESSED sus scrofa                   wild boar                          suppressed: not in base list                 | alien in 52 countries, allowed in 16 | allow list of label:  98 countries
+   SUPPRESSED oryctolagus cuniculus        european rabbit                    suppressed: not in base list                 | alien in 57 countries, allowed in 24 | allow list of label:  39 countries
+   SUPPRESSED erythrocebus patas           patas monkey                       suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  24 countries
+   SUPPRESSED hydrochoerus hydrochaeris    capybara                           suppressed: not in base list                 | alien in  6 countries, allowed in  0 | allow list of label:  12 countries
+   SUPPRESSED rattus tanezumi              oriental house rat                 suppressed: not in base list                 | alien in  5 countries, allowed in  1 | allow list of label:  26 countries
+   SUPPRESSED myocastor coypus             nutria                             suppressed: not in base list                 | alien in 52 countries, allowed in  2 | allow list of label:   8 countries
+   SUPPRESSED sciurus carolinensis         eastern gray squirrel              suppressed: not in base list                 | alien in 11 countries, allowed in  2 | allow list of label:   4 countries
+-- BRA
+   allowed    columba livia                rock dove                          allowed: base                                | alien in 88 countries, allowed in 67 | allow list of label: 179 countries
+   allowed    passer domesticus            house sparrow                      allowed: base                                | alien in 55 countries, allowed in 38 | allow list of label: 149 countries | INVASIVE
+   allowed    bubulcus ibis                cattle egret                       allowed: base                                | alien in 18 countries, allowed in 15 | allow list of label: 150 countries
+   allowed    bos taurus                   domestic cattle                    allowed: base                                | alien in 40 countries, allowed in 40 | allow list of label: 249 countries
+   allowed    bubalus bubalis              domestic water buffalo             allowed: base                                | alien in  8 countries, allowed in  6 | allow list of label:  35 countries | INVASIVE
+   allowed    ovis aries                   domestic sheep                     allowed: base                                | alien in 45 countries, allowed in 45 | allow list of label: 249 countries
+   allowed    sus scrofa                   wild boar                          allowed: base                                | alien in 52 countries, allowed in 16 | allow list of label:  98 countries | INVASIVE
+   allowed    canis lupus                  grey wolf                          allowed: base                                | alien in 20 countries, allowed in  3 | allow list of label:  76 countries | INVASIVE
+   allowed    felis catus                  domestic cat                       allowed: base                                | alien in 55 countries, allowed in 55 | allow list of label: 249 countries | INVASIVE
+   allowed    nasua nasua                  south american coati               allowed: base                                | alien in  6 countries, allowed in  2 | allow list of label:  14 countries
+   allowed    lepus europaeus              european hare                      allowed: base                                | alien in 16 countries, allowed in  4 | allow list of label:  59 countries | INVASIVE
+   allowed    equus asinus                 domestic donkey                    allowed: base                                | alien in 24 countries, allowed in 24 | allow list of label: 249 countries
+   allowed    callithrix jacchus           common marmoset                    allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   2 countries | INVASIVE
+   allowed    saimiri sciureus             common squirrel monkey             allowed: base                                | alien in  3 countries, allowed in  2 | allow list of label:   9 countries | INVASIVE
+   allowed    rattus norvegicus            brown rat                          allowed: manual fix                          | alien in 90 countries, allowed in 90 | allow list of label: 249 countries | INVASIVE
+   SUPPRESSED anas platyrhynchos           mallard                            suppressed: not in base list                 | alien in 12 countries, allowed in  3 | allow list of label:  98 countries
+   SUPPRESSED axis axis                    chital                             suppressed: not in base list                 | alien in 12 countries, allowed in  1 | allow list of label:   6 countries | INVASIVE
+   SUPPRESSED mustela putorius             western polecat                    suppressed: not in base list                 | alien in  4 countries, allowed in  2 | allow list of label:  47 countries | INVASIVE
+   SUPPRESSED oryctolagus cuniculus        european rabbit                    suppressed: not in base list                 | alien in 57 countries, allowed in 24 | allow list of label:  39 countries | INVASIVE
+   SUPPRESSED macaca fascicularis          common long-tailed macaque         suppressed: not in base list                 | alien in  8 countries, allowed in  1 | allow list of label:  13 countries
+   SUPPRESSED mus musculus                 house mouse                        suppressed: not in base list                 | alien in 79 countries, allowed in 40 | allow list of label: 136 countries | INVASIVE
+   SUPPRESSED rattus rattus                house rat                          suppressed: not in base list                 | alien in 94 countries, allowed in 46 | allow list of label: 116 countries | INVASIVE
+-- MEX
+   allowed    columba livia                rock dove                          allowed: base                                | alien in 88 countries, allowed in 67 | allow list of label: 179 countries | INVASIVE
+   allowed    spilopelia chinensis         eastern spotted dove               allowed: base                                | alien in  6 countries, allowed in  4 | allow list of label:  34 countries | INVASIVE
+   allowed    phasianus colchicus          ring-necked pheasant               allowed: base                                | alien in 38 countries, allowed in 31 | allow list of label:  73 countries | INVASIVE
+   allowed    passer domesticus            house sparrow                      allowed: base                                | alien in 55 countries, allowed in 38 | allow list of label: 149 countries | INVASIVE
+   allowed    sturnus vulgaris             common starling                    allowed: base                                | alien in 15 countries, allowed in 10 | allow list of label: 103 countries | INVASIVE
+   allowed    bubulcus ibis                cattle egret                       allowed: base                                | alien in 18 countries, allowed in 15 | allow list of label: 150 countries | INVASIVE
+   allowed    bos taurus                   domestic cattle                    allowed: base                                | alien in 40 countries, allowed in 40 | allow list of label: 249 countries
+   allowed    ovis aries                   domestic sheep                     allowed: base                                | alien in 45 countries, allowed in 45 | allow list of label: 249 countries | INVASIVE
+   allowed    equus asinus                 domestic donkey                    allowed: base                                | alien in 24 countries, allowed in 24 | allow list of label: 249 countries | INVASIVE
+   allowed    equus caballus               domestic horse                     allowed: base                                | alien in 22 countries, allowed in 22 | allow list of label: 249 countries | INVASIVE
+   allowed    rattus norvegicus            brown rat                          allowed: manual fix                          | alien in 90 countries, allowed in 90 | allow list of label: 249 countries | INVASIVE
+   SUPPRESSED streptopelia decaocto        collared dove                      suppressed: not in base list                 | alien in 29 countries, allowed in  9 | allow list of label:  80 countries | INVASIVE
+   SUPPRESSED molothrus bonariensis        shiny cowbird                      suppressed: not in base list                 | alien in  8 countries, allowed in  7 | allow list of label:  30 countries | INVASIVE
+   SUPPRESSED capra ibex                   alpine ibex                        suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:   6 countries
+   SUPPRESSED capra nubiana                nubian ibex                        suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:   9 countries
+   SUPPRESSED axis axis                    chital                             suppressed: not in base list                 | alien in 12 countries, allowed in  1 | allow list of label:   6 countries | INVASIVE
+   SUPPRESSED cervus elaphus               red deer                           suppressed: not in base list                 | alien in 13 countries, allowed in  5 | allow list of label:  58 countries | INVASIVE
+   SUPPRESSED sus scrofa                   wild boar                          suppressed: not in base list                 | alien in 52 countries, allowed in 16 | allow list of label:  98 countries | INVASIVE
+   SUPPRESSED felis silvestris             wild cat                           suppressed: not in base list                 | alien in  9 countries, allowed in  4 | allow list of label: 115 countries | INVASIVE
+   SUPPRESSED oryctolagus cuniculus        european rabbit                    suppressed: not in base list                 | alien in 57 countries, allowed in 24 | allow list of label:  39 countries | INVASIVE
+   SUPPRESSED mus musculus                 house mouse                        suppressed: not in base list                 | alien in 79 countries, allowed in 40 | allow list of label: 136 countries | INVASIVE
+   SUPPRESSED rattus rattus                house rat                          suppressed: not in base list                 | alien in 94 countries, allowed in 46 | allow list of label: 116 countries | INVASIVE
+   SUPPRESSED myocastor coypus             nutria                             suppressed: not in base list                 | alien in 52 countries, allowed in  2 | allow list of label:   8 countries | INVASIVE
+   SUPPRESSED sciurus carolinensis         eastern gray squirrel              suppressed: not in base list                 | alien in 11 countries, allowed in  2 | allow list of label:   4 countries | INVASIVE
+-- USA
+   allowed    cairina moschata             muscovy duck                       allowed: base                                | alien in 16 countries, allowed in  1 | allow list of label:  22 countries
+   allowed    cygnus olor                  mute swan                          allowed: base                                | alien in 19 countries, allowed in 12 | allow list of label:  50 countries | INVASIVE
+   allowed    columba livia                rock dove                          allowed: base                                | alien in 88 countries, allowed in 67 | allow list of label: 179 countries
+   allowed    spilopelia chinensis         eastern spotted dove               allowed: base                                | alien in  6 countries, allowed in  4 | allow list of label:  34 countries
+   allowed    streptopelia decaocto        collared dove                      allowed: base                                | alien in 29 countries, allowed in  9 | allow list of label:  80 countries | INVASIVE
+   allowed    alectoris chukar             chukar                             allowed: manual fix                          | alien in 12 countries, allowed in  5 | allow list of label:  36 countries
+   allowed    perdix perdix                grey partridge                     allowed: base                                | alien in  3 countries, allowed in  2 | allow list of label:  53 countries
+   allowed    phasianus colchicus          ring-necked pheasant               allowed: base                                | alien in 38 countries, allowed in 31 | allow list of label:  73 countries
+   allowed    porphyrio porphyrio          purple swamphen                    allowed: base                                | alien in  7 countries, allowed in  2 | allow list of label:  77 countries
+   allowed    passer domesticus            house sparrow                      allowed: base                                | alien in 55 countries, allowed in 38 | allow list of label: 149 countries
+   allowed    acridotheres tristis         common myna                        allowed: base                                | alien in 46 countries, allowed in 26 | allow list of label:  55 countries
+   allowed    sturnus vulgaris             common starling                    allowed: base                                | alien in 15 countries, allowed in 10 | allow list of label: 103 countries
+   allowed    melopsittacus undulatus      budgerigar                         allowed: base                                | alien in 17 countries, allowed in  1 | allow list of label:   2 countries
+   allowed    bos taurus                   domestic cattle                    allowed: base                                | alien in 40 countries, allowed in 40 | allow list of label: 249 countries
+   allowed    boselaphus tragocamelus      nilgai                             allowed: base                                | alien in  3 countries, allowed in  1 | allow list of label:   4 countries
+   allowed    oryx gazella                 gemsbok                            allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   7 countries
+   allowed    axis axis                    chital                             allowed: base                                | alien in 12 countries, allowed in  1 | allow list of label:   6 countries
+   allowed    cervus nippon                sika deer                          allowed: base and fix                        | alien in 25 countries, allowed in  5 | allow list of label:   8 countries
+   allowed    sus scrofa                   wild boar                          allowed: base                                | alien in 52 countries, allowed in 16 | allow list of label:  98 countries
+   allowed    felis catus                  domestic cat                       allowed: base                                | alien in 55 countries, allowed in 55 | allow list of label: 249 countries
+   allowed    lepus europaeus              european hare                      allowed: base                                | alien in 16 countries, allowed in  4 | allow list of label:  59 countries
+   allowed    equus asinus                 domestic donkey                    allowed: base                                | alien in 24 countries, allowed in 24 | allow list of label: 249 countries
+   allowed    equus caballus               domestic horse                     allowed: base                                | alien in 22 countries, allowed in 22 | allow list of label: 249 countries | INVASIVE
+   allowed    saimiri sciureus             common squirrel monkey             allowed: manual fix                          | alien in  3 countries, allowed in  2 | allow list of label:   9 countries
+   allowed    macaca mulatta               rhesus monkey                      allowed: base                                | alien in  5 countries, allowed in  2 | allow list of label:  16 countries | INVASIVE
+   allowed    mus musculus                 house mouse                        allowed: base and fix                        | alien in 79 countries, allowed in 40 | allow list of label: 136 countries | INVASIVE
+   allowed    rattus norvegicus            brown rat                          allowed: base and fix                        | alien in 90 countries, allowed in 90 | allow list of label: 249 countries | INVASIVE
+   allowed    rattus rattus                house rat                          allowed: base                                | alien in 94 countries, allowed in 46 | allow list of label: 116 countries | INVASIVE
+   allowed    myocastor coypus             nutria                             allowed: base                                | alien in 52 countries, allowed in  2 | allow list of label:   8 countries | INVASIVE
+   allowed    sciurus aureogaster          mexican gray squirrel              allowed: base                                | alien in  1 countries, allowed in  1 | allow list of label:   3 countries
+   SUPPRESSED alopochen aegyptiaca         egyptian goose                     suppressed: not in base list                 | alien in 25 countries, allowed in  6 | allow list of label:  51 countries
+   SUPPRESSED amazona oratrix              yellow-headed amazon               suppressed: not in base list                 | alien in  2 countries, allowed in  0 | allow list of label:   5 countries
+   SUPPRESSED tragelaphus strepsiceros     greater kudu                       suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  20 countries
+   SUPPRESSED dama dama                    common fallow deer                 suppressed: not in base list                 | alien in 32 countries, allowed in 24 | allow list of label:  42 countries
+   SUPPRESSED rusa unicolor                sambar                             suppressed: not in base list                 | alien in  5 countries, allowed in  1 | allow list of label:  20 countries
+   SUPPRESSED phacochoerus africanus       common warthog                     suppressed: not in base list                 | alien in  1 countries, allowed in  0 | allow list of label:  38 countries | INVASIVE
+   SUPPRESSED oryctolagus cuniculus        european rabbit                    suppressed: not in base list                 | alien in 57 countries, allowed in 24 | allow list of label:  39 countries | INVASIVE
+   SUPPRESSED hydrochoerus hydrochaeris    capybara                           suppressed: not in base list                 | alien in  6 countries, allowed in  0 | allow list of label:  12 countries
+   SUPPRESSED dasyprocta leporina          red-rumped agouti                  suppressed: not in base list                 | alien in  3 countries, allowed in  0 | allow list of label:   7 countries
+-- CAN
+   allowed    cygnus olor                  mute swan                          allowed: base                                | alien in 19 countries, allowed in 12 | allow list of label:  50 countries
+   allowed    columba livia                rock dove                          allowed: base                                | alien in 88 countries, allowed in 67 | allow list of label: 179 countries
+   allowed    streptopelia decaocto        collared dove                      allowed: manual fix                          | alien in 29 countries, allowed in  9 | allow list of label:  80 countries
+   allowed    callipepla californica       california quail                   allowed: base                                | alien in 13 countries, allowed in  5 | allow list of label:   9 countries
+   allowed    alectoris chukar             chukar                             allowed: base                                | alien in 12 countries, allowed in  5 | allow list of label:  36 countries
+   allowed    perdix perdix                grey partridge                     allowed: manual fix                          | alien in  3 countries, allowed in  2 | allow list of label:  53 countries
+   allowed    phasianus colchicus          ring-necked pheasant               allowed: base                                | alien in 38 countries, allowed in 31 | allow list of label:  73 countries
+   allowed    passer domesticus            house sparrow                      allowed: base                                | alien in 55 countries, allowed in 38 | allow list of label: 149 countries
+   allowed    sturnus vulgaris             common starling                    allowed: base                                | alien in 15 countries, allowed in 10 | allow list of label: 103 countries
+   allowed    sus scrofa                   wild boar                          allowed: base                                | alien in 52 countries, allowed in 16 | allow list of label:  98 countries
+   allowed    felis catus                  domestic cat                       allowed: base                                | alien in 55 countries, allowed in 55 | allow list of label: 249 countries
+   allowed    oryctolagus cuniculus        european rabbit                    allowed: manual fix                          | alien in 57 countries, allowed in 24 | allow list of label:  39 countries
+   allowed    equus caballus               domestic horse                     allowed: base                                | alien in 22 countries, allowed in 22 | allow list of label: 249 countries
+   allowed    mus musculus                 house mouse                        allowed: manual fix                          | alien in 79 countries, allowed in 40 | allow list of label: 136 countries
+   allowed    rattus norvegicus            brown rat                          allowed: manual fix                          | alien in 90 countries, allowed in 90 | allow list of label: 249 countries
+   allowed    rattus rattus                house rat                          allowed: manual fix                          | alien in 94 countries, allowed in 46 | allow list of label: 116 countries
+   SUPPRESSED dama dama                    common fallow deer                 suppressed: not in base list                 | alien in 32 countries, allowed in 24 | allow list of label:  42 countries
+   SUPPRESSED lepus europaeus              european hare                      suppressed: not in base list                 | alien in 16 countries, allowed in  4 | allow list of label:  59 countries
+-- LUX
+   allowed    alopochen aegyptiaca         egyptian goose                     allowed: base                                | alien in 25 countries, allowed in  6 | allow list of label:  51 countries
+   allowed    ovis aries                   domestic sheep                     allowed: base                                | alien in 45 countries, allowed in 45 | allow list of label: 249 countries
+   allowed    dama dama                    common fallow deer                 allowed: base                                | alien in 32 countries, allowed in 24 | allow list of label:  42 countries
+   SUPPRESSED branta canadensis            canada goose                       suppressed: not in base list                 | alien in 31 countries, allowed in  2 | allow list of label:  15 countries
+   SUPPRESSED cervus nippon                sika deer                          suppressed: not in base list                 | alien in 25 countries, allowed in  5 | allow list of label:   8 countries
+   SUPPRESSED procyon lotor                northern raccoon                   suppressed: not in base list                 | alien in 27 countries, allowed in  5 | allow list of label:  16 countries
+   SUPPRESSED castor canadensis            american beaver                    suppressed: not in base list                 | alien in 11 countries, allowed in  1 | allow list of label:   5 countries
+   SUPPRESSED ondatra zibethicus           muskrat                            suppressed: not in base list                 | alien in 44 countries, allowed in  0 | allow list of label:   4 countries
+==== 5. named Australian species (labels may differ from GRIIS names)
+   vulpes vulpes            red fox                    label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:98 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   oryctolagus cuniculus    European rabbit            label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:38 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   felis catus              cat                        label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:249 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   lepus europaeus          European hare              label:True  AUS pair:False AUS status of label:allowed    origin:allowed: base                  base allow n:59 | GRIIS AUS rows:None
+   camelus dromedarius      dromedary                  label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:50 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   bubalus bubalis          water buffalo              label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:35 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   sus scrofa               pig / wild boar            label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:98 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   acridotheres tristis     common myna                label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:55 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   sturnus vulgaris         common starling            label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:103 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   dama dama                fallow deer                label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:42 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   cervus elaphus           red deer                   label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:58 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   rusa unicolor            sambar                     label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:20 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   rusa timorensis          rusa deer                  label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:3 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   axis axis                chital                     label:True  AUS pair:True  AUS status of label:suppressed origin:suppressed: not in base list   base allow n:6 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   axis porcinus            hog deer                   label:False AUS pair:False AUS status of label:None       origin:None                           base allow n:None | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   capra hircus             goat                       label:False AUS pair:False AUS status of label:None       origin:None                           base allow n:None | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   equus caballus           horse                      label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:249 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   equus asinus             donkey                     label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:249 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   bos javanicus            banteng                    label:True  AUS pair:False AUS status of label:suppressed origin:suppressed: not in base list   base allow n:9 | GRIIS AUS rows:None
+   bos taurus               cattle                     label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:249 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'NULL')]
+   canis lupus              dog (GRIIS: Canis lupus)   label:True  AUS pair:False AUS status of label:suppressed origin:suppressed: not in base list   base allow n:76 | GRIIS AUS rows:[('SUBSPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   rattus rattus            black rat                  label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:115 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   rattus norvegicus        brown rat                  label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: manual fix            base allow n:68 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   mus musculus             house mouse                label:True  AUS pair:False AUS status of label:allowed    origin:allowed: base                  base allow n:135 | GRIIS AUS rows:[('SUBSPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   passer domesticus        house sparrow              label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:149 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'NULL')]
+   turdus merula            blackbird                  label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:84 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'NULL')]
+   anas platyrhynchos       mallard                    label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:98 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'NULL')]
+   columba livia            rock dove                  label:True  AUS pair:True  AUS status of label:allowed    origin:allowed: base                  base allow n:179 | GRIIS AUS rows:[('SPECIES', 'PRESENT', 'ALIEN', 'INVASIVE')]
+   mustela furo             ferret                     label:False AUS pair:False AUS status of label:None       origin:None                           base allow n:None | GRIIS AUS rows:None
+   mustela putorius         polecat/ferret             label:True  AUS pair:False AUS status of label:suppressed origin:suppressed: not in base list   base allow n:47 | GRIIS AUS rows:[('SUBSPECIES', 'PRESENT', 'ALIEN', 'NULL')]
+   domestic-form labels in AUS: {'mammalia;artiodactyla;suidae;sus;scrofa scrofa': 'allowed', 'mammalia;carnivora;canidae;canis;lupus dingo': 'allowed', 'mammalia;artiodactyla;bovidae;capra;aegagrus hircus': 'allowed', 'mammalia;artiodactyla;bovidae;bubalus;bubalis': 'allowed', 'mammalia;carnivora;felidae;felis;catus': 'allowed', 'mammalia;carnivora;canidae;canis;familiaris': 'allowed', 'mammalia;artiodactyla;camelidae;camelus;dromedarius': 'allowed'}
+==== 6. suppressed share vs training images (countries with >= 5 pairs)
+   all >=5                            n=113 Spearman(train images, share suppressed) = -0.141 | non-domestic share: -0.131 | base-only share: -0.217
+   >=5 and train images > 0           n= 51 Spearman(train images, share suppressed) = -0.109 | non-domestic share: -0.124 | base-only share: -0.121
+   >=10 pairs                         n= 69 Spearman(train images, share suppressed) = -0.086 | non-domestic share: -0.116 | base-only share: -0.141
+   >=10 pairs and train images > 0    n= 40 Spearman(train images, share suppressed) = -0.110 | non-domestic share: -0.119 | base-only share: -0.108
+   scipy not used: No module named 'scipy'
+   train images 0                countries  62 | pooled suppressed  405 /  676 = 59.9% | median country share 60.0% | countries: (many)
+   train images 1-99,999         countries  30 | pooled suppressed  438 /  695 = 63.0% | median country share 56.2% | countries: IRL:58 DOM:53 BEL:84 COL:74 POL:73 CRI:57 CHL:46 PRT:50 NLD:71 MEX:54 JOR:33 FSM:54 AUT:67 BIH:40 CHE:54 ROU:75 FRA:64 PLW:67 HUN:75 ARG:61 LVA:56 SWE:83 NOR:38 CZE:74 GRC:40 LTU:43 MKD:38 VEN:54 EST:47 RUS:20
+   train images 100,000-999,999  countries  16 | pooled suppressed  315 /  488 = 64.5% | median country share 60.0% | countries: PER:44 BOL:62 MYS:20 GBR:85 ECU:77 ISR:38 HRV:57 ITA:61 NZL:33 CHN:62 VNM:43 ESP:57 MDG:60 ZAF:54 DEU:74 SVN:71
+   train images >= 1,000,000     countries   5 | pooled suppressed   28 /  137 = 20.4% | median country share 23.1% | countries: USA:23 AUS:13 CAN:11 TZA:60 BRA:32
+   top 25 countries by train images (>=1 pair): iso3 images pairs suppressed share
+      USA  19394068   39    9  23.1%
+      AUS   5860915   53    7  13.2%
+      CAN   5187924   18    2  11.1%
+      TZA   1887957    5    3  60.0%
+      BRA   1753084   22    7  31.8%
+      PER    675812   23   10  43.5%
+      BOL    575397   16   10  62.5%
+      MYS    531677    5    1  20.0%
+      GBR    414535  130  110  84.6%
+      PHL    374237    3    1  33.3%
+      ECU    317371   48   37  77.1%
+      ISR    287638   13    5  38.5%
+      HRV    277621   14    8  57.1%
+      ITA    259788   33   20  60.6%
+      KEN    250054    2    1  50.0%
+      NZL    245143   51   17  33.3%
+      CHN    245126   13    8  61.5%
+      ZMB    244414    3    1  33.3%
+      VNM    237902    7    3  42.9%
+      RWA    219150    2    2 100.0%
+      ESP    165213   21   12  57.1%
+      MDG    163024    5    3  60.0%
+      CMR    152666    3    1  33.3%
+      PAN    144369    2    0   0.0%
+      UGA    137978    2    1  50.0%
+   20 lowest suppressed shares (>=5 pairs): KWT:0%(5;img 0) NAM:10%(10;img 0) CAN:11%(18;img 5187924) LKA:11%(9;img 0) AUS:13%(53;img 5860915) MYS:20%(5;img 531677) RUS:20%(40;img 13) SAU:20%(10;img 0) USA:23%(39;img 19394068) EGY:25%(12;img 0) IRQ:29%(7;img 0) BRA:32%(22;img 1753084) ALB:33%(6;img 0) BTN:33%(6;img 0) JOR:33%(6;img 31756) NZL:33%(51;img 245143) BHS:37%(19;img 0) IDN:38%(16;img 0) MKD:38%(8;img 1773) NOR:38%(8;img 7184)

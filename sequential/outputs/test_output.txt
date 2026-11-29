@@ -1,0 +1,52 @@
+PASS weight {a} 
+PASS weight {a,b} 
+PASS weight {} 
+PASS A alert reviewed 
+PASS A alert review time 
+PASS A alert inR (b is known in period 1 only because it was reviewed) 
+PASS A alert recall 
+PASS A alert delays 
+PASS A alert w30/w90 
+PASS A alert median delay 
+PASS A alert capture delay 
+PASS A alert coverage 
+PASS A2 period 0 review 
+PASS A2 inR (b is never registered before it is reviewed) 
+PASS A2 one of the tied pair 
+PASS A2 tie broken at random (both orders occur, roughly evenly) 
+PASS A3 reviewed 
+PASS A3 recall (b found late, c missed) 
+PASS A3 delay of b: first record day 2, reviewed at day 60 
+PASS A3 capture delay of b (reviewed sequence taken on day 35) 
+PASS A3 w30/w90 (denominator = both new classes) 
+PASS A3 coverage 3/4 and 1/3 -> 4/7 
+PASS B layered: one per stratum in every draw (b and c always found) 
+PASS B layered: the X sequence is chosen at random 
+PASS B layered k=2: two different strata 
+PASS B random: k=2 in every draw 
+PASS B random: inclusion probability about 1/2 each 
+PASS B2 inR: c unregistered in period 0, registered in period 1 
+PASS k: n=1, B=5% -> 1 (minimum) 
+PASS k: n=0 -> 0 
+PASS k: n=25, B=10% -> round(2.5)=2 (Python rounds half to even, as fix_analyze) 
+PASS k: n=35, B=10% -> round(3.5)=4 
+PASS k: n=3, B=100% -> 3 
+PASS carry: 10 -> 2 (credit .5), then 2 -> 1 (credit 0) 
+PASS carry: n=3, B=5% -> 0 
+PASS period index 
+PASS C all reviewed (n=1 per period) 
+PASS C review times 
+PASS C inR: a registered only after the first review 
+PASS C delays: a 30 d, b 10 d 
+PASS C carry at 5%: no review, recall 0 
+PASS D B=100%: all reviewed 
+PASS D inR with side event 
+PASS D inR without side event 
+PASS nested: the species label goes to the species candidate 
+PASS alone: a species candidate expands to its genus 
+PASS two species of different genera: both expand 
+PASS mass on register {A. platyrhynchos} 
+PASS mass on register {Anas, A. platyrhynchos, cat} 
+PASS boot constant 
+PASS boot skips NaN in the mean 
+ALL 51 CHECKS PASSED

@@ -1,0 +1,24 @@
+nkhotakota mask port vs rows: mismatches 0 max mass diff 0.0
+nkhotakota sites 68 base sites 47 target sites 0
+nkhotakota 5 alert recall 81.84 done 1 s
+nkhotakota 5 layered recall 71.11 done 2 s
+nkhotakota 5 random recall 70.21 done 2 s
+nkhotakota 5 smem recall 75.62 done 3 s
+nkhotakota 5 apool recall 29.46 done 3 s
+nkhotakota 5 rpool recall 18.73 done 3 s
+nkhotakota 5 {"alert": {"recall_orig": 81.84076086470527, "recall_mine": 81.84076086470527, "w30_orig": 66.8307820325968, "w30_mine": 66.8307820325968, "budget_orig": 28.50146914789422, "budget_mine": 28.50146914789422}, "layered": {"recall_orig": 71.32005907109162, "recall_mine": 71.1051390903558, "w30_orig": 50.73715713434112, "w30_mine": 50.1551914865613, "budget_orig": 28.50146914789422, "budget_mine": 28.50146914789422}, "random": {"recall_orig": 70.2623320467089, "recall_mine": 70.21280335883952, "w30_orig": 49.87812464818921, "w30_mine": 49.748223500474666, "budget_orig": 28.50146914789422, "budget_mine": 28.50146914789422}, "layered-random": {"orig": 1.0577270243827177, "orig_ci": [0.3092327664522384, 1.7858312677101815], "mine": 0.8923357315162881, "mine_ci": [0.18380020740628097, 1.5405165960228273]}, "alert-layered": {"orig": 10.520701793613643, "orig_ci": [7.662644281677476, 13.442312749444511], "mine": 10.735621774349449, "mine_ci": [7.71072136150066, 13.82516003916359]}, "n_sites_orig": 47}
+nkhotakota 10 alert recall 82.43 done 4 s
+nkhotakota 10 layered recall 71.33 done 11 s
+nkhotakota 10 random recall 70.6 done 12 s
+nkhotakota 10 smem recall 76.25 done 16 s
+nkhotakota 10 apool recall 49.37 done 17 s
+nkhotakota 10 rpool recall 31.48 done 17 s
+nkhotakota 10 {"alert": {"recall_orig": 82.4255561863427, "recall_mine": 82.4255561863427, "w30_orig": 67.49701886904641, "w30_mine": 67.49701886904641, "budget_orig": 29.040156709108718, "budget_mine": 29.040156709108718}, "layered": {"recall_orig": 71.44580732798735, "recall_mine": 71.32695837636224, "w30_orig": 50.59645132093093, "w30_mine": 50.588372970521725, "budget_orig": 29.040156709108718, "budget_mine": 29.040156709108718}, "random": {"recall_orig": 70.69349618554381, "recall_mine": 70.59503107648487, "w30_orig": 50.1022903905191, "w30_mine": 50.03038929155951, "budget_orig": 29.040156709108718, "budget_mine": 29.040156709108718}, "layered-random": {"orig": 0.7523111424435498, "orig_ci": [0.0491551483304424, 1.500816318203023], "mine": 0.7319272998773674, "mine_ci": [0.19417823219128974, 1.3046387789434992]}, "alert-layered": {"orig": 10.979748858355325, "orig_ci": [8.034480796734018, 13.89266691512819], "mine": 11.098597809980452, "mine_ci": [8.026667635550442, 14.293931922462384]}, "n_sites_orig": 47}
+nkhotakota 20 alert recall 84.44 done 17 s
+nkhotakota 20 layered recall 73.79 done 22 s
+nkhotakota 20 random recall 72.59 done 22 s
+nkhotakota 20 smem recall 79.12 done 25 s
+nkhotakota 20 apool recall 71.28 done 25 s
+nkhotakota 20 rpool recall 48.91 done 25 s
+nkhotakota 20 {"alert": {"recall_orig": 84.44046351002414, "recall_mine": 84.44046351002414, "w30_orig": 70.99678042097844, "w30_mine": 70.99678042097844, "budget_orig": 32.78648383937316, "budget_mine": 32.78648383937316}, "layered": {"recall_orig": 73.9462216800831, "recall_mine": 73.78637341550194, "w30_orig": 53.83674606340604, "w30_mine": 53.719586936020306, "budget_orig": 32.78648383937316, "budget_mine": 32.78648383937316}, "random": {"recall_orig": 72.9906879092407, "recall_mine": 72.59000423783377, "w30_orig": 52.95874480221197, "w30_mine": 52.605860411755934, "budget_orig": 32.78648383937316, "budget_mine": 32.78648383937316}, "layered-random": {"orig": 0.9555337708423812, "orig_ci": [0.26438648916680735, 1.686294006643291], "mine": 1.1963691776681702, "mine_ci": [0.33448444181103415, 2.247317313630386]}, "alert-layered": {"orig": 10.494241829941044, "orig_ci": [7.843804452560947, 13.223274521965216], "mine": 10.654090094522198, "mine_ci": [7.658036094470778, 13.505731552415464]}, "n_sites_orig": 47}
+nkhotakota written 25 s
