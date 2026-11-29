@@ -38,8 +38,8 @@ Online Resource 1 of the paper, paragraph "Sequential evaluation (exploratory)".
 
 ## Where the values of Online Resource 1 come from
 
-All values of the paragraph are for a 10% budget and 30-day periods and are read from
-`verify/outputs/verify_<dataset>.json`, key `runs["10"]`:
+The values of the paragraph are for a 10% budget and 30-day periods. Unless the table names another file, they are
+read from `verify/outputs/verify_<dataset>.json`, key `runs["10"]`:
 
 | Value in Online Resource 1 | Key |
 |---|---|
@@ -52,7 +52,14 @@ All values of the paragraph are for a 10% budget and 30-day periods and are read
 | Share of the gain of the site register that remained | `policies.<...>.accuracy` and `paper_setting_accuracy` |
 | Per-site recall when the alert chose half of the reviewed sequences | `outputs/mixmem_results_<dataset>.json`, `runs["10"].shares["0.5"].recall.mean` |
 | Half minus the alert alone | same file, `runs["10"].diff["0.5-1.0"].recall` (mean, ci) |
+| Half minus the stratified review alone | same file, `runs["10"].diff["0.5-0.0"].recall` (mean, ci) |
+| Per-site recall with three quarters of the reviews given to the alert | same file, `runs["10"].shares["0.75"].recall.mean` |
+| Budgets of 5 and 20%, alert share of one quarter (reported as "a similar pattern") | same file, `runs["5"]` and `runs["20"]`; `shares["0.25"]` and `diff["0.25-0.0"]` |
 | First raccoon records found with the half split (Luxembourg) | same file, `runs["10"].shares["0.5"].target["Procyon lotor"].found_share.mean` |
+
+The values of the stratified review alone come from `verify_<dataset>.json`, and the differences between a split and
+the stratified review alone from `mixmem_results_<dataset>.json` (share 0), a separate run with other random draws;
+the two runs agree within 0.2 percentage points at a 10% budget.
 
 "Stratified" in Online Resource 1 is the strategy `smem`. The strategy `layered` of `seq_run.py` is the stratified
 review without priority to labels not yet reviewed.

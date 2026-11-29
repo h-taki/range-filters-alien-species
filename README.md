@@ -182,5 +182,5 @@ come from the corrected analysis. The four corrections are marked C1 to C4 in `u
   and scripts can be matched.
 - Licences: code under the MIT licence (`LICENSE-CODE`); derived tables under CC BY 4.0, third-party files under
   their own licences (`LICENSE-DATA.md`).
-- Generative AI was used in writing and checking parts of the code, as stated in the paper (Methods, "Use of
-  generative AI").
+- Generative AI was used in writing and checking parts of the code, as stated in the paper (Statements and
+  Declarations, "Use of generative AI").
