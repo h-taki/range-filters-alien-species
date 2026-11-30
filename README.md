@@ -26,7 +26,7 @@ Windows 11. No GPU is needed.
 python reproduce_audit.py          # global audit: rebuilds it from audit/inputs/ and checks the values of the paper
 python reproduce_image_eval.py     # image evaluation: recomputes all values from the sequence-level tables (about 1 min)
 python figures/make_figs.py        # Fig. 2 and Fig. 3 (written to figures/out/)
-python figures/make_fig_design_slim.py  # Fig. 1 (schematic, no data)
+python figures/make_fig_design_v3.py    # Fig. 1 (schematic, no data)
 python figures/make_fig_review_slim.py  # Fig. 4
 ```
 
