@@ -106,7 +106,7 @@ audit = L(os.path.join(REPO, "audit", "outputs", "griis_geofence_audit_v2.json")
 geo = L(os.path.join(FIGD, "ne_110m_admin_0_countries.geojson"))
 BINS = [(0, 20, "#fbe6dc"), (20, 40, "#f3bfa8"), (40, 60, "#e38f6a"), (60, 80, "#c8441b"), (80, 100.01, "#7a2206")]
 NODATA = "#e4e4e4"
-LEG = [J("fewer than 5 pairs", "5 組未満"), J("no nameable alien species", "種名を出せる外来種の組なし"),
+LEG = [J("fewer than 5 pairs", "5 組未満"), J("no nameable alien species", "種名を出せる組なし"),
        J("Suppressed share of alien species", "外来種のうち種名が抑制される割合")]
 
 
@@ -126,9 +126,24 @@ def iso3(props):
     return None
 
 
-H2 = 77.0
+EUR = (-12.0, 42.0, 34.0, 71.5)  # lon min, lon max, lat min, lat max of panel b
+
+
+def proj_box(lo0, lo1, la0, la1):
+    xs = [equal_earth(lo, la)[0] for lo in (lo0, lo1) for la in (la0, la1)]
+    return min(xs), max(xs), equal_earth(0, la0)[1], equal_earth(0, la1)[1]
+
+
+WX, WY = (-2.66, 2.66), (-1.03, 1.31)
+ex0, ex1, ey0, ey1 = proj_box(*EUR)
+hw = W * (WY[1] - WY[0]) / (WX[1] - WX[0])           # height of the world panel at full width (mm)
+EW = 82.0                                            # width of the Europe panel (mm)
+he = EW * (ey1 - ey0) / (ex1 - ex0)
+LEGH, GAP2, TOP = 2.0, 6.0, 4.0
+H2 = LEGH + he + GAP2 + hw + TOP
 fig = plt.figure(figsize=(W * MM, H2 * MM))
-ax = fig.add_axes([0, 19 / H2, 1, 58 / H2])
+axw = fig.add_axes([0, (LEGH + he + GAP2) / H2, 1, hw / H2])
+axe = fig.add_axes([(W - EW - 1) / W, LEGH / H2, EW / W, he / H2])
 for f in geo["features"]:
     if f["properties"].get("ADMIN") == "Antarctica":
         continue
@@ -140,14 +155,28 @@ for f in geo["features"]:
         col, hatch = NODATA, None
     g = f["geometry"]
     for poly in (g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]):
-        ax.add_patch(Polygon([equal_earth(lon, lat) for lon, lat in poly[0]], closed=True, facecolor=col,
-                             edgecolor="white", linewidth=0.25, hatch=hatch, zorder=2))
-ax.set_xlim(-2.75, 2.75); ax.set_ylim(-0.95, 1.37); ax.set_aspect("equal"); ax.axis("off")
+        ring = [equal_earth(lon, lat) for lon, lat in poly[0]]
+        for ax, lw in ((axw, 0.25), (axe, 0.4)):
+            ax.add_patch(Polygon(ring, closed=True, facecolor=col, edgecolor="white", linewidth=lw, hatch=hatch, zorder=2))
+lo0, lo1, la0, la1 = EUR
+edge = [(lo, la0) for lo in range(int(lo0), int(lo1) + 1)] + [(lo1, la) for la in (la0, la1)] + \
+       [(lo, la1) for lo in range(int(lo1), int(lo0) - 1, -1)] + [(lo0, la1), (lo0, la0)]
+axw.plot(*zip(*[equal_earth(lo, la) for lo, la in edge]), color=INK, lw=0.6, zorder=3)
+axw.set_xlim(*WX); axw.set_ylim(*WY); axw.set_aspect("equal"); axw.axis("off")
+axe.set_xlim(ex0, ex1); axe.set_ylim(ey0, ey1); axe.set_aspect("equal")
+axe.set_xticks([]); axe.set_yticks([])
+for sp in axe.spines.values():
+    sp.set_linewidth(0.6)
+fig.text(0.0, 1.0, "a", weight="bold", size=10, va="top")
+fig.text(0.0, (LEGH + he + 1.5) / H2, "b", weight="bold", size=10, va="top")
+axe.text(0.02, 0.98, J("Europe", "ヨーロッパ"), transform=axe.transAxes, size=8.5, va="top", ha="left", bbox=dict(fc="white", ec="none", pad=1.5))
 handles = [Patch(facecolor=cc, edgecolor="none", label=f"{lo:.0f}–{min(hi, 100):.0f}%") for lo, hi, cc in BINS]
 handles += [Patch(facecolor=BINS[1][2], edgecolor="white", hatch=".....", lw=0, label=LEG[0]),
             Patch(facecolor=NODATA, edgecolor="none", label=LEG[1])]
-fig.legend(handles=handles, loc="lower center", frameon=False, fontsize=8, ncol=4, handlelength=1.4, handleheight=1.0,
-           columnspacing=1.3, handletextpad=0.5, labelspacing=0.4, title=LEG[2], title_fontsize=8.5, bbox_to_anchor=(0.5, 0.0))
+leg = fig.legend(handles=handles, loc="center left", frameon=False, fontsize=8, ncol=1, handlelength=1.4, handleheight=1.0,
+                 handletextpad=0.5, labelspacing=0.55, title=LEG[2].replace(" of ", "\nof ") if not JA else LEG[2].replace("うち", "うち\n"),
+                 title_fontsize=8.5, bbox_to_anchor=(3 / W, (LEGH + he / 2) / H2))
+leg._legend_box.align = "left"
 save(fig, "fig2_map_v4")
 
 # ---------------- Fig. 4: alert recall against budget (2 x 2) ----------------
