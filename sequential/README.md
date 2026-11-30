@@ -38,6 +38,11 @@ Online Resource 1 of the paper, paragraph "Sequential evaluation (exploratory)".
 
 ## Where the values of Online Resource 1 come from
 
+In the paper, the paragraph reports the reviewed share, per-site recall of the alert and the random review, first
+raccoon records and the share of the gain that remained; the values of the stratified review in this setting are in
+Online Resource 1, "Stratified review". The rows on splitting the budget (from `mixmem_results_<dataset>.json`) are
+no longer reported in the paper and are kept for completeness.
+
 The values of the paragraph are for a 10% budget and 30-day periods. Unless the table names another file, they are
 read from `verify/outputs/verify_<dataset>.json`, key `runs["10"]`:
 

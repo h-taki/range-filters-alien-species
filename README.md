@@ -26,8 +26,8 @@ Windows 11. No GPU is needed.
 python reproduce_audit.py          # global audit: rebuilds it from audit/inputs/ and checks the values of the paper
 python reproduce_image_eval.py     # image evaluation: recomputes all values from the sequence-level tables (about 1 min)
 python figures/make_figs.py        # Fig. 2 and Fig. 3 (written to figures/out/)
-python figures/make_fig_design.py  # Fig. 1 (schematic, no data)
-python figures/make_fig_review.py  # Fig. 4
+python figures/make_fig_design_slim.py  # Fig. 1 (schematic, no data)
+python figures/make_fig_review_slim.py  # Fig. 4
 ```
 
 Both `reproduce_*.py` scripts print a table "manuscript value | recomputed value | match", exit with status 0 only if
@@ -42,7 +42,7 @@ everything matches, and write their log to `logs/`. The logs of the runs made wh
 | `image_eval/` | Main analysis of the four camera-trap datasets, from sequence-level derived tables (Methods 2.3-2.7, Results 3.2-3.4, Tables 1 and 2, Figs. 3 and 4, Online Resource 1) |
 | `second_implementation/` | The separately written second implementation of the main analysis and its output; an independent rebuild of the audit |
 | `sequential/` | Exploratory sequential evaluation (Online Resource 1, "Sequential evaluation"): scripts, results, independent check |
-| `figures/` | Scripts and input files of Figs. 1 to 4 |
+| `figures/` | Scripts and input files of Figs. 1 to 4. `make_fig_design.py` and `make_fig_review.py` draw the earlier versions of Figs. 1 and 4, which also showed the stratified review (now Online Resource 1, "Stratified review") |
 | `upstream/` | Scripts that lead from the images to the derived tables. They need the images and the classifier and do not run from this archive alone (see `upstream/README.md`) |
 | `logs/` | Logs of the two reproduction scripts |
 
