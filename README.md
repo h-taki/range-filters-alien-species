@@ -164,16 +164,35 @@ Not reproducible without the images and the classifier:
 - the second implementation (`second_implementation/check_f.py`) and the sequential evaluation, which need the
   probability vectors of the sequences.
 
-Not included: the values "before correction" of Table S4 of Online Resource 1 (outputs of the analysis before the
-four corrections).
+Not included: the values "as first evaluated" of Table S4 of Online Resource 1 (outputs of the analysis before the
+two corrections and two changes of rule).
 
-## Corrections after the held-out evaluations
+## Changes after the held-out evaluations
 
-As described in Methods 2.7 and in Online Resource 1 (section S6), a check of the evaluation code against the Methods
-after the held-out evaluations found four errors: the inclusion of sequences labelled by another classifier in MICA,
-the time at which the register was looked up in Nkhotakota, and the counting of labels that fall within more than one
-candidate, both in the restriction and in the list of the classifier alone. All tables and outputs in this archive
-come from the corrected analysis. The four corrections are marked C1 to C4 in `upstream/fix_build.py`.
+As described in Methods 2.7 and in Online Resource 1 (section S6), two coding errors were corrected and two rules
+were changed after the held-out evaluations. Coding errors: the time at which the register was looked up in
+Nkhotakota (C2 in `upstream/fix_build.py`), and the counting of nested labels in the list of the classifier alone
+(C4). Changes of rule, made with the first results known: MICA sequences labelled by another classifier, which the
+first evaluation included as planned, are no longer evaluated (C1), and labels that fall within more than one
+candidate (nested labels), which the original code dropped, are counted for the most specific candidate (C3). All
+tables and outputs in this archive come from the revised analysis. As first evaluated, the alert in MICA recovered
+7.6% of unregistered sequences at a 10% budget (42.8% after C1 alone, 49.3% after C1 and C3). The planned test of the
+alert in MICA therefore failed, and the paper reports the revised MICA values as exploratory. The flag
+`thresholds.alert_recall_ge40` in `corrected.json` is computed on the revised analysis and is not the verdict of the
+paper for MICA. The Luxembourg evaluation was designed after the first MICA result and before the
+classifier was run on the Luxembourg images.
+
+Two definitions of the analysis that are easy to miss:
+
+- Correctness under the site register is an exact match of the assigned class with the annotated class
+  (`image_eval/fix_analyze.py`), whereas under no restriction, the geofence and the ancestor mapping rule an output
+  within a class annotated at genus or family rank counts as correct (`upstream/probe_p0_speciesnet_eval.py`,
+  `categorise`). The stricter criterion affects 160 known sequences in MICA (81.1% instead of 81.6%) and none in the
+  other datasets (Methods 2.5).
+- Registers are built from all annotated sequences of a site (in MICA and Luxembourg, those labelled by people),
+  including daytime sequences, sequences without a detection and sequences of the set-up period. In Luxembourg only
+  species-rank annotations are evaluated, but classes annotated at genus or family rank stay in the registers
+  (Methods 2.4).
 
 ## Notes
 

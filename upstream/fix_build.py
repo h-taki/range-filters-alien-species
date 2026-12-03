@@ -1,7 +1,7 @@
 """Builds the sequence-level derived tables of the main (corrected) analysis from the upstream outputs.
   python fix_build.py mica|lux|wellington|nkhotakota [output_dir]   -> rows_<name>.csv, meta_<name>.json
   (default output_dir: ./out; the data root is taken from the environment variable BPC_DATA_ROOT, see README.md)
-The four corrections described in the Methods (Evaluation protocol):
+The two corrections (C2, C4) and two changes of rule (C1, C3) described in the Methods (Evaluation protocol):
 C1 MICA: units = human-labelled sequences only (register from human-labelled sequences, as before).
 C2 Nkhotakota: unit time = time of the FIRST image of its sequence (same segmentation as the register events).
 C3 masks: a label claimed by several candidates goes to the most specific candidate that holds it as its own taxon

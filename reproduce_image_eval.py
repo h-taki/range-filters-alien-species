@@ -115,7 +115,7 @@ def main():
     # ---- thresholds
     for k, t in NM:
         h = C[k]['thresholds']
-        chk('Thresholds, {}: register gain >= 10 / alert recall >= 40%'.format(t), 'True / True', '{} / {}'.format(h['register_gain_ge10'], h['alert_recall_ge40']))
+        chk('Stored flags on the revised analysis (not the verdict of the paper for MICA, see README), {}: register gain >= 10 / alert recall >= 40%'.format(t), 'True / True', '{} / {}'.format(h['register_gain_ge10'], h['alert_recall_ge40']))
     # ---- Table S1 (alert by budget)
     S2 = {'nkhotakota': '17.4 / 78.2, 29.0 / 79.6, 45.1 / 81.9, 66.9 / 86.5, 79.2 / 90.3', 'wellington': '30.3 / 91.6, 44.9 / 93.0, 69.0 / 95.5, 95.5 / 98.8, 99.3 / 99.4',
           'mica': '21.8 / 82.3, 37.1 / 84.0, 49.3 / 85.7, 59.4 / 88.6, 70.3 / 90.8', 'lux': '23.7 / 89.0, 55.4 / 89.2, 77.8 / 91.0, 87.7 / 94.2, 91.3 / 96.1'}
