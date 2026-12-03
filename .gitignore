@@ -1,0 +1,4 @@
+audit/rerun/
+image_eval/rerun/
+figures/out/
+__pycache__/

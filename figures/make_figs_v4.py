@@ -82,8 +82,16 @@ for i, (title, shown) in enumerate(zip(TITLES, SHOWN)):
             if sp >= 12:
                 ax.text(sp / 2, y, f"{sp:.0f}", ha="center", va="center", size=8, color="white", zorder=4)
             else:
-                ax.text(max(sp, 0) + 1.5, y, f"{sp:.0f}", ha="left", va="center", size=8, color=INK, zorder=4,
-                        bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none"))
+                # small value: written just right of the correct-species segment, with no background box;
+                # white on a dark segment, black on a pale one
+                xt, acc, under = sp + 1.2, 0.0, "wrong"
+                for k2, _n, _c, _e in CATS:
+                    acc += v[k2]
+                    if xt + 1.5 < acc:
+                        under = k2
+                        break
+                dark = under in ("species", "lineage_rollup", "wrong")
+                ax.text(xt, y, f"{sp:.0f}", ha="left", va="center", size=8, color="white" if dark else INK, zorder=4)
     ax.set_ylim(7.95, -0.55); ax.set_xlim(0, 100)
     ax.set_yticks([y for y, _ in ys])
     ax.set_yticklabels([lab for _, lab in ys] if c == 0 else [])

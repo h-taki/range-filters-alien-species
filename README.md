@@ -16,7 +16,7 @@ The images and their annotations are public and are cited in `LICENSE-DATA.md`.
   15 November 2026; commits and checksums in `audit/inputs/geofence/VERSIONS.csv`)
 
 The scripts that reproduce results from the files of this archive need Python 3.8 or later and numpy
-(`reproduce_audit.py` needs only the standard library; `figures/make_figs.py` also needs matplotlib).
+(`reproduce_audit.py` needs only the standard library; the scripts in `figures/` also need matplotlib).
 They were run for this archive with Python 3.10.21 and numpy 2.2.6 (figures: Python 3.13.12, matplotlib 3.10.9) on
 Windows 11. No GPU is needed.
 
@@ -81,6 +81,8 @@ In the audit outputs, "blocked" means suppressed.
   rule), `mclass`, `mclass_nmatch` (dataset class of the geofence decision, for the classifier-alone list).
   The JSON file holds, per dataset, the taxon of every class and, per site, the classes first recorded after the
   set-up period. The order of the rows is part of the analysis (tie order and random streams); do not sort the files.
+  The complete site list (`ncomp`, `site_pick`; `site_max` and `site_list` in the outputs) is not reported in the
+  paper and is kept for completeness.
 - `fix_analyze.py`: computes every value of the image evaluation from these tables and writes `corrected.json`
   (unrounded values) and `fig2_data_corrected.json`. `fix_show.py` prints a `corrected.json`.
 - `outputs/corrected.json`, `outputs/fig2_data_corrected.json`: the stored outputs used for the paper.
@@ -91,7 +93,8 @@ In the audit outputs, "blocked" means suppressed.
 - `geofence_changed.py`: exploratory count of the sequences whose decision was changed by the geofence (Results 3.4,
   last paragraph; Discussion 4.4). Reads the same tables and writes `outputs/geofence_changed.json`. Standard
   library only. In Luxembourg, 2,662 of the 2,706 raccoon sequences from sites in the country were named
-  correctly without the geofence (98.4%), and 12 of the 13 from sites in Germany (Results 3.2).
+  correctly without the geofence (98.4%); of the 13 from sites in Germany, 12 kept the species name with the
+  geofence (Results 3.2).
   In these files `newcomer` means unregistered, `reg_max` the site register with the candidate maximum rule,
   `site_max` the complete site list, `reg_anc` the ancestor mapping rule and `majority` the classifier-free rule.
 - `outputs/detect_corrected.json`: sequences without a detection (Methods 2.3; Online Resource 1, "Detection and
@@ -117,9 +120,9 @@ In the audit outputs, "blocked" means suppressed.
   raccoon records; and, at 10 and 20% budgets, the stratified review against the classifier alone and against a
   uniform random review with their intervals. All of these (180 printed values) agree with
   `image_eval/outputs/corrected.json` to the printed precision. The interval of "stratified minus classifier alone"
-  is the one stored under `review.main.<budget>.strat_minus_classifier`, which is also the interval printed in Table 2; Table S1 gives the
-  interval of the same difference from another position of the random stream (`strat_vs_classifier_eval`), which can
-  differ in the first decimal. The output also contains the two sensitivity values of Online Resource 1 for the alert in MICA
+  is the one stored under `review.main.<budget>.strat_minus_classifier`, which is the interval printed in Table 2c and in Table S2 of Online Resource 1; `strat_vs_classifier_eval` holds
+  the interval of the same difference from another position of the random stream, which can differ in the first
+  decimal and is not reported. The output also contains the two sensitivity values of Online Resource 1 for the alert in MICA
   (42.8% with the earlier rule, 34.9% when labels added from the genus are also kept for the species; site
   register 68.1% in MICA and 92.1% in Luxembourg).
 - `audit_rebuild.py` and `outputs/audit_rebuild_log.txt`, `outputs/audit_rebuild_out.json`: an independent rebuild of
@@ -148,7 +151,7 @@ Reproduced by the scripts of this archive, without images:
 - the global audit from its inputs (`reproduce_audit.py`): the country x species table, the values by country, the
   values of Results 3.1, the seven geofence versions and the higher-taxon labels;
 - the image evaluation from the sequence-level tables (`reproduce_image_eval.py`): the counts of Table 1, Table 2,
-  Tables S1 to S3 of Online Resource 1, and the other values held in `corrected.json` (output categories of Fig. 3,
+  Tables S1 and S2 and the after-correction values of Table S4 of Online Resource 1, and the other values held in `corrected.json` (output categories of Fig. 3,
   reassignments, candidate lists, classifier-free rule, ties);
 - Figs. 1 to 4.
 
@@ -161,12 +164,12 @@ Not reproducible without the images and the classifier:
 - the second implementation (`second_implementation/check_f.py`) and the sequential evaluation, which need the
   probability vectors of the sequences.
 
-Not included: the values "before correction" of Table S5 of Online Resource 1 (outputs of the analysis before the
+Not included: the values "before correction" of Table S4 of Online Resource 1 (outputs of the analysis before the
 four corrections).
 
 ## Corrections after the held-out evaluations
 
-As described in Methods 2.7 and in Online Resource 1 (section S5), a check of the evaluation code against the Methods
+As described in Methods 2.7 and in Online Resource 1 (section S6), a check of the evaluation code against the Methods
 after the held-out evaluations found four errors: the inclusion of sequences labelled by another classifier in MICA,
 the time at which the register was looked up in Nkhotakota, and the counting of labels that fall within more than one
 candidate, both in the restriction and in the list of the classifier alone. All tables and outputs in this archive
