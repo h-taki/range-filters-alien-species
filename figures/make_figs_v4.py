@@ -46,7 +46,7 @@ CATS = [("species", J("Correct species", "正しい種"), "#1a1a1a", "none"),
         ("lineage_rollup", J("Correct genus or family", "正しい属または科"), "#8c8c8c", "none"),
         ("higher_rollup", J("Correct order or above", "正しい目以上"), "#d4d4d4", "none"),
         ("blank_unknown", J("Blank", "空白"), "#ffffff", "#8c8c8c"),
-        ("coarse", J("Genus-level label assigned within its genus", "属の注釈を同じ属の種に割り当て"), "#f2c3b1", "none"),
+        ("coarse", J("Coarse annotation assigned within its taxon", "粗い階級の注釈を、その分類群の中の種に割り当て"), "#f2c3b1", "none"),
         ("wrong", J("Wrong lineage or reassigned", "系統の外、または付け替え"), "#c8441b", "none")]
 CORR = L(os.path.join(FIGD, "fig2_data.json"))
 NS = {"Nkhotakota": (3991, 293), "Wellington": (12907, 287), "MICA": (29302, 229), "Luxembourg": (24111, 2179)}
